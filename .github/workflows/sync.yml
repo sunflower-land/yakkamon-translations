@@ -1,0 +1,64 @@
+name: Sync to game
+
+# After every change to main: a person's fixes are marked reviewed so the
+# bot never replaces them, then the catalogs are copied into the game.
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - locales/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    concurrency: sync
+
+    steps:
+      # TRANSLATOR_GITHUB_TOKEN can push past main's review rule here and
+      # in the game repo.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.TRANSLATOR_GITHUB_TOKEN }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Configure Git user
+        run: |
+          git config --global user.name "Translator Bot"
+          git config --global user.email "translator@sunflower-land.com"
+
+      # The bot's own translations are not reviewed - only a person's.
+      - name: Mark human edits reviewed
+        if: ${{ github.event_name == 'push' && github.event.head_commit.author.name != 'Translator Bot' }}
+        run: |
+          node scripts/mark-reviewed.mjs ${{ github.event.before }}
+          git add reviewed.json
+          git diff --cached --quiet && exit 0
+          git commit -m "[BOT] Mark reviewed translations"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Checkout game
+        uses: actions/checkout@v4
+        with:
+          repository: sunflower-land/project-ii
+          token: ${{ secrets.TRANSLATOR_GITHUB_TOKEN }}
+          path: game
+
+      - name: Copy catalogs into the game
+        working-directory: game
+        run: |
+          cp ../locales/*.json src/i18n/locales/
+          git add src/i18n/locales
+          git diff --cached --quiet && exit 0
+          git commit -m "[BOT] Update translations [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main

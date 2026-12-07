@@ -1,0 +1,24 @@
+name: Check
+
+# Runs on every pull request, forks included. It needs no secrets and
+# gets none.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check translations
+        run: node scripts/check.mjs origin/${{ github.base_ref }}
