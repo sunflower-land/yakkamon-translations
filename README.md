@@ -14,7 +14,7 @@ Every line of text in Yakkamon, in every language the game speaks. The English i
 
 1. Find the line in `locales/<language>.json`. The key on the left is the English; change only the text on the right.
 2. Open a pull request. A check runs on it straight away and tells you if anything would break in game.
-3. Once a maintainer merges it, your fix ships with the next game update, and the bot will never overwrite it.
+3. Once a maintainer merges it, the Yakkamon team reviews it into the game, and the bot will never overwrite it.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first pull request, and [glossary.md](glossary.md) for the words every translation must use the same way.
 

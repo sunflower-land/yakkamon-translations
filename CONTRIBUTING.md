@@ -8,6 +8,7 @@ Thank you for helping. A few rules keep every screen working.
 - **Keep every `{placeholder}` exactly as it is.** `{count}`, `{monster}`, `{name}` are filled in by the game. Move them to wherever your sentence needs them, but do not translate, rename, add or drop one.
 - **A key ending in `|something`** (`"Dark|display theme"`) is a note telling you which meaning is meant. Translate only the part before the `|`, and never copy the note into your translation.
 - **No em dashes (—).** Write ` - ` like the English does.
+- **Never add a link, email, @handle, invite or wallet address, and never change a number** the English has. The check fails a translation that does.
 - **Short labels stay short.** Buttons, tabs and battle pop-ups have very little room on a phone.
 - **Follow [glossary.md](glossary.md)** for voice (informal "you") and fixed terms. If you think a glossary term is wrong, change it in the same pull request and say why.
 - **Check `source.json`** for a line's hint when the English alone is ambiguous: it says what the line is on screen.
@@ -16,6 +17,10 @@ Thank you for helping. A few rules keep every screen working.
 ## Plurals
 
 Lines with `{count}` come in pairs: the singular (`"{count} day ago"`) and the plural (`"{count} days ago"`). Translate each one for its own count. The glossary explains how Indonesian, Chinese and Russian handle this.
+
+## How a fix reaches the game
+
+After your pull request merges here, the Yakkamon team brings it into the game. Every changed line is translated back to English and checked by the team before it ships, so a fix can take a few days to appear.
 
 ## Before you open a pull request
 
