@@ -29,6 +29,9 @@
   "+{count} {food}": {
     "hint": "the chip over a feeder after stocking it - {count} portions of {food}"
   },
+  "+{gain} {icon} each throw": {
+    "hint": "under the button that throws an Early Access Badge at the legendary Yakkamon - each throw adds this many tame points (the heart icon); {icon} is that heart"
+  },
   "+{n}": {
     "hint": "on the level-up tally - how much a stat grew, beside its new value"
   },
@@ -41,14 +44,17 @@
   "+{n} HP": {
     "hint": "the health a Fighter feed gives back"
   },
+  "+{n} Power": {
+    "hint": "why Best team suggests a Fighter - {n} is how much more Power it has than the one it replaces"
+  },
   "+{n} Speed": {
     "hint": "on a Fighter's level row - the Speed the level adds"
   },
   "+{n} Stamina": {
     "hint": "on a Farmer's level - the stamina chunks the level adds to its bar"
   },
-  "+{n}% Rest speed": {
-    "hint": "on a Farmer's level row - how much faster it refills its stamina in a bed from this level, as a percentage"
+  "+{n} Stamina for {time} after resting": {
+    "hint": "on a Farmer's level - stamina chunks lent for {time} after every rest in a hot spring"
   },
   "+{n}% Work speed": {
     "hint": "on a Farmer's level row - the work speed the level adds, as a percentage"
@@ -61,6 +67,12 @@
   },
   "+{xp} XP": {
     "hint": "XP amount chip; {xp} is the number"
+  },
+  "-{n} Power": {
+    "hint": "Make room - the newcomer has {n} less Power than this squad member"
+  },
+  "-{n} Stamina": {
+    "hint": "Make room - the newcomer's stamina bar is {n} slots shorter than this squad member's"
   },
   "0x... or ronin:...": {
     "hint": "placeholder showing the two address forms accepted"
@@ -101,8 +113,9 @@
     "hint": "the name shown for a Yakkamon not yet caught"
   },
   "A 90-day on-chain activity snapshot, ending 8 September, picked the wallets.": {},
-  "A Farmer's archetype is the job its work skills favour, like Forester, Miner or Grower.": {
-    "hint": "Codex Guide, archetype page - a Farmer's archetype is a trade, named after the job its work skills favour"
+  "A Calling Bell being built.": {},
+  "A Farmer's archetype sets the stamina bar it starts with: a Tank's is the longest.": {
+    "hint": "Codex Guide, archetype page - on a Farmer the archetype only sets its stamina bar; Tank is one of the archetypes"
   },
   "A Grass type grows it and a Fire type chars it.": {},
   "A Tough Customer": {},
@@ -162,6 +175,7 @@
   "A gift for you!": {
     "hint": "title of the card shown when the team has sent the player a gift"
   },
+  "A grass, a rock and a fire charm for a collector's display case.": {},
   "A grass-and-water pair - type matchups matter.": {},
   "A grumpy mole with a soft spot for shiny stones.": {},
   "A hardened lv 5 trio - the wall before real content.": {},
@@ -246,6 +260,7 @@
   "ATTRACT": {
     "hint": "the main button on the Safari Zone's attraction bin - spends what is in the bin and attracts a wild Yakkamon"
   },
+  "Above 75% stamina": {},
   "Absorbent": {},
   "Accept": {
     "hint": "My trades - the owner sells their Yakkamon into this offer"
@@ -292,12 +307,17 @@
   "Adds 4,800 to a storage bin's capacity. Use it on a bin with Storage Upgrade 4.": {},
   "Adds 50 to a storage bin's capacity. Use it on a bin that has no upgrade yet.": {},
   "Adds 9,600 to a storage bin's capacity, up to 16,000. Use it on a bin with Storage Upgrade 5.": {},
+  "Add|to the squad": {
+    "hint": "button on a Yakkamon outside the squad - add this Yakkamon to the squad"
+  },
   "Advanced": {},
   "Advanced farming icons": {},
   "Affected": {
     "hint": "battle float - a skill put a lasting effect on this Yakkamon"
   },
-  "After resting, gain +3 maximum stamina chunks for 4h. Does not stack.": {},
+  "After resting": {},
+  "After resting, gain +2 stamina chunks for 1h.": {},
+  "After socialising": {},
   "Aggravate": {},
   "Aggressive": {},
   "Agitated": {
@@ -310,7 +330,6 @@
   "All Bug allies autoattack target enemy twice.": {},
   "All In": {},
   "All Nocturnal Yakkamon gain +50% ATK for 24s.": {},
-  "All Yakkamon work 5% faster.": {},
   "All allies gain +10 SPD per Wind ally for 12s.": {},
   "All allies gain +10% SPD.": {},
   "All allies gain +15% Skill Gauge.": {},
@@ -319,6 +338,9 @@
   "All allies gain 60 Shield.": {},
   "All allies gain Static Fur for 12s.": {},
   "All allies gain a 50% chance to dodge incoming autoattacks for 12s.": {},
+  "All charges ready": {
+    "hint": "a hot spring's card - every charge is stored"
+  },
   "All four grow with level. Its growth tier decides how much, and its archetype decides which.": {
     "hint": "Codex Guide, Stats page - how the next two pages (growth tier, archetype) shape the stats"
   },
@@ -337,6 +359,7 @@
     "hint": "title of the card shown once the player's last Yakkamon falls fighting the legendary Yakkamon"
   },
   "All {amount}": {},
+  "Alone at a job site": {},
   "Already being worked": {},
   "Already fully rested": {},
   "Already has this upgrade": {},
@@ -362,6 +385,9 @@
   },
   "Another trainer caught {yakkamon}!": {},
   "Answers a {type} lure": {},
+  "Answers now": {
+    "hint": "a Calling Bell's place - the Yakkamon there comes when the bell is rung now"
+  },
   "Any": {
     "hint": "market filter - the pill is left alone, so nothing is narrowed"
   },
@@ -382,6 +408,7 @@
     "hint": "the stat-shape roll (Balanced, Tank, ...) on the Yakkamon's card"
   },
   "Are you sure you want this Yakkamon to leave the Safari Zone?": {},
+  "Arena Rations": {},
   "Armourer's Order": {},
   "Arok": {},
   "Arrogance": {},
@@ -429,9 +456,12 @@
     "hint": "title of the Safari Zone's attraction bin modal - the player puts ingredients in a bin to attract a wild Yakkamon"
   },
   "Audio": {},
-  "Aura: all Yakkamon work and recover stamina twice as fast. Nodes regrow twice as fast.": {},
+  "Aura: all Yakkamon work twice as fast and gain +2 stamina chunks for 1h after resting. Nodes regrow twice as fast.": {},
   "Aura: other Yakkamon on the farm get this effect at the % shown.": {
     "hint": "what the \"Aura: 25%\" keyword on a skill card means - the number is on the card above"
+  },
+  "Aura|the skills a Yakkamon spreads to the farm": {
+    "hint": "heading on a Yakkamon's card over the skills it spreads to every other Yakkamon on the farm"
   },
   "Auto": {
     "hint": "tag on a skill that fires by itself on its beat"
@@ -448,6 +478,7 @@
   "BACK": {
     "hint": "the Safari welcome's second page button - back to the first page"
   },
+  "BUILD": {},
   "Back": {
     "hint": "button - leave a picker back to the card"
   },
@@ -464,6 +495,7 @@
   "Backward": {
     "hint": "battle button - move this Yakkamon one place toward the back of its line"
   },
+  "Back|battle line spot": {},
   "Back|defence line place": {
     "hint": "a place in the gym defence line - the last to be reached"
   },
@@ -505,7 +537,13 @@
     "hint": "alt text - a rival whose gym the player beat today"
   },
   "Become immune to Fire damage for 8s.": {},
+  "Bell ready!": {
+    "hint": "modal title - a Calling Bell has been built and picked up"
+  },
   "Bellows and Blaze": {},
+  "Bells that ring in {zone}": {
+    "hint": "under the title of the Safari's bell tray - it lists only the bells that call something in the zone named in {zone}"
+  },
   "Belly Flop": {},
   "Below 50% HP, heals 100": {},
   "Bench": {
@@ -537,6 +575,9 @@
   "Best offer": {
     "hint": "market Yakkamon page - the highest offer standing on it"
   },
+  "Best team": {
+    "hint": "Squad screen button - show the strongest squad the player could field and what to swap"
+  },
   "Between Two Worlds": {},
   "Big Rockfruit Basket": {},
   "Big Stack": {},
@@ -563,9 +604,11 @@
   "Boost for a reward": {
     "hint": "button and sheet title for reposting a news post on X for a reward"
   },
-  "Boost reward": {},
   "Boosted": {
     "hint": "a news post the player has already boosted"
+  },
+  "Boosted by": {
+    "hint": "heading on a Yakkamon's card over the other Yakkamon's skills that are boosting it right now"
   },
   "Boosted!": {
     "hint": "a news post the player has already boosted"
@@ -626,10 +669,23 @@
   "Build": {
     "hint": "market filter pill - how a Yakkamon's stats lean (Balanced, Tank, ...)"
   },
+  "Build bells": {
+    "hint": "a job on the Jobs tab - working on a Calling Bell that is being built on the farm"
+  },
   "Build plot - {amount}": {},
   "Build the plot first": {},
+  "Build time": {},
+  "Building a bell": {
+    "hint": "a monster's status line - working on a Calling Bell that is being built on the farm"
+  },
+  "Building a bell - its job stops if delivered": {
+    "hint": "a delivery candidate's status - working on a Calling Bell that is being built"
+  },
   "Building my team": {},
   "Building|a structure on the farm": {},
+  "Built": {
+    "hint": "stat label - how much of a Calling Bell has been built"
+  },
   "Bulk buy": {
     "hint": "market card - the bulk-buy field's caption on a phone, inside the empty field"
   },
@@ -683,6 +739,11 @@
   "Call": {
     "hint": "button that calls the sighted rare Yakkamon out at once, paid in gems"
   },
+  "Calling Bell": {},
+  "Calling Bells": {},
+  "Calls": {
+    "hint": "heading over the Yakkamon a Calling Bell calls, and where each lives"
+  },
   "Calming Snack": {
     "hint": "a button in the Safari Zone's Feed modal - a snack that calms the Yakkamon, clearing its alerts"
   },
@@ -692,25 +753,34 @@
   "Camp Fodder": {},
   "Camp Kit": {},
   "Camp Supplies": {},
-  "Can Socialise as a job.": {},
-  "Can Socialise as a job. Socialising: Regain 1 stamina chunk.": {},
-  "Can Socialise as a job. Socialising: Regain 2 stamina chunks; partner loses 1.": {},
   "Can be fed Wood.": {},
+  "Can socialise as a job.": {},
+  "Can socialise as a job. Socialising: Regain 1 stamina chunk.": {},
+  "Can socialise as a job. Socialising: Regain 2 stamina chunks; the partner loses 1.": {},
   "Can stack Well Fed up to 3 times.": {},
-  "Can't skip - nothing waiting to take its place": {},
+  "Can't skip - no other contract to swap in": {},
   "Cancel": {
     "hint": "button - leave the mode in hand (swapping skills, picking Yakkamon to release) without doing it"
   },
   "Cancel Order": {},
+  "Cancel and refund": {
+    "hint": "button - call off a Calling Bell nobody has worked on yet; everything paid for it comes back"
+  },
   "Cancel job": {},
+  "Cancel this bell? Everything paid for it comes back.": {
+    "hint": "asked before calling off a Calling Bell nobody has worked on yet"
+  },
+  "Cancel this bell? Nothing paid for it comes back.": {
+    "hint": "asked before calling off a Calling Bell that has been worked on"
+  },
+  "Cancel, no refund": {
+    "hint": "button - call off a Calling Bell that has been worked on; nothing paid for it comes back"
+  },
   "Cancel|attraction bin": {
     "hint": "button on the Safari Zone's attraction bin - takes everything back out of the bin, nothing is spent"
   },
   "Cancel|lifted potion": {
     "hint": "button - put the lifted potion back on the shelf without giving it"
-  },
-  "Cancel|trade places": {
-    "hint": "button - stop choosing who the picked-up Yakkamon trades places with"
   },
   "Capamori": {},
   "Capstone Bricks": {},
@@ -743,6 +813,9 @@
     "hint": "step 1 of the level-up guide - {type} is a Yakkamon type, e.g. \"Catch Grass Yakkamon\""
   },
   "Catching feels random": {},
+  "Catch|safari": {
+    "hint": "a row's button in the Safari Zone's Feed modal - pays a little more of the Yakkamon's feed to catch it at once, every time"
+  },
   "Catuccino": {},
   "Caught": {
     "hint": "sort-by option - caught Codex pages first"
@@ -768,6 +841,7 @@
     "hint": "when the gym was challenged - {ago} is a duration like \"5h\""
   },
   "Chamber Lumber": {},
+  "Champion's Spread": {},
   "Change crop": {
     "hint": "crop picker title when re-picking a plot's crop"
   },
@@ -792,6 +866,7 @@
   "Chargrass takes two Farmers!": {},
   "Charm Collector": {},
   "Charm Hoard": {},
+  "Charm Medley": {},
   "Charm Vault": {},
   "Charm eater": {
     "hint": "tag on a Safari Zone Yakkamon that eats charms, never snacks"
@@ -842,12 +917,17 @@
   },
   "Claim Early Access Role": {},
   "Claimed": {},
+  "Claimed {when}": {
+    "hint": "when the player took a gift the team sent, e.g. \"Claimed 2 days ago\""
+  },
+  "Claiming...": {
+    "hint": "button - take the gift"
+  },
   "Clay": {},
   "Clay Brick": {},
   "Clay Bricks": {},
   "Clay Collector": {},
   "Clay Forty": {},
-  "Clay Gathering": {},
   "Clay Pit": {},
   "Clay Sixty": {},
   "Clay Thirty": {},
@@ -918,8 +998,6 @@
   "Community feed": {
     "hint": "tag on a sleeping Yakkamon that all players feed together"
   },
-  "Complete Expansion {level} for more contracts": {},
-  "Complete Expansion {level} to receive your next contract package.": {},
   "Completed": {},
   "Completing my collection": {},
   "Concentrate": {},
@@ -989,9 +1067,7 @@
   "Copy address": {},
   "Copy your address": {},
   "Corrosive Maw": {},
-  "Cost": {
-    "hint": "buy sheet line - what the Yakkamon costs"
-  },
+  "Cost": {},
   "Costs too much": {},
   "Could not claim - try again": {},
   "Could not connect your X account": {},
@@ -1072,9 +1148,6 @@
   "DEF up": {},
   "DELIVERY CONTRACT": {
     "hint": "quest type badge, uppercase - a contract asks for goods or a monster"
-  },
-  "Daily": {
-    "hint": "where a contract package came from - the one dealt each day"
   },
   "Daily Rewards": {},
   "Daily limit reached - opens again in {time}": {
@@ -1254,6 +1327,9 @@
   "Deliver": {
     "hint": "button - hand the contract's goods or monster over"
   },
+  "Deliver it for a new one tomorrow": {
+    "hint": "the second line under a contract that cannot be skipped"
+  },
   "Delivered today": {},
   "Delivering {name}": {},
   "Deluge": {},
@@ -1352,6 +1428,9 @@
   "Early access": {
     "hint": "tag on a legendary Yakkamon only catchable during early access"
   },
+  "Early access: skills, stats and buffs are still being tuned before launch. Please buy with care - a Yakkamon may change after you buy it.": {
+    "hint": "market buy/offer sheets - caution that Yakkamon may change before launch"
+  },
   "Earned from contracts and battles": {},
   "Earthquake": {},
   "Earthy Friend": {},
@@ -1377,6 +1456,7 @@
   "Effective|type matchup tag": {
     "hint": "tag on a Yakkamon - its type is super effective against the opponent's team"
   },
+  "Eight bags of Firefruit Feed for a whole gym's line-up.": {},
   "Eight bags of Plant Feed for a coaching inn's stable of Yakkamon.": {},
   "Eight berries, barrelled for the ferry.": {},
   "Eight bundles of grass, baled for the ferry.": {},
@@ -1415,7 +1495,9 @@
     "hint": "label over when a special event ended"
   },
   "Enduro Gatherer": {},
-  "Enemy line": {},
+  "Enemy|team sheet column": {
+    "hint": "column heading on the team sheet - the other side's Yakkamon"
+  },
   "Energy Feed": {},
   "Energy Rations": {},
   "Enhance": {},
@@ -1436,7 +1518,7 @@
   "Every": {
     "hint": "stat label over a duration - the yield stands beside it, \"1x stone / every / 2m\""
   },
-  "Every 10 minutes, every Yakkamon regains 1 stamina chunk.": {},
+  "Every 10 minutes": {},
   "Every 5 minutes, each worker has a 25% chance to regain 1 stamina chunk.": {},
   "Every 60s, 50% chance to find 1 Wood, Grass or Berry.": {},
   "Every 60s, 50% chance to regain 1 stamina chunk.": {},
@@ -1449,6 +1531,7 @@
   "Every Yakkamon is one or the other for life, except Legendaries: they are Hybrids and can switch.": {
     "hint": "Codex Guide, Fighter & Farmer page - Legendaries are Hybrids and can be either"
   },
+  "Every Yakkamon regains 1 stamina chunk.": {},
   "Every mint is hidden until the reveal on 14 October.": {},
   "Every miss raises your chance. The first to catch it keeps it!": {},
   "Every snack is an entry. One trainer will catch it.": {
@@ -1458,6 +1541,7 @@
     "hint": "{ground} is a hunting ground's name - Safari Zone"
   },
   "Every trainer's damage comes off one health bar": {},
+  "Every worker has a 10% chance to not use stamina.": {},
   "Every {n}rd night arrival": {
     "hint": "tag in the Safari guide on a rare that comes with every Nth arrival of new Yakkamon by night until caught, e.g. \"Every 3rd night arrival\""
   },
@@ -1486,6 +1570,12 @@
   "Exhaust target enemy for 6s. If already Exhausted, Stun it for 6s instead.": {},
   "Exhausted": {},
   "Exothermic": {},
+  "Exotic {type}": {
+    "hint": "a Calling Bell in a list of bells - Exotic and the type it calls, e.g. \"Exotic Grass\""
+  },
+  "Exotic {type} Calling Bell": {
+    "hint": "an item's name - a bell rung in the Safari Zone to call an Exotic Yakkamon of {type}, e.g. \"Exotic Grass Calling Bell\""
+  },
   "Exotic {type} charm": {
     "hint": "a charm's name - {type} is a Yakkamon type, e.g. \"Exotic Grass charm\""
   },
@@ -1510,7 +1600,6 @@
   "Expansion time": {
     "hint": "alt text for the clock beside how long an expansion takes"
   },
-  "Expansion {level}": {},
   "Expansions cost too much": {},
   "Expect artwork, mechanics and even names to change often. We'll do our best not to take anything away, so play as much as you like and tell us what you think.": {},
   "Expert Gatherer": {},
@@ -1544,6 +1633,9 @@
   "Farm Spots {used}/{spots}": {
     "hint": "Farm House card - {used} Yakkamon are out on the farm of the {spots} Farm Spots the player has"
   },
+  "Farm {count}/{cap}": {
+    "hint": "Squad screen tab - the farming squad, with its Yakkamon against its slots, as in Farm 8/10"
+  },
   "Farmer": {
     "hint": "a Yakkamon's role - it works the farm and never battles"
   },
@@ -1554,6 +1646,7 @@
     "hint": "a Farmer's archetype - its work skills help at any job, no one trade"
   },
   "Farming": {},
+  "Farming Chargrass": {},
   "Farming Fire Fruits": {},
   "Farming Grass": {},
   "Farming Psycrops": {},
@@ -1628,6 +1721,9 @@
   "Fight it": {
     "hint": "button - start the battle against the wild Yakkamon"
   },
+  "Fight {count}/{cap}": {
+    "hint": "Squad screen tab - the fighting squad, with its Yakkamon against its slots, as in Fight 8/10"
+  },
   "Fighter": {
     "hint": "a Yakkamon's role - it battles and never works the farm"
   },
@@ -1651,6 +1747,9 @@
     "hint": "screen-reader name of the Squad screen's row of type filter discs"
   },
   "Final Blossom": {},
+  "Find it": {
+    "hint": "gym row button - the Yakkamon this gym's last win called is waiting uncaught in the Safari; the press takes the player to it"
+  },
   "Find it above the {gym}": {
     "hint": "{gym} is a gym's name, e.g. \"Clover West Gym\""
   },
@@ -1719,6 +1818,9 @@
   "Flying": {},
   "Follish": {},
   "Food": {},
+  "Food|crafting shelf heading": {
+    "hint": "heading over a crafting building's dishes"
+  },
   "For 12s, all allies deal additional low Spirit damage with their autoattacks.": {},
   "For 12s, all allies heal 5% of their max HP after using a skill.": {},
   "For 12s, all allies' autoattacks deal additional low Electric and Wind damage.": {},
@@ -1739,6 +1841,9 @@
   "For 6s, gain +20% Skill Gauge whenever target Bug ally uses a skill.": {},
   "For sale": {
     "hint": "market card switch - listings of this resource, with how many"
+  },
+  "For the farm": {
+    "hint": "heading over the workshop's pieces placed on the farm (hot spring, feeder, bells)"
   },
   "For this battle, Water or Dragon Yakkamon gain +20% DEF/SPD. All others lose 20% DEF/SPD.": {},
   "For this battle, all allies gain +10 ATK/DEF. All enemies lose 10 ATK/DEF.": {},
@@ -1778,6 +1883,8 @@
   "Found hunting in the {grounds}": {},
   "Foundry Contract": {},
   "Foundry Order": {},
+  "Four bags of Chargrass Feed for fighters between bouts.": {},
+  "Four bags of Firefruit Feed and three of Mineral Feed for a trainer's travelling kit.": {},
   "Four bags of Mineral Feed for a quarry crew's rock types.": {},
   "Four bags of Plant Feed for a neighbour whose grass types eat faster than the meadow grows.": {},
   "Four berries for a jam kitchen.": {},
@@ -1797,6 +1904,9 @@
   "Free": {
     "hint": "offer sheet line - making an offer costs the bidder nothing"
   },
+  "Free slot": {
+    "hint": "why Best team suggests a Yakkamon - the squad has an empty slot it can take"
+  },
   "Friendly": {
     "hint": "tag on a Safari Zone Yakkamon that never runs away"
   },
@@ -1814,6 +1924,7 @@
   "Front": {
     "hint": "a place in the gym defence line - the one attackers meet first"
   },
+  "Front|battle line spot": {},
   "Fruit Basket": {},
   "Fruit Tart": {},
   "Fruity Friend": {},
@@ -1830,7 +1941,8 @@
   "Full!": {
     "hint": "on the Safari map, under a zone - it holds every Yakkamon it can store"
   },
-  "Fully recover stamina after Socialising.": {},
+  "Fully restore stamina at 0 if not fed since that rest.": {},
+  "Fully restore stamina.": {},
   "Fumafox": {},
   "Furry Swipes": {},
   "G'day trainers\n\n**4 new yakkamon** have been spotted in the *Grasslands* area. Prepare your bait and monsters to go hunting.\n- Bring berries\n- Rest your squad first\n> Field notes at https://docs.yakkamon.com": {
@@ -1839,29 +1951,33 @@
   "GOT IT": {
     "hint": "button on the shut Safari Zone's modal - closes it"
   },
-  "Gain +1 Berry every 3 harvests.": {},
+  "Gain +1 Berry every 3 pickings.": {},
   "Gain +1 Berry for every 3 Berries gathered.": {},
   "Gain +1 Psycrop for every 4 Psycrops grown.": {},
   "Gain +1 Stone for every 3 Stone gathered.": {},
   "Gain +1 Water for every 3 Water gathered.": {},
   "Gain +1 Wood for every 3 Wood gathered.": {},
+  "Gain +1 stamina chunk for 1h.": {},
+  "Gain +1 stamina chunk for 2h.": {},
   "Gain +10% work speed per hour worked, up to +100%. Working another job resets progress.": {},
   "Gain +100 DEF and +100 SPD for 6s. Then Exhaust yourself for 6s.": {},
   "Gain +100 DEF for 12s. You cannot autoattack during this time.": {},
   "Gain +100% XP.": {},
-  "Gain +100% work speed as the only worker at a job site.": {},
   "Gain +120 DEF for 12s. This bonus decays by 12 every second.": {},
   "Gain +120 DEF. This bonus decays by 5 every second.": {},
+  "Gain +2 stamina chunks for 1h.": {},
   "Gain +20 SPD for each Water ally.": {},
   "Gain +20% ATK for 12s. Taking damage adds +5% ATK until expiry.": {},
   "Gain +20% ATK for each allied Brazito.": {},
   "Gain +25% ATK and Exhaust yourself for this battle.": {},
   "Gain +3 ATK every second for this battle. Taking damage removes this buff.": {},
+  "Gain +3 maximum stamina chunks for 4h. Does not stack.": {},
   "Gain +30 DEF and Taunt all Electric enemies for this battle.": {},
   "Gain +30 SPD and a 50% chance to dodge incoming autoattacks for 12s.": {},
   "Gain +30 SPD.": {},
   "Gain +30% ATK for 24s. You cannot Shift or be Shifted during this time.": {},
   "Gain +30% SPD for 12s.": {},
+  "Gain +4 stamina chunks for 30m.": {},
   "Gain +50 DEF for 12s.": {},
   "Gain +50 SPD and Exhaust yourself for this battle.": {},
   "Gain +50 SPD for 12s. Then Exhaust yourself for 6s.": {},
@@ -1896,9 +2012,11 @@
     "hint": "a delivery candidate's status - on a gathering job"
   },
   "Gathering Berries": {},
+  "Gathering Clay": {},
   "Gathering Node": {
     "hint": "category label under a gather node's name"
   },
+  "Gathering Stone": {},
   "Gathering Water": {},
   "Gathering Wood": {},
   "Gathering {resource}": {
@@ -1941,6 +2059,9 @@
     "hint": "the squad picker - this Yakkamon leaves the squad and goes home"
   },
   "Goes straight to your balance when claimed.": {},
+  "Goes to the gym": {
+    "hint": "the squad picker - this Fighter leaves the fighting squad and goes back to the gym"
+  },
   "Gold Food Box": {},
   "Gold Loot Box": {},
   "Gold Referral Box": {},
@@ -1956,6 +2077,9 @@
   "Gooey": {},
   "Got it": {
     "hint": "button - close an explainer the player has read"
+  },
+  "Go|travel to a place": {
+    "hint": "button on a Calling Bell's place row - travel to that Safari zone"
   },
   "Grand Pantry": {},
   "Grass": {},
@@ -2034,6 +2158,7 @@
   "Guild Rations": {},
   "Guildhall Beams": {},
   "Gust": {},
+  "Gym Feast": {},
   "Gym battle history": {
     "hint": "screen-reader name of the plaque button"
   },
@@ -2045,6 +2170,9 @@
   },
   "Gyms won": {
     "hint": "a gym card's stat label - other players' gyms this trainer beat"
+  },
+  "Gym|in the gym": {
+    "hint": "Squad table switch - only the Fighters in the gym, outside the fighting squad"
   },
   "HP": {
     "hint": "market table column - maximum health, abbreviated"
@@ -2133,6 +2261,9 @@
   "Hi {name},": {
     "hint": "greeting that opens the team's welcome note - {name} is the trainer's name"
   },
+  "Hide": {
+    "hint": "button on the level-up guide on a Yakkamon's card - puts the guide away for good"
+  },
   "Hide Away": {},
   "Hide Fighters at home": {
     "hint": "Battles screen button - fold the Fighters at home away again"
@@ -2185,6 +2316,9 @@
   "Homebody": {
     "hint": "a Farmer's archetype - its work skills are about resting, idling and company"
   },
+  "Home|in the house": {
+    "hint": "Squad table switch - only the Farmers at home, outside the farming squad"
+  },
   "Hooray!": {
     "hint": "button closing the community legendary's congratulations card"
   },
@@ -2220,6 +2354,9 @@
   },
   "How much less each hit takes off it.": {
     "hint": "Codex Guide, what Defence does"
+  },
+  "How much work a Farmer can do before it rests. Its archetype sets the bar it starts with: a Tank's is the longest. Its growth tier adds more each level.": {
+    "hint": "the explanation behind the information button beside Stamina on the Squad table - Tank is one of the archetypes"
   },
   "How the catch works": {
     "hint": "title of the card that says how the legendary Yakkamon everyone is fighting gets caught"
@@ -2260,6 +2397,9 @@
   "In battle: {effect}": {
     "hint": "an item-card benefit line - {effect} is the item's battle blurb, e.g. \"Heals 30% HP\""
   },
+  "In squad": {
+    "hint": "caps label before the type counts over the Squad table - how many Farmers of each type are in the farming squad"
+  },
   "In the Fighting Pen": {
     "hint": "market Yakkamon page, after buying - a Fighter, now in the Fighting Pen on the reader's farm"
   },
@@ -2279,25 +2419,21 @@
     "hint": "Codex page - what the number beside the paw counts: how many of this species the player has in their squad"
   },
   "Increase all Rock Yakkamon's work speed by 10%.": {},
-  "Increase other Yakkamon's work speed by 5%.": {},
-  "Increase resting speed by 20%.": {},
-  "Increase resting stamina recovery speed by 50%.": {},
-  "Increase sleep recovery speed by 30%.": {},
-  "Increase stamina recovery speed by 20%.": {},
-  "Increase stamina recovery speed by 50%.": {},
+  "Increase all Yakkamon's work speed by 5%.": {},
+  "Increase other farming Yakkamon's work speed by 15%.": {},
+  "Increase other working Yakkamon's work speed by 5%.": {},
+  "Increase other working Yakkamon's work speed by 5%. Does not speed up digging.": {},
   "Increase the Power of all Electric skills by 30 for 12s.": {},
   "Increase the Power of all Water skills by 30 for this battle.": {},
-  "Increase the stamina recovery speed of other resting Yakkamon by 20%.": {},
-  "Increase the work speed of other Yakkamon by 5%.": {},
-  "Increase the work speed of other farming Yakkamon by 15%.": {},
+  "Increase the work speed of Yakkamon on the same job by 10%.": {},
   "Increase training speed by 50%.": {},
   "Increase work speed by 100%.": {},
   "Increase work speed by 20%.": {},
   "Increase work speed by 20%. Aura: 5%.": {},
+  "Increase work speed by 200%.": {},
   "Increase work speed by 200%. Increase stamina consumption by 20%.": {},
   "Increase work speed by 30%.": {},
   "Increase work speed by 40%.": {},
-  "Increase work speed by 50% while no other Yakkamon has the same job.": {},
   "Increase work speed by 50%.": {},
   "Increase work speed by 50%. Daytime: Reduce work speed by 50%.": {},
   "Inferno": {},
@@ -2333,7 +2469,7 @@
   "Irrigating - its job stops if delivered": {
     "hint": "a delivery candidate's status - a water type watering the crop plots around it"
   },
-  "Irrigating or Gathering Water: Increase work speed by 100%.": {},
+  "Irrigating or Gathering Water": {},
   "Irrigating the plots": {
     "hint": "a monster's status line - a water type watering the crop plots around it"
   },
@@ -2405,6 +2541,15 @@
   },
   "Jobs": {},
   "Jobs consume twice as much stamina and produce twice as many resources.": {},
+  "Jobs that need a type": {
+    "hint": "title of the explanation of the type counts over the Squad table"
+  },
+  "Jobs|work a squad can do": {
+    "hint": "Best team footer - how many kinds of farm work the farming squad can do"
+  },
+  "Job|what a Yakkamon is doing": {
+    "hint": "Squad table column - what a Farmer is doing right now"
+  },
   "Join the battle": {
     "hint": "the button that joins the fight against the raid's legendary Yakkamon"
   },
@@ -2469,9 +2614,7 @@
   "Leave it": {
     "hint": "decline-offer sheet - close the sheet and leave the offer standing"
   },
-  "Left in your purse": {
-    "hint": "buy sheet line - the reader's FLOWER balance after the purchase"
-  },
+  "Left in your purse": {},
   "Legendary": {
     "hint": "skill rarity tier"
   },
@@ -2632,7 +2775,12 @@
   "Make room for {name}": {
     "hint": "the squad picker's title - the squad is full, choose who {name} takes the place of"
   },
-  "Making Chargrass": {},
+  "Make {count} change": {
+    "hint": "Best team button - make the ticked squad changes"
+  },
+  "Make {count} changes": {
+    "hint": "Best team button - make the ticked squad changes"
+  },
   "Malandrix": {},
   "Manage": {
     "hint": "sell picker tile button - go to My trades to change or end this Yakkamon's listing"
@@ -2650,8 +2798,14 @@
     "hint": "display theme choice - follow the phone or computer's own setting"
   },
   "Match {price}": {},
+  "Materials": {
+    "hint": "heading over the workshop's crafted building materials (lumber, ore, bricks)"
+  },
   "Max": {
     "hint": "the XP readout at the level cap"
+  },
+  "Max level": {
+    "hint": "heading of a Yakkamon's Levels tab when it has reached the highest level there is"
   },
   "Maximum Trainer Level reached. Unlock Island {island} to progress beyond Trainer Level {cap}.": {
     "hint": "shown at the island's trainer level cap - {cap} is the level, {island} the next island's number"
@@ -2667,6 +2821,7 @@
   "Middle": {
     "hint": "a place in the gym defence line"
   },
+  "Middle|battle line spot": {},
   "Mighty Glare": {},
   "Mimic": {},
   "Mind Shuffle": {},
@@ -2692,7 +2847,6 @@
   "Missing: {feeds}": {
     "hint": "a feeder's warning - {feeds} lists the feeds (e.g. \"Mineral Feed, Energy Feed\") a working Yakkamon needs and no feeder holds"
   },
-  "Mission": {},
   "Mistmere East Gym": {},
   "Mistmere Far East Gym": {},
   "Mistmere Far West Gym": {},
@@ -2754,9 +2908,6 @@
   "NEXT": {
     "hint": "the Safari welcome's first page button - turns to the second page"
   },
-  "NEXT CONTRACT": {
-    "hint": "quest type badge, uppercase - the card that says what brings the next contract"
-  },
   "Name": {
     "hint": "sort-by option - alphabetical"
   },
@@ -2774,9 +2925,6 @@
   },
   "Nearly yours!": {
     "hint": "pops over a Yakkamon in the Safari Zone's Feed modal after a feed that did not catch it - one more feed should do it"
-  },
-  "Need to Expand": {
-    "hint": "the short row title of the card that says the next contract waits on an expansion"
   },
   "Need {types}": {
     "hint": "crop picker tile - the partner type the squad lacks for this crop; {types} is a monster type, 'Need Fire'"
@@ -2815,6 +2963,9 @@
   "New offer on your {name}": {
     "hint": "farm log - another trainer made an offer to buy the reader's Yakkamon {name}"
   },
+  "New type": {
+    "hint": "why Best team suggests a Farmer - the farming squad has nobody of its type yet (the type's icon stands before it)"
+  },
   "New username": {
     "hint": "label above the new-username field"
   },
@@ -2826,24 +2977,20 @@
   "Next": {
     "hint": "tag on the skill chosen ahead - it fires when the bar fills"
   },
-  "Next Package": {
-    "hint": "the short row title of the card that says the next contract waits on an expansion"
-  },
   "Next Yakkamon": {
     "hint": "arrows on the charms-ready notice - show the previous / next Yakkamon that can be levelled up"
   },
   "Next change in {days} days": {
     "hint": "on the change-username screen while the 30-day wait runs"
   },
+  "Next charge in {time}": {
+    "hint": "a hot spring's card - {time} is a wait like \"23m 12s\""
+  },
   "Next contract": {
     "hint": "button on a delivered contract's card - go to the next contract"
   },
   "Next contract in {wait}": {},
-  "Next package at 00:00 UTC": {},
   "Next reward available in {wait}": {},
-  "Next up": {
-    "hint": "column heading over the reminder card's text, beside Rewards"
-  },
   "Next|next item in a list": {},
   "Nibble": {},
   "Nice!": {},
@@ -3068,8 +3215,11 @@
     "hint": "market Yakkamon page, after buying - the Yakkamon is now standing on the reader's farm"
   },
   "Once early access ends, Legendaries will be released into the wild.": {},
-  "Once per completed rest, fully restore stamina at 0 if not fed since that rest.": {},
+  "Once per completed rest": {},
   "Ondi": {},
+  "One charge every {time}": {
+    "hint": "a hot spring's card - {time} is a duration like \"1h\""
+  },
   "One clay from the new pits. Dig carefully - a pit does not refill.": {},
   "One fire charm for a smith's hearth.": {},
   "One fire charm for a smith's second hearth.": {},
@@ -3084,6 +3234,9 @@
   "One meal fills their stamina right up.": {},
   "One mint per eligible trainer per wave. Being in an earlier wave does not use up your place in a later one.": {},
   "One more lump of ore for the smith.": {},
+  "One number for how strong a Yakkamon is in a fight. It counts Attack, Defence and Health.": {
+    "hint": "the explanation behind the information button beside Power on the Squad table"
+  },
   "One ore and one clay brick for a workshop being fitted out.": {},
   "One ore and twenty firefruit for a glassblower's furnace.": {},
   "One ore and two clay bricks for a bridge builder.": {},
@@ -3102,6 +3255,7 @@
     "hint": "under the community bar - there is only one; {name} is the sleeping Yakkamon everyone feeds"
   },
   "Only for battle": {},
+  "Only one on this kind of job": {},
   "Only what the earlier waves left - the wave may never open if the supply is gone.": {},
   "Open": {
     "hint": "button opening the Feeder screen from a feeder's card"
@@ -3160,7 +3314,7 @@
   "Ore Twenty": {},
   "Ore, Half a Dozen": {},
   "Orodoron": {},
-  "Other working Yakkamon gain +5% work speed. Does not speed up digging.": {},
+  "Other Yakkamon gain +1 stamina chunk for 1h after resting.": {},
   "Other {name} for sale": {},
   "Other|survey choice": {
     "hint": "a survey choice for a reason not in the list"
@@ -3179,6 +3333,9 @@
   "Overview": {},
   "Owner": {
     "hint": "market Yakkamon page - the trainer it belongs to"
+  },
+  "PICK UP": {
+    "hint": "button - take a finished Calling Bell off the farm into the bag"
   },
   "PLACEHOLDER": {
     "hint": "dev stand-in until species descriptions are written - leave as is"
@@ -3273,6 +3430,9 @@
   "Potter's Order": {},
   "Poulterstrike": {},
   "Pounce": {},
+  "Power": {
+    "hint": "Squad table column - one number for how strong a Fighter is overall"
+  },
   "Pre-registered on yakkamon.com? Enter your email and we'll send you a code to confirm it's you - then you'll create a password for signing in from now on.": {},
   "Pre-registered with Google? Head back and use the Google sign-in button - no password needed.": {},
   "Pre-registered? Set up your password here": {},
@@ -3424,6 +3584,7 @@
   "Reduce target enemy's SPD by 80 for 12s.": {},
   "Reef Stream": {},
   "Referral Boxes": {},
+  "Refill stamina over an hour, whatever its job.": {},
   "Refill the clay pit": {
     "hint": "a job on the Jobs tab - a bug or rock type digging a mined-out clay pit to refill it"
   },
@@ -3445,7 +3606,6 @@
   "Regenerate bushes": {
     "hint": "a job on the Jobs tab - a grass type speeding the regrowth of tapped-out berry bushes"
   },
-  "Regenerate stamina as if sleeping, regardless of current job.": {},
   "Regenerate trees": {
     "hint": "a job on the Jobs tab - a grass type speeding the regrowth of tapped-out trees"
   },
@@ -3523,6 +3683,9 @@
   "Replace {name}": {
     "hint": "the squad picker's title - choose who takes {name}'s place in the squad"
   },
+  "Replace|this squad member": {
+    "hint": "Make room button on a squad member's row - this one leaves the squad and the chosen newcomer takes its place"
+  },
   "Replay": {},
   "Replay - {challenger}": {},
   "Repost": {
@@ -3548,7 +3711,6 @@
   "Resists": {},
   "Resonance": {},
   "Resources": {},
-  "Rest 150% faster, but recover only 50% of maximum stamina.": {},
   "Resting": {
     "hint": "a monster's status line"
   },
@@ -3587,10 +3749,17 @@
   "Reward claimed!": {
     "hint": "lands on a contract or quest's card as its reward is paid"
   },
+  "Reward waiting": {},
   "Rewards": {
     "hint": "level-up tray heading - the resources the level paid"
   },
   "Rightful Place": {},
+  "Ring bell": {
+    "hint": "gym row button - this gym was won and its bell, out in the Safari, has not been rung yet; the press takes the player to the bell"
+  },
+  "Ring it in one of these areas and a new friend will come running.": {
+    "hint": "what a Calling Bell does - shown beside the list of Yakkamon it can call"
+  },
   "Ring this gym's bell in the Safari first": {
     "hint": "bubble over a greyed Fight button - the gym was won and its bell, out in the Safari, has not been rung yet"
   },
@@ -3680,6 +3849,9 @@
   "See all": {
     "hint": "button on a dashboard card - open the whole list"
   },
+  "See all bells": {
+    "hint": "link at the foot of the Safari's bell tray - opens every Calling Bell the player holds"
+  },
   "Seed Throw": {},
   "Seeing it grow": {},
   "Seen here most": {
@@ -3753,6 +3925,9 @@
   "Send to Gym": {
     "hint": "button under a Hybrid Yakkamon's card - it leaves the farm and becomes a Fighter at the gym"
   },
+  "Send to the gym": {
+    "hint": "button - a Fighter leaves the fighting squad for the gym, where Fighters outside the squad stay"
+  },
   "Set quota": {
     "hint": "Feeder screen button - keep this many of the feed in the feeder as a standing request"
   },
@@ -3775,6 +3950,7 @@
   },
   "Share is the button right below": {},
   "Share your link": {},
+  "Sharing a job site": {},
   "Shatter": {},
   "Shed Timber": {},
   "Shell Shattering": {},
@@ -3808,6 +3984,9 @@
   "Show more": {
     "hint": "market list - try the next page of rows again after it failed"
   },
+  "Show on map": {
+    "hint": "button - open the Safari map with the zones a Calling Bell rings in marked"
+  },
   "Show skills": {},
   "Shredder": {},
   "Sign Up": {
@@ -3832,6 +4011,7 @@
   "Silver Resource Box": {},
   "Six a Side": {},
   "Six bags of Energy Feed for a psychic circle that will not break for lunch.": {},
+  "Six bags of Firefruit Feed for a gym that trains past dark.": {},
   "Six berries for a jam kitchen stocking up before the season turns.": {},
   "Six berries for a picnic the whole far shore is coming to.": {},
   "Six bundles of grass for the stables on the far shore.": {},
@@ -3857,10 +4037,10 @@
   "Skip song": {
     "hint": "small button that skips the current background music to the next song"
   },
+  "Skip this contract?": {},
   "Skip|tutorial hint": {},
   "Sky Dive": {},
   "Sleep Spore": {},
-  "Sleeping": {},
   "Sleepy": {},
   "Slippy Slide": {},
   "Slowth": {},
@@ -3920,6 +4100,9 @@
     "hint": "tag on the Feeder screen's \"Who eats\" row - some Yakkamon eat from feeders and some do not"
   },
   "Some Yakkamon only come out in the Safari Zone after dark.": {},
+  "Some jobs on your farm can only be done by one type, like mining by a Rock type. The number is how many of that type are in your farming squad. 0 means that job has nobody to do it.": {
+    "hint": "the explanation behind the information button beside the type counts over the Squad table"
+  },
   "Some of what you did couldn't be saved, so it was undone.": {},
   "Someone has set up a gym in this area. Clear it to unlock what is here.": {
     "hint": "the first tap on a gym standing in a locked part of a Safari zone"
@@ -3937,6 +4120,7 @@
   "Space plays the same board again": {},
   "Spare Logs": {},
   "Spare Lumber": {},
+  "Sparring Supper": {},
   "Spawn a Yakkamon": {
     "hint": "title of the dev-only picker that makes a chosen Yakkamon appear in the Safari zone"
   },
@@ -3977,6 +4161,9 @@
   "Squad": {
     "hint": "button - jump from a Codex page to that Yakkamon in the squad"
   },
+  "Squad|in a squad": {
+    "hint": "Squad table switch - only the Yakkamon in the squad"
+  },
   "Stab": {},
   "Stable Rations": {},
   "Stack and Snack": {},
@@ -3984,6 +4171,9 @@
   "Stalker": {},
   "Stamina": {
     "hint": "sort-by option - the farm stamina bar, fullest first"
+  },
+  "Stamina at Lv {level}": {
+    "hint": "a Farmer's card - how many stamina slots it will have at its top level, e.g. \"Stamina at Lv 10\""
   },
   "Stampede": {},
   "Standard": {
@@ -4003,9 +4193,7 @@
     "hint": "title of the starter egg's hatch"
   },
   "Starter materials. Enough to break the first ground.": {},
-  "Starting": {
-    "hint": "where a contract package came from - the account's first package"
-  },
+  "Starting": {},
   "Starts {time}": {
     "hint": "a legendary raid not open yet - {time} is a date and time on the player's own clock"
   },
@@ -4022,9 +4210,7 @@
   "Stay and watch": {
     "hint": "button that keeps the player watching a fight their own Yakkamon have all fallen in"
   },
-  "Stays up": {
-    "hint": "offer sheet line - how long the offer stands"
-  },
+  "Stays up": {},
   "Steal 20 DEF from target enemy. Then deal low damage.": {},
   "Steal 30 ATK from target enemy for 12s.": {},
   "Steal target enemy's potion. Fails if you already carry one.": {},
@@ -4037,7 +4223,6 @@
   "Stock it with feed. A Yakkamon whose stamina runs out at its job comes here, eats a meal and goes back to work.": {},
   "Stockpile": {},
   "Stone": {},
-  "Stone Mining": {},
   "Stone Order": {},
   "Stone Sacks": {},
   "Stone Ten": {},
@@ -4049,12 +4234,16 @@
     "hint": "button on the Jobs tab - take the Yakkamon off its current job"
   },
   "Storage Pouch": {},
+  "Storage Upgrade": {},
   "Storage Upgrade 1": {},
   "Storage Upgrade 2": {},
   "Storage Upgrade 3": {},
   "Storage Upgrade 4": {},
   "Storage Upgrade 5": {},
   "Storage Upgrade 6": {},
+  "Storage|crafting shelf heading": {
+    "hint": "heading over the workshop's storage bin upgrades"
+  },
   "Storm Blast": {},
   "Storm Charged": {},
   "Storm Conduit": {},
@@ -4106,6 +4295,9 @@
   },
   "Supported networks": {},
   "Sure Charm Feed": {},
+  "Sure catch": {
+    "hint": "a button in the Safari Zone's Feed modal - pays a little more of the Yakkamon's feed to catch it at once, every time"
+  },
   "Swamp Water": {},
   "Swap": {
     "hint": "button - choose which equipped skill a new one replaces"
@@ -4113,9 +4305,6 @@
   "Swap with target ally. Both gain +20 ATK.": {},
   "Swap with target ally. Both gain +20% Skill Gauge.": {},
   "Swap with target ally. That ally gains +100 DEF for 12s.": {},
-  "Swap|trade places": {
-    "hint": "button - choose another Yakkamon for the picked-up one to trade places with"
-  },
   "Swarm": {},
   "Sweet wild berries. Quick to pick, quicker to fruit again.": {},
   "Swift": {
@@ -4202,6 +4391,9 @@
   "Team Switcheroo": {},
   "Team Wildfire": {},
   "Team tired": {},
+  "Team {count}/{max}": {
+    "hint": "a Calling Bell being built - how many Yakkamon are working on it out of how many it takes, e.g. \"Team 2/4\""
+  },
   "Teleport": {},
   "Ten bags of Energy Feed for the guild's dragons - the dearest meal on the island.": {},
   "Ten bags of Mineral Feed for the quarry's whole crew, water types included.": {},
@@ -4237,6 +4429,7 @@
   "The 3 trainers who deal the most damage win {first}, {second} and {third} gems": {},
   "The Champion": {},
   "The Gauntlet": {},
+  "The Hot Spring is refilling": {},
   "The Lumber Yard Opens": {},
   "The Rock Wall": {},
   "The Ronin Wave": {},
@@ -4283,6 +4476,9 @@
   "The front ally gains 100 Shield for 12s.": {},
   "The game reloads in the language you pick.": {},
   "The gates are open. Explore the farm, put your squad to work and expand your land. This is where we will post what is new.": {},
+  "The job a Yakkamon's skills are best at. A Forester's skills help most while chopping wood. A Farmhand's skills help at any job.": {
+    "hint": "the explanation behind the information button beside Trade on the Squad table - Forester and Farmhand are two of the trades"
+  },
   "The market is paused": {
     "hint": "market - the team has paused trading; taking down and collecting still work"
   },
@@ -4334,6 +4530,7 @@
   "Thorned Crown": {},
   "Thorny fields beyond the meadow, with a brook running through.": {},
   "Three arok trading stuns - survive the headbutts.": {},
+  "Three bags each of Chargrass and Firefruit Feed for a title fight.": {},
   "Three berries for a market stall. Both bushes will need picking.": {},
   "Three berries to fill a pantry before the cold sets in.": {},
   "Three clay bricks for a bridge footing.": {},
@@ -4397,6 +4594,9 @@
   "Tier S": {
     "hint": "species offer condition - only the best growth tier, S"
   },
+  "Tier {n}": {
+    "hint": "a storage upgrade's tier number on its shelf row"
+  },
   "Tier {tier}": {
     "hint": "release sheet reason to keep it - {tier} is its growth tier letter, A or S"
   },
@@ -4406,6 +4606,7 @@
   "Tier {tier}, {build}": {
     "hint": "sell page, under the Yakkamon - its growth tier and its build"
   },
+  "Tier|growth tier": {},
   "Timber Baron": {},
   "Timber Order": {},
   "Timber Topper": {},
@@ -4480,9 +4681,10 @@
   "Toxic Blood": {},
   "Tracker: finds wild Yakkamon more often": {},
   "Trade": {},
-  "Trainer Centre": {
-    "hint": "label of the icon button beside the legendary Yakkamon's throw - opens the Trainer Centre"
+  "Trade|a Farmer's best job": {
+    "hint": "Squad table column - the job a Farmer's skills are best at (Forester, Miner, Farmhand...)"
   },
+  "Trainer Centre": {},
   "Trainer Level": {
     "hint": "a gym card's stat label - the owner's Trainer Level"
   },
@@ -4492,10 +4694,10 @@
   "Trainer Level {level}|what a lock asks": {
     "hint": "under a locked Safari zone's padlock on the map - the Trainer Level the Safari opens at"
   },
-  "Trainer Lv {level}": {},
   "Trainer Name": {},
   "Trainer Rewards": {},
   "Trainer name": {},
+  "Trainer's Tonic": {},
   "Trainers": {
     "hint": "label over how many trainers took part in a special event"
   },
@@ -4607,8 +4809,14 @@
   "Type a name": {
     "hint": "the name field's placeholder, while it is empty"
   },
+  "Type cover": {
+    "hint": "Squad table - how many of the farming squad's Farmers are of each type the farm's work needs"
+  },
   "Types": {
     "hint": "Codex tab - the guide to every type's strengths and weaknesses"
+  },
+  "Type|a Yakkamon's type": {
+    "hint": "Squad table column - a Yakkamon's type (Grass, Rock...), which decides the farm jobs it can do"
   },
   "Typhoon": {},
   "Tyranny": {},
@@ -4631,6 +4839,9 @@
   },
   "Undercut {price}": {},
   "Undiscovered": {},
+  "Undo": {
+    "hint": "button - take back the Best team changes just made"
+  },
   "Unique Pattern": {},
   "Unknown Yakkamon": {
     "hint": "alt text for a Yakkamon not yet caught"
@@ -4659,9 +4870,7 @@
     "hint": "button on a pinned item's card - takes it off the farm's shortcut bar; pairs with \"Pin to bar\""
   },
   "Unsleeping": {},
-  "Until accepted or withdrawn": {
-    "hint": "offer sheet line - how long the offer stands"
-  },
+  "Until accepted or withdrawn": {},
   "Until caught, it comes with every {n}rd arrival of new Yakkamon by night - the clock's or a spawn's. A bait can draw it any time, at a long shot.": {
     "hint": "hover text in the Safari guide - a rare that comes with every Nth arrival of new Yakkamon dealt by night, the clock's or a spawn's, until caught"
   },
@@ -4712,9 +4921,6 @@
   "VIP gets {percent}% off every pack": {},
   "VIP x{times}": {
     "hint": "badge on a VIP member's snack count, meaning each counts this many times, e.g. \"VIP x2\""
-  },
-  "VS|versus": {
-    "hint": "versus - between the player's battle line and the enemy's"
   },
   "Venomous Bite": {},
   "Venomous Jaws": {},
@@ -4862,12 +5068,24 @@
     "hint": "the Well Fed buff's name on the Yakkamon's card"
   },
   "Whale Pack": {},
+  "What Power means": {
+    "hint": "screen-reader name of the information button beside the Power heading on the Squad table"
+  },
+  "What Stamina means": {
+    "hint": "screen-reader name of the information button beside the Stamina heading on the Squad table"
+  },
+  "What Trade means": {
+    "hint": "screen-reader name of the information button beside the Trade heading on the Squad table"
+  },
   "What do you like most?": {},
   "What draws it": {
     "hint": "codex heading - what brings this species onto the player's land"
   },
   "What is early access?": {
     "hint": "title of the page explaining early access to a new trainer"
+  },
+  "What the type counts mean": {
+    "hint": "screen-reader name of the information button beside the type counts over the Squad table"
   },
   "What would you like to see improved?": {},
   "What's getting in the way?": {},
@@ -4881,7 +5099,6 @@
   },
   "Which Yakkamon do you want to sell?": {},
   "Which one would you like to level up?": {},
-  "While above 75% stamina, increase work speed by 200%.": {},
   "Whirlpool": {},
   "Whitelists were finalised on 10 September. See {docs} for how each wave was picked, and the {ronin} for the Ronin team's list.": {},
   "Who caught {yakkamon}?": {
@@ -4891,6 +5108,9 @@
     "hint": "Feeder screen row and card title - which Yakkamon eat from feeders"
   },
   "Who it hits": {},
+  "Who should {name} replace?": {
+    "hint": "the Squad table's title while the squad is full - choose which squad member {name}, the newcomer, takes the place of"
+  },
   "Who's home ({count})": {
     "hint": "Farm House button - {count} is how many Yakkamon are in the house (\"99+\" past 99)"
   },
@@ -4945,7 +5165,6 @@
   "Wood refined at the lumber yard, squared up and ready for real building.": {},
   "Woody Snack": {},
   "Woogett": {},
-  "Work twice as fast while sharing a node with another Yakkamon.": {},
   "Worked by": {
     "hint": "stat label - the value is the name of the monster working here"
   },
@@ -4961,7 +5180,6 @@
   "Working": {
     "hint": "a monster's status line"
   },
-  "Working Yakkamon have a 10% chance to not use stamina.": {},
   "Working...": {
     "hint": "market sheet button while the server is answering"
   },
@@ -4999,7 +5217,6 @@
     "hint": "market tab - trading Yakkamon is not open yet"
   },
   "Yakkamon Hunters": {},
-  "Yakkamon doing the same job work 10% faster.": {},
   "Yakkamon home": {},
   "Yakkamon inside rest and recover stamina.": {},
   "Yakkamon is in closed alpha while we build it. Only accounts with alpha access can play right now.": {},
@@ -5100,6 +5317,9 @@
   },
   "You: {count} snack": {},
   "You: {count} snacks": {},
+  "Your Bells": {
+    "hint": "screen title - every Calling Bell the player holds"
+  },
   "Your FLOWER stays safe in your account. Withdrawals will open once early access ends and our systems are finalised and secured.": {},
   "Your Hunter's work": {},
   "Your battle against {name}'s gym isn't finished. Resume it from Battles, then you can level up.": {},
@@ -5119,6 +5339,9 @@
   "Your damage": {
     "hint": "label over the damage this player dealt the legendary Yakkamon"
   },
+  "Your defence": {
+    "hint": "column heading on the edit defence sheet - the three who defend the player's gym"
+  },
   "Your farm is open in another tab or window. You can play in one at a time.": {},
   "Your fight with a wild Yakkamon isn't finished. Resume it from Battles, then you can level up.": {},
   "Your fighting team hangs out here, itching for a scrap. Any extra Fighters wait at the gym.": {},
@@ -5131,7 +5354,6 @@
   "Your hardest hitter is {name}": {
     "hint": "Codex Guide, the line about the player's own Fighter with the most Attack - {name} is that Yakkamon"
   },
-  "Your line": {},
   "Your monsters kept at it for {duration} while you were away.": {},
   "Your next reward is ready to claim!": {},
   "Your offer on {name} was declined": {
@@ -5148,6 +5370,7 @@
   "Your snacks": {
     "hint": "label over the snacks this player fed the sleeping Yakkamon"
   },
+  "Your team": {},
   "Your top Attack once levelled": {
     "hint": "catch card chip - once levelled, this Fighter will have more Attack than any of the player's other Fighters"
   },
@@ -5274,6 +5497,9 @@
   "{ability} from {monster}": {
     "hint": "a Yakkamon inside another's aura skill - {ability} is the skill's name, {monster} the species of the Yakkamon it comes from"
   },
+  "{ability} · {monster}": {
+    "hint": "a skill boosting this Yakkamon and who it comes from - {ability} is the skill's name, {monster} the other Yakkamon's name"
+  },
   "{ago} ago": {
     "hint": "when a challenger fought the player's gym - {ago} is a duration like \"5h\""
   },
@@ -5322,6 +5548,9 @@
   "{charm} x{n}": {
     "hint": "the release sheet - charms that come back from the levels bought: {charm} is the charm's name, {n} how many"
   },
+  "{condition}: {effect}": {
+    "hint": "a work skill in one line - {condition} is when it holds (\"Night-time\"), {effect} what it does"
+  },
   "{count} Farmer available": {
     "hint": "the squad picker - how many Farmers at home could take the slot"
   },
@@ -5343,10 +5572,16 @@
   },
   "{count} action from more than an hour offline couldn't be saved.": {},
   "{count} actions from more than an hour offline couldn't be saved.": {},
+  "{count} change made": {
+    "hint": "Squad screen - how many Best team changes were just made, beside the Undo button"
+  },
+  "{count} changes made": {
+    "hint": "Squad screen - how many Best team changes were just made, beside the Undo button"
+  },
   "{count} charm": {},
   "{count} charms": {},
-  "{count} contract": {},
-  "{count} contracts": {},
+  "{count} coin": {},
+  "{count} coins": {},
   "{count} day ago": {},
   "{count} days ago": {},
   "{count} defending": {},
@@ -5480,6 +5715,7 @@
   "{level} or more": {
     "hint": "market level filter - Yakkamon of this level or higher; {level} is a number"
   },
+  "{minutes} min": {},
   "{monster} can now learn {skill}": {},
   "{monster} is still waiting there. Heal up and try again.": {},
   "{monster} is too tired": {},
@@ -5578,8 +5814,14 @@
     "hint": "under a feed button in the Safari Zone's Feed modal - the press has at least a 50% chance to catch the Yakkamon (deliberately never says 100%)"
   },
   "{picked} of {cap}": {},
+  "{position} of {total}": {
+    "hint": "on a Yakkamon's page - its place in the Squad table's list, as in 3 of 10"
+  },
   "{reserved} / {cost} reserved": {},
   "{resource} bin is full": {},
+  "{skill}: {copied}": {
+    "hint": "a skill's name, then the skill it copied - \"Mimic: Throw\""
+  },
   "{species} loves {resource}": {
     "hint": "a hint on the attraction bin's Guide tab - {species} is a Yakkamon, {resource} a farm good in the plural, e.g. \"Conkar loves berries\""
   },
@@ -5652,6 +5894,9 @@
   },
   "{trainer} caught {yakkamon}!": {
     "hint": "the one trainer who caught the legendary Yakkamon everyone fought; {yakkamon} is its name"
+  },
+  "{type} Calling Bell": {
+    "hint": "an item's name - a bell rung in the Safari Zone to call an Uncommon Yakkamon of {type}, e.g. \"Grass Calling Bell\""
   },
   "{type} type": {
     "hint": "a monster ask by element - \"Grass type\", \"Rock type\""
