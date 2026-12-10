@@ -3377,6 +3377,9 @@
   "Pick another": {
     "hint": "market button - back from pricing a Yakkamon to choosing which one to sell"
   },
+  "Pick the Yakkamon to release": {
+    "hint": "the bulk release bar before anything is picked"
+  },
   "Picnic Order": {},
   "Pig Prowess": {},
   "Pin to bar": {
@@ -4368,9 +4371,6 @@
     "hint": "a monster's stat shape - high HP and defence, low attack"
   },
   "Tap Pudge to put him to work.": {},
-  "Tap Yakkamon to pick them": {
-    "hint": "the bulk release card before anything is picked"
-  },
   "Tap a Yakkamon in the open and feed it a snack. If it likes it, it joins your team.": {},
   "Tap a spot to place a Yakkamon": {},
   "Tap a target": {},
