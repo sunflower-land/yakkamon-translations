@@ -154,6 +154,9 @@
   "A clay brick from the workshop, fired hard.": {},
   "A clump of daisies that refuses to have a bad day.": {},
   "A comfy old stump. Excellent for sitting on, or for tripping over.": {},
+  "A community raid against {name} is coming!": {
+    "hint": "on the raid legendary's card before the raid opens - {name} is the legendary Yakkamon"
+  },
   "A creamy kitty always after a warm lap.": {},
   "A dozy flier that buzzes in its sleep.": {},
   "A dragon that surfs its own thundercloud.": {},
@@ -2424,6 +2427,9 @@
   },
   "In your squad": {
     "hint": "Codex page - what the number beside the paw counts: how many of this species the player has in their squad"
+  },
+  "In {wait}": {
+    "hint": "on the raid legendary's card - {wait} is a countdown like \"2h 15m\""
   },
   "Increase all Rock Yakkamon's work speed by 10%.": {},
   "Increase all Yakkamon's work speed by 5%.": {},
