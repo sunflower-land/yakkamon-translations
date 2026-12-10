@@ -485,6 +485,9 @@
   "Back to Squad": {
     "hint": "button - leave the Codex for the squad list"
   },
+  "Back to Workshop": {
+    "hint": "button - leave the Calling Bells for the Workshop's list they were opened from"
+  },
   "Back to battles": {},
   "Back to farm": {},
   "Back to list": {
