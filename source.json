@@ -4375,11 +4375,11 @@
   },
   "Tap Pudge to put him to work.": {},
   "Tap a Yakkamon in the open and feed it a snack. If it likes it, it joins your team.": {},
+  "Tap a skill to swap {skill} in": {
+    "hint": "instruction over a Fighter's battle slots while swapping - {skill} is the learned skill chosen to go in"
+  },
   "Tap a spot to place a Yakkamon": {},
   "Tap a target": {},
-  "Tap an equipped skill to replace it": {
-    "hint": "instruction on the Skills tab while choosing which equipped skill to replace"
-  },
   "Tap it and it joins you.": {},
   "Tap it to claim it.": {},
   "Tap the plot to plant some.": {},
