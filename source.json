@@ -954,6 +954,7 @@
   "Clear {zone} first": {
     "hint": "locked gym - {zone} is the Safari zone before this gym's, whose gyms must all be beaten"
   },
+  "Clear|take off every filter": {},
   "Close": {},
   "Close log": {},
   "Closed": {},
@@ -1659,6 +1660,9 @@
   "Favourite": {
     "hint": "the heart that marks a Yakkamon as the player's favourite"
   },
+  "Favourites": {
+    "hint": "filter chip in the Squad filter sheet - only the Yakkamon the player has hearted"
+  },
   "Feast": {},
   "Feast Day Firefruit": {},
   "Feather Rain": {},
@@ -1742,6 +1746,9 @@
   "Fill all Water allies' Skill Gauges, then Exhaust them for 12s after they use a skill.": {},
   "Fills stamina": {
     "hint": "an item-card benefit line - a meal fills the whole stamina bar"
+  },
+  "Filter": {
+    "hint": "button over the Squad table - opens the sheet of filters"
   },
   "Filter by type": {
     "hint": "screen-reader name of the Squad screen's row of type filter discs"
@@ -3674,6 +3681,7 @@
   "Remove|battle line spot": {
     "hint": "button - take the Yakkamon off this spot of the battle line"
   },
+  "Remove|take a filter off the Squad table": {},
   "Rename": {
     "hint": "the pencil beside a Yakkamon's name - opens the rename field"
   },
@@ -3846,6 +3854,9 @@
   "Search": {
     "hint": "the button that looks up a wallet's mint waves"
   },
+  "Search by name": {
+    "hint": "screen-reader name of the Squad table's search field"
+  },
   "See all": {
     "hint": "button on a dashboard card - open the whole list"
   },
@@ -3988,6 +3999,9 @@
     "hint": "button - open the Safari map with the zones a Calling Bell rings in marked"
   },
   "Show skills": {},
+  "Show {count}": {
+    "hint": "the Squad filter sheet's button - closes it on the {count} Yakkamon the filters leave"
+  },
   "Shredder": {},
   "Sign Up": {
     "hint": "button - go to the create-account form"
@@ -4142,6 +4156,9 @@
   },
   "Special move": {
     "hint": "tag on a Yakkamon's special skill"
+  },
+  "Species": {
+    "hint": "caps heading in the Squad filter sheet - which kind of Yakkamon (Pudge, Moogma...)"
   },
   "Speed": {
     "hint": "the SPD stat's label on the Yakkamon's card"
