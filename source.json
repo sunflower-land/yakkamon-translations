@@ -1521,7 +1521,6 @@
   },
   "Every 10 minutes": {},
   "Every 5 minutes, each worker has a 25% chance to regain 1 stamina chunk.": {},
-  "Every 60s, 50% chance to find 1 Wood, Grass or Berry.": {},
   "Every 60s, 50% chance to regain 1 stamina chunk.": {},
   "Every Yakkamon": {
     "hint": "market Yakkamon tab - show one tile per Yakkamon, of every species"
@@ -1754,6 +1753,7 @@
     "hint": "screen-reader name of the Squad screen's row of type filter discs"
   },
   "Final Blossom": {},
+  "Find 1 Wood, Grass or Berry.": {},
   "Find it": {
     "hint": "gym row button - the Yakkamon this gym's last win called is waiting uncaught in the Safari; the press takes the player to it"
   },
