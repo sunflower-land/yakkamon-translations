@@ -988,6 +988,9 @@
   "Coming soon": {
     "hint": "the padlock on the map's next region - tapping it says the region is coming soon"
   },
+  "Coming soon|special event": {
+    "hint": "tag on the Trainer Centre while a special Yakkamon is booked and not out yet"
+  },
   "Common": {
     "hint": "skill rarity tier"
   },
@@ -2501,6 +2504,9 @@
   "It appears above the {gym} once every {hours} hours": {
     "hint": "{gym} is a gym's name, e.g. \"Clover Far West Gym\"; {hours} is a number of hours"
   },
+  "It appears in the wild in {zone} at {time}": {
+    "hint": "the one wild Yakkamon, not out yet - {zone} is a hunting zone's name, {time} a date and time on the player's own clock"
+  },
   "It calmed down": {
     "hint": "pops over a Yakkamon in the Safari Zone's Feed modal when it has been calmed - its alerts are gone"
   },
@@ -2508,6 +2514,9 @@
     "hint": "Codex Guide, growth tier page - point 3's heading"
   },
   "It cooks into your Fighter's feed. Tap the plot to change its crop.": {},
+  "It falls asleep in {zone} at {time}": {
+    "hint": "a Yakkamon everyone feeds, not out yet - {zone} is a hunting zone's name, {time} a date and time on the player's own clock"
+  },
   "It fled!": {
     "hint": "the word over a Yakkamon in the Safari Zone as it runs off after a snack"
   },
@@ -4931,7 +4940,7 @@
     "hint": "section heading - gyms the player cannot reach yet"
   },
   "Upcoming raid": {
-    "hint": "tag on the Trainer Centre's raid card while a raid is booked and not open yet"
+    "hint": "tag on the Trainer Centre while a legendary raid is booked and not open yet"
   },
   "Updates": {},
   "Uplift": {},
