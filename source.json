@@ -536,6 +536,9 @@
   "Beacon Stack": {},
   "Bear Hug": {},
   "Beat best {price}": {},
+  "Beat the gym to unlock this area": {
+    "hint": "tapping a Yakkamon hidden under the clouds of a Safari area that a gym keeps"
+  },
   "Beaten today": {
     "hint": "alt text - a rival whose gym the player beat today"
   },
@@ -944,8 +947,8 @@
     "hint": "plot card button - removes the crop and resets its growth"
   },
   "Clear filters": {},
-  "Clear previous zone's gyms": {
-    "hint": "under a locked Safari zone's padlock on the map - beat every gym of the zone before it to open this one"
+  "Clear previous zone": {
+    "hint": "under a locked Safari zone's padlock on the map - open every area of the zone before it, its gyms included, to open this one"
   },
   "Clear spring water, drawn by a water type. Cooking and clay bricks both want it by the bucket.": {},
   "Clear {crop}?": {
@@ -3285,6 +3288,9 @@
   },
   "Open in Discord": {},
   "Open log": {},
+  "Open more of {zone} first": {
+    "hint": "locked gym - {zone} is the Safari zone whose ground must be opened up to the gym's corner"
+  },
   "Open now": {},
   "Open the Codex": {},
   "Open the gym": {
@@ -4870,8 +4876,14 @@
     "hint": "alt text for a Yakkamon not yet caught"
   },
   "Unknown monster": {},
+  "Unlock": {
+    "hint": "the plate over a locked Safari hunting area - pay its price to open it"
+  },
   "Unlock expansion {n}": {
     "hint": "{n} is the number of the expansion being bought - the cloud plate's label and the confirm dialog's title"
+  },
+  "Unlock this area first": {
+    "hint": "tapping a Yakkamon hidden under the clouds of a Safari area that is bought"
   },
   "Unlocked": {
     "hint": "level-up sheet heading - what the new level opened up (Farm Spots, contract slots)"
