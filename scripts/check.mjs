@@ -10,7 +10,7 @@ import { rejectReason } from "./rules.mjs";
 
 /** Written by the bot from the game's source; a PR that edits them would
  *  be overwritten on the next run. */
-const BOT_FILES = ["source.json", "reviewed.json"];
+const BOT_FILES = ["source.json"];
 
 /** All a pull request may change. The scripts and workflows run the safety
  *  review, so a change to them comes from the team, never a pull request. */

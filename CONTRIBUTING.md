@@ -12,7 +12,7 @@ Thank you for helping. A few rules keep every screen working.
 - **Short labels stay short.** Buttons, tabs and battle pop-ups have very little room on a phone.
 - **Follow [glossary.md](glossary.md)** for voice (informal "you") and fixed terms. If you think a glossary term is wrong, change it in the same pull request and say why.
 - **Check `source.json`** for a line's hint when the English alone is ambiguous: it says what the line is on screen.
-- Change only `locales/*.json` and `glossary.md`. The bot writes `source.json` and `reviewed.json`, and the check fails a pull request that touches anything else.
+- Change only `locales/*.json` and `glossary.md`. The bot writes `source.json`, and the check fails a pull request that touches anything else.
 
 ## Plurals
 

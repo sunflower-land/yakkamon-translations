@@ -23,4 +23,3 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first pull request, and [glo
 - `locales/` - one file per language. **The only files to edit by hand** (plus the glossary).
 - `source.json` - every English line, with a hint saying where it appears on screen. Written by the bot.
 - `glossary.md` - voice, fixed terms and rules for every language. Improvements welcome: the bot reads it too, so one fix here improves every new line.
-- `reviewed.json` - the lines a person has fixed, which the bot leaves alone. Written by the bot.
