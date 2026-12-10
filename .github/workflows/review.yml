@@ -46,9 +46,11 @@ jobs:
 
       # Against where the pull request branched from, so lines main changed
       # since are not counted as the contributor's.
+      # The secret is named OPEN_API_KEY in this repo on purpose - renaming
+      # it here without renaming the secret switches the review off.
       - name: Review changed lines
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPEN_API_KEY }}
         run: |
           base=$(git merge-base HEAD refs/remotes/pr/head)
           node scripts/review.mjs --base "$base" --head refs/remotes/pr/head --report review.md
