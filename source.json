@@ -220,8 +220,8 @@
   "A prickly roller that bowls through the brambles.": {},
   "A proper haul of raw materials for the workshop.": {},
   "A proper resupply. A deep purse for the gates ahead.": {},
-  "A raid starts by the {gym} at {time}": {
-    "hint": "a legendary raid not open yet - {gym} is a gym's name, {time} a date and time on the player's own clock"
+  "A raid starts in {zone} at {time}": {
+    "hint": "a legendary raid not open yet - {zone} is a hunting zone's name, {time} a date and time on the player's own clock"
   },
   "A rare one!": {
     "hint": "the post-catch card's first title when the early access Rare-tier Yakkamon is caught in one of its own colours"
