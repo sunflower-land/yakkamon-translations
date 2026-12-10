@@ -22,7 +22,7 @@ Lines with `{count}` come in pairs: the singular (`"{count} day ago"`) and the p
 
 A few minutes after you open a pull request, a bot comments with every line you changed, how it reads back in English, and whether it raised a concern. The team does not read every language, so this is how they review your change.
 
-If a line is flagged, fix it or reply explaining why it is right. A reviewer only merges a pull request whose lines all pass, or whose flags they agree are mistaken.
+A pull request can only merge once every line passes. If a line is flagged, fix it and push again - the review runs on every push. If you think a flag is wrong, say why in a comment and the team will look.
 
 ## How a fix reaches the game
 
