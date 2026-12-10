@@ -917,6 +917,7 @@
   },
   "Choose {count} Yakkamon to deliver. {chosen} of {count} chosen.": {},
   "Chop Off": {},
+  "Chopping a little wood...": {},
   "Circle Up": {},
   "Claim": {
     "hint": "button - take the gift"
@@ -1101,6 +1102,7 @@
     "hint": "sort-by option - how many you own"
   },
   "Counter Measure": {},
+  "Counting berries...": {},
   "Country": {},
   "Cower": {},
   "Crab Walk": {},
@@ -2254,6 +2256,7 @@
   "Helpful Farmer": {},
   "Herb Bundle": {},
   "Herbalist's Charm": {},
+  "Herding Yakkamon...": {},
   "Here": {
     "hint": "on the row of the Yakkamon already doing this job"
   },
@@ -2709,7 +2712,6 @@
   "List {amount}": {},
   "Little is known about this one yet.": {},
   "Loading": {},
-  "Loading your farm...": {},
   "Loading...": {},
   "Locked": {},
   "Locked for a round": {},
@@ -3155,6 +3157,7 @@
   "Nothing to water": {
     "hint": "an irrigating water type's status - no grower is working any plot in its reach"
   },
+  "Nudging a boulder...": {},
   "OG": {
     "hint": "a title under a trainer's name - an original, early player. Kept as the two letters."
   },
@@ -3439,6 +3442,7 @@
   "Poison target enemy. Take very low damage every second for 10s.": {},
   "Poison target enemy. When it leaves combat, Poison all enemies.": {},
   "Poisoned": {},
+  "Polishing the charms...": {},
   "Pollen Storm": {},
   "Ponder": {},
   "Poor|growth tier": {
@@ -4004,6 +4008,7 @@
   "Shoo all Yakkamon?": {
     "hint": "title of the Safari guide's confirm sheet - send every Yakkamon standing in the zone away"
   },
+  "Shooing the clouds away...": {},
   "Shop|landscaping shop tab": {},
   "Shove": {},
   "Shove front enemy 2. If unmoved, deal high Grass damage.": {},
@@ -4200,6 +4205,7 @@
   "Stable Rations": {},
   "Stack and Snack": {},
   "Stack and Straw": {},
+  "Stacking clay bricks...": {},
   "Stalker": {},
   "Stamina": {
     "hint": "sort-by option - the farm stamina bar, fullest first"
@@ -4252,6 +4258,7 @@
     "hint": "market Yakkamon page - heading over the skills it learns at later levels"
   },
   "Still under the clouds": {},
+  "Stirring the cooking pot...": {},
   "Stock it with feed. A Yakkamon whose stamina runs out at its job comes here, eats a meal and goes back to work.": {},
   "Stockpile": {},
   "Stone": {},
@@ -4653,6 +4660,7 @@
   "Tips|attraction bin guide": {
     "hint": "heading of the hints at the top of the attraction bin's Guide tab"
   },
+  "Tiptoeing past Malandrix...": {},
   "Tired workers come and eat, and carry on.": {},
   "To Lv {level}": {
     "hint": "button on the Levels tab - climb several levels at once, up to level {level}"
@@ -4702,6 +4710,7 @@
   "Top workers": {
     "hint": "stamp over the welcome-back list of the Yakkamon that worked the most while the player was away"
   },
+  "Topping up the feeder...": {},
   "Torch Giving": {},
   "Torrent": {},
   "Total": {
@@ -4905,6 +4914,7 @@
     "hint": "button on a pinned item's card - takes it off the farm's shortcut bar; pairs with \"Pin to bar\""
   },
   "Unsleeping": {},
+  "Untangling a Yakkamon...": {},
   "Until accepted or withdrawn": {},
   "Until caught, it comes with every {n}rd arrival of new Yakkamon by night - the clock's or a spawn's. A bait can draw it any time, at a long shot.": {
     "hint": "hover text in the Safari guide - a rare that comes with every Nth arrival of new Yakkamon dealt by night, the clock's or a spawn's, until caught"
@@ -5003,6 +5013,7 @@
   "Waiting for the hot spring": {},
   "Wakamol": {},
   "Wakes in {duration}": {},
+  "Waking the Yakkamon...": {},
   "Walking to bush": {
     "hint": "a monster's status line while it walks to the bush"
   },
@@ -5044,6 +5055,7 @@
   },
   "Wanders onto your farm on its own": {},
   "Wants": {},
+  "Warming the hot spring...": {},
   "Was asking": {
     "hint": "change-price confirmation - what the Yakkamon was asking"
   },
@@ -5063,6 +5075,7 @@
   "Waterbearer": {
     "hint": "a Farmer's archetype - its work skills favour drawing water"
   },
+  "Watering the psycrops...": {},
   "Waters a plot another Yakkamon is growing, so its crop grows faster.": {
     "hint": "bubble on the post-catch card - what the Irrigate job does"
   },
