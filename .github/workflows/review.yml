@@ -1,0 +1,61 @@
+name: Safety review
+
+# Every line a pull request changes is translated back to English by an AI
+# reviewer and judged against its source; the verdict is posted on the pull
+# request, and a flagged line fails this check.
+#
+# pull_request_target runs this file and the scripts as they are on main,
+# with the OpenAI key, for pull requests from forks too. It must never check
+# out, install or run anything from the pull request: the contributor's
+# commits are fetched as data and read with `git show`, nothing more.
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+    paths:
+      - locales/**
+      - glossary.md
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # main, not the pull request: these are the scripts that run.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Fetch the pull request as data
+        env:
+          PR: ${{ github.event.pull_request.number }}
+        run: git fetch --no-tags origin "+refs/pull/${PR}/head:refs/remotes/pr/head"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # Against where the pull request branched from, so lines main changed
+      # since are not counted as the contributor's.
+      - name: Review changed lines
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          base=$(git merge-base HEAD refs/remotes/pr/head)
+          node scripts/review.mjs --base "$base" --head refs/remotes/pr/head --report review.md
+
+      - name: Post the report
+        if: ${{ !cancelled() && hashFiles('review.md') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file review.md --edit-last --create-if-none

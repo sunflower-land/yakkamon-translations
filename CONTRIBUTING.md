@@ -12,15 +12,21 @@ Thank you for helping. A few rules keep every screen working.
 - **Short labels stay short.** Buttons, tabs and battle pop-ups have very little room on a phone.
 - **Follow [glossary.md](glossary.md)** for voice (informal "you") and fixed terms. If you think a glossary term is wrong, change it in the same pull request and say why.
 - **Check `source.json`** for a line's hint when the English alone is ambiguous: it says what the line is on screen.
-- Do not edit `source.json` or `reviewed.json` - the bot writes them, and the check fails a pull request that touches them.
+- Change only `locales/*.json` and `glossary.md`. The bot writes `source.json` and `reviewed.json`, and the check fails a pull request that touches anything else.
 
 ## Plurals
 
 Lines with `{count}` come in pairs: the singular (`"{count} day ago"`) and the plural (`"{count} days ago"`). Translate each one for its own count. The glossary explains how Indonesian, Chinese and Russian handle this.
 
+## The safety review
+
+A few minutes after you open a pull request, a bot comments with every line you changed, how it reads back in English, and whether it raised a concern. The team does not read every language, so this is how they review your change.
+
+If a line is flagged, fix it or reply explaining why it is right. A reviewer only merges a pull request whose lines all pass, or whose flags they agree are mistaken.
+
 ## How a fix reaches the game
 
-After your pull request merges here, the Yakkamon team brings it into the game. Every changed line is translated back to English and checked by the team before it ships, so a fix can take a few days to appear.
+After your pull request merges here, the Yakkamon team brings it into the game, where every line is checked once more before it ships, so a fix can take a few days to appear.
 
 ## Before you open a pull request
 

@@ -12,6 +12,10 @@ import { rejectReason } from "./rules.mjs";
  *  be overwritten on the next run. */
 const BOT_FILES = ["source.json", "reviewed.json"];
 
+/** All a pull request may change. The scripts and workflows run the safety
+ *  review, so a change to them comes from the team, never a pull request. */
+const isContribution = (path) => /^locales\/[^/]+\.json$/.test(path) || path === "glossary.md";
+
 const source = JSON.parse(readFileSync("source.json", "utf8"));
 const problems = [];
 
@@ -44,8 +48,12 @@ if (base) {
     .split("\n")
     .filter(Boolean);
 
-  for (const file of changed.filter((path) => BOT_FILES.includes(path))) {
-    problems.push(`${file} is written by the bot - please leave it out of your pull request`);
+  for (const file of changed) {
+    if (BOT_FILES.includes(file)) {
+      problems.push(`${file} is written by the bot - please leave it out of your pull request`);
+    } else if (!isContribution(file)) {
+      problems.push(`${file} - a pull request may change only locales/*.json and glossary.md`);
+    }
   }
 }
 
