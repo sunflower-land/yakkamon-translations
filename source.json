@@ -82,9 +82,6 @@
   "1. Find them": {
     "hint": "heading of the Safari welcome's first page"
   },
-  "1st place": {
-    "hint": "heading over the contest winner's prize"
-  },
   "2,000 mints - first come, first served while they last.": {},
   "2. Feed a snack": {
     "hint": "heading of the Safari welcome's second page"
@@ -97,9 +94,6 @@
   "25% chance to gain +1 resource.": {},
   "25% chance to regain 1 stamina chunk after gathering.": {},
   "25% chance to regain 1 stamina chunk.": {},
-  "2nd - 10th": {
-    "hint": "a contest prize band - the trainers who placed second to tenth"
-  },
   "3,000 mints - first come, first served while they last.": {},
   "5% chance to fully restore stamina.": {},
   "5,000 mints - the wave ends early if the 10,000 supply is fully minted.": {},
@@ -3029,6 +3023,9 @@
   },
   "No achievements yet": {},
   "No building selected": {},
+  "No catch yet": {
+    "hint": "shown in place of a weight while the player has caught no contest Yakkamon today"
+  },
   "No connection - try again when you're back online.": {},
   "No feeder selected": {
     "hint": "the Feeder screen opened with no placed feeder behind it"
@@ -3825,6 +3822,9 @@
   "Root Rush": {},
   "Rough stone from a deep seam.": {},
   "Rumbling Earth": {},
+  "Runners-up win coins": {
+    "hint": "hint under the contest winner's prize - everyone who places below first is paid coins"
+  },
   "Running low on coins?": {},
   "Rupture": {},
   "S only": {
@@ -4513,9 +4513,6 @@
   "There is something hidden in this tree": {
     "hint": "in the Safari Zone's mystery tree modal, the heading - a Yakkamon hides in the tree, nobody knows which"
   },
-  "There's a hunting contest today! Catch the best {species} for a prize.": {
-    "hint": "the contest board's opening line - {species} is a Yakkamon's name"
-  },
   "These trainers receive a bonus prize": {
     "hint": "under \"Top damage dealt\" on the legendary raid's end card"
   },
@@ -5165,6 +5162,9 @@
   "Wind": {},
   "Wind Blast": {},
   "Wing Swipe": {},
+  "Winner's prize": {
+    "hint": "heading over what the winner of today's contest will be given"
+  },
   "Winter Berries": {},
   "Winter Fodder": {},
   "Winter Troughs": {},
@@ -5378,6 +5378,9 @@
   "Your best: {size} kg": {
     "hint": "the player's own entry in today's contest - {size} is its size in kilograms"
   },
+  "Your catch": {
+    "hint": "heading over the player's own biggest catch in today's contest"
+  },
   "Your chance of catching {yakkamon} was based on how many snacks you fed it - the winner is picked at random": {
     "hint": "under the community legendary's drum roll - how the sleeping legendary's winner was drawn"
   },
@@ -5513,6 +5516,12 @@
     "hint": "a browser's menu button"
   },
   "of the time working": {},
+  "of {count} trainer": {
+    "hint": "under the player's contest place - how many trainers it is out of"
+  },
+  "of {count} trainers": {
+    "hint": "under the player's contest place - how many trainers it is out of"
+  },
   "or": {
     "hint": "the word between \"install the app\" and \"turn your phone\""
   },
