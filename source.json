@@ -379,6 +379,9 @@
   },
   "An ancient dragon forever in full bloom.": {},
   "An island grocer pays well for fifteen pieces of rockfruit. Grow it, pick it, send it over.": {},
+  "And the winner is...": {
+    "hint": "the line held during the contest's drum roll, before the winner's name"
+  },
   "Another trainer caught {yakkamon}!": {},
   "Answers a {type} lure": {},
   "Answers now": {
@@ -510,6 +513,9 @@
   "Bandit": {},
   "Banish": {},
   "Bare tilled ground. Build a plot here and a monster can grow crops on it.": {},
+  "Base": {
+    "hint": "the contest species' starting weight, before tier, health and luck"
+  },
   "Based on recent Ronin on-chain activity, not the Yakkamon leaderboard - no pre-registration needed.": {},
   "Bash": {},
   "Bask": {},
@@ -2361,6 +2367,9 @@
   "How to level up": {
     "hint": "heading of the three-step picture guide on a Yakkamon's card"
   },
+  "How weight is measured": {
+    "hint": "heading over the widget that shows how a contest Yakkamon's weight is worked out"
+  },
   "Huddle": {},
   "Humid Breath": {},
   "Hungry Yakkamon? Time to cook!": {},
@@ -2368,6 +2377,9 @@
     "hint": "button - go to the Safari to catch the contest Yakkamon"
   },
   "Hunter's Lodge": {},
+  "Hunting Contest": {
+    "hint": "title of the daily contest's board"
+  },
   "Hunts": {
     "hint": "the Hunts stat's label - which wild types this species can hunt"
   },
@@ -2732,6 +2744,9 @@
     "hint": "in the Safari Zone's Feed modal, beside a Yakkamon's tame points - it holds few, so a feed is unlikely to tame it yet"
   },
   "Loyal": {},
+  "Luck": {
+    "hint": "a contest row's part of the weight that is pure chance"
+  },
   "Lucky Charm Feed": {},
   "Lucky blow": {},
   "Lumber": {},
@@ -3342,9 +3357,6 @@
   "Password must be at least length {min}": {},
   "Password must include letters and numbers": {},
   "Passwords don't match": {},
-  "Past contests": {
-    "hint": "title of the list of finished daily contests"
-  },
   "Path|landscaping path tile": {},
   "Pays": {
     "hint": "species offers column - what the offer pays, in FLOWER"
@@ -3850,6 +3862,9 @@
   },
   "See all bells": {
     "hint": "link at the foot of the Safari's bell tray - opens every Calling Bell the player holds"
+  },
+  "See winners": {
+    "hint": "button on the contest results card - roll the drums and name the winner"
   },
   "Seed Throw": {},
   "Seeing it grow": {},
@@ -4476,12 +4491,18 @@
   "The motherlode. A heavy purse and a pile of gems.": {},
   "The new wild yakkamon": {},
   "The pot makes all sorts of food for them.": {},
+  "The results are in!": {
+    "hint": "title of the card opened the day after a contest the player entered"
+  },
   "The signature was declined.": {},
   "The top 1,000 whitelisted leaderboard trainers - a guaranteed mint.": {},
   "The top three win Gems, and one lucky trainer catches it": {},
   "The whitelist service is not reachable from this page.": {},
   "The wild {monster} got away.": {},
   "The winner is picked at random, so anyone who fights can win": {},
+  "The {species} contest is over": {
+    "hint": "under \"The results are in!\" - {species} is a Yakkamon's name"
+  },
   "There is something hidden in this tree": {
     "hint": "in the Safari Zone's mystery tree modal, the heading - a Yakkamon hides in the tree, nobody knows which"
   },
@@ -5097,6 +5118,9 @@
   "Who eats": {
     "hint": "Feeder screen row and card title - which Yakkamon eat from feeders"
   },
+  "Who had the heaviest {species}?": {
+    "hint": "title over the drum roll before the contest's winner is named - {species} is a Yakkamon's name"
+  },
   "Who it hits": {},
   "Who's home ({count})": {
     "hint": "Farm House button - {count} is how many Yakkamon are in the house (\"99+\" past 99)"
@@ -5286,6 +5310,9 @@
   "You startled it": {
     "hint": "pops over a Yakkamon in the Safari Zone's Feed modal after a feed that frightened it - a fright was lit"
   },
+  "You won a Holo {species}!": {
+    "hint": "the contest results card - the player won the day's Holo - {species} is a Yakkamon's name"
+  },
   "You're already signed up! Enter the {n} digit code sent to {email} to confirm it's you.": {},
   "You're in early access. Mechanics and features are changing daily, and we need your help to shape them.": {},
   "You're offline - keep playing. Your progress is kept on this device and will save when you reconnect.": {},
@@ -5307,6 +5334,9 @@
   },
   "You: {count} snack": {},
   "You: {count} snacks": {},
+  "You: {size} kg": {
+    "hint": "the player's own entry on a finished contest - {size} is its size in kilograms"
+  },
   "Your Bells": {
     "hint": "screen title - every Calling Bell the player holds"
   },
@@ -5323,8 +5353,8 @@
   "Your best {species} today!": {
     "hint": "title of the card shown when a catch becomes the player's daily contest entry - {species} is a Yakkamon's name"
   },
-  "Your best: {size} cm": {
-    "hint": "the player's own entry in today's contest - {size} is its size in centimetres"
+  "Your best: {size} kg": {
+    "hint": "the player's own entry in today's contest - {size} is its size in kilograms"
   },
   "Your chance of catching {yakkamon} was based on how many snacks you fed it - the winner is picked at random": {
     "hint": "under the community legendary's drum roll - how the sleeping legendary's winner was drawn"
@@ -5349,6 +5379,9 @@
   },
   "Your hardest hitter is {name}": {
     "hint": "Codex Guide, the line about the player's own Fighter with the most Attack - {name} is that Yakkamon"
+  },
+  "Your heaviest": {
+    "hint": "heading over the weight of the player's own contest entry"
   },
   "Your monsters kept at it for {duration} while you were away.": {},
   "Your next reward is ready to claim!": {},
@@ -5806,8 +5839,8 @@
   "{picked} of {cap}": {},
   "{reserved} / {cost} reserved": {},
   "{resource} bin is full": {},
-  "{size} cm": {
-    "hint": "a Yakkamon's size in centimetres - {size} is the number"
+  "{size} kg": {
+    "hint": "a Yakkamon's size in kilograms - {size} is the number"
   },
   "{skill}: {copied}": {
     "hint": "a skill's name, then the skill it copied - \"Mimic: Throw\""
@@ -5849,6 +5882,9 @@
   "{total}/{target} snacks": {
     "hint": "everyone's snacks over how many wake the Yakkamon, e.g. \"1,240/8,000 snacks\""
   },
+  "{trainer} - {size} kg": {
+    "hint": "a finished contest's winner - {trainer} is their name, {size} their Yakkamon's size in kilograms"
+  },
   "{trainer} caught a Holo {name}": {
     "hint": "another trainer caught a Yakkamon in the rarest, rainbow \"Holo\" colours"
   },
@@ -5888,6 +5924,7 @@
   "{trainer} caught {yakkamon}!": {
     "hint": "the one trainer who caught the legendary Yakkamon everyone fought; {yakkamon} is its name"
   },
+  "{trainer} won a Holo {species}!": {},
   "{type} Calling Bell": {
     "hint": "an item's name - a bell rung in the Safari Zone to call an Uncommon Yakkamon of {type}, e.g. \"Grass Calling Bell\""
   },
@@ -5907,5 +5944,8 @@
   "{yakkamon} was defeated!": {},
   "{zone} Guide": {
     "hint": "title of the Safari Zone's guide - the zone's name, e.g. \"Clover Meadow Guide\""
+  },
+  "×{factor}": {
+    "hint": "a multiplier on a contest Yakkamon's weight - {factor} is a number like 1.05"
   }
 }
