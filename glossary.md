@@ -79,6 +79,8 @@ for 2, 3 and 4.
 
 ## Fixed terms
 
+- Russian: `Common` is `Базовый` for Yakkamon, skills and charms. `Normal` is `Обычный` for the type.
+
 | English | Español | Português | Bahasa Indonesia | Русский | 简体中文 |
 |---|---|---|---|---|---|
 | Trainer | Entrenador | Treinador | Pelatih | Тренер | 训练师 |
@@ -123,7 +125,7 @@ for 2, 3 and 4.
 | seconds in short labels ("12s") | 12s | 12s | 12 dtk | 12 с | 12秒 |
 | Pot (battle item), Potion Workshop | Poción, Taller de pociones | Poção, Oficina de poções | Ramuan, Bengkel Ramuan | Зелье, Мастерская зелий | 药水, 药水工坊 |
 | Plant / Mineral / Energy Feed | Alimento vegetal / mineral / energético | Ração vegetal / mineral / energética | Pakan Tanaman / Mineral / Energi | Растительный / Минеральный / Энергетический корм | 植物饲料 / 矿物饲料 / 能量饲料 |
-| Common, Uncommon, Rare, Legendary (skill tiers) | Común, Poco común, Rara, Legendaria | Comum, Incomum, Rara, Lendária | Umum, Tak Umum, Langka, Legendaris | Обычный, Необычный, Редкий, Легендарный | 普通, 少见, 稀有, 传说 |
+| Common, Uncommon, Rare, Legendary (skill tiers) | Común, Poco común, Rara, Legendaria | Comum, Incomum, Rara, Lendária | Umum, Tak Umum, Langka, Legendaris | Базовый, Необычный, Редкий, Легендарный | 普通, 少见, 稀有, 传说 |
 | Release (a Yakkamon), Command Cap | Liberar, Límite de mando | Soltar, Limite de comando | Lepaskan, Batas Komando | Отпустить, Предел командования | 放生, 指挥上限 |
 | attack, defence, speed, health (stats in prose) | ataque, defensa, velocidad, salud | ataque, defesa, velocidade, vida | serangan, pertahanan, kecepatan, darah | атака, защита, скорость, здоровье | 攻击, 防御, 速度, 生命 |
 | ally, enemy | aliado, enemigo | aliado, inimigo | kawan, musuh | союзник, враг | 友方, 敌方 |
