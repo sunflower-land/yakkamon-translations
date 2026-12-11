@@ -3130,6 +3130,9 @@
     "hint": "pops over the legendary Yakkamon when a thrown badge fails to catch it"
   },
   "Not very effective": {},
+  "Not your biggest today - your best is {size} kg": {
+    "hint": "the contest catch card's line when the catch is lighter than the player's daily entry - {size} is a number"
+  },
   "Nothing for sale": {},
   "Nothing here yet": {},
   "Nothing in it yet": {
@@ -5288,6 +5291,9 @@
   },
   "You cannot release an NFT Yakkamon.": {
     "hint": "why a Yakkamon cannot be released - it is an NFT (a Rare or a Legendary)"
+  },
+  "You caught a {species}!": {
+    "hint": "title of the card shown when a contest catch is not the player's best of the day - {species} is a Yakkamon's name"
   },
   "You caught {yakkamon}!": {},
   "You decide who eats!": {},
