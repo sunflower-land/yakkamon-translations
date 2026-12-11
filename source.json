@@ -5,6 +5,12 @@
   },
   "(8+ chars and nums)": {},
   "(optional)": {},
+  "+ {count} item": {
+    "hint": "after a cup reward's coin total - how many other prizes it holds"
+  },
+  "+ {count} items": {
+    "hint": "after a cup reward's coin total - how many other prizes it holds"
+  },
   "+20% ATK for 10s": {},
   "+20% DEF for 10s": {},
   "+{amount}": {
@@ -99,6 +105,9 @@
   "5,000 mints - the wave ends early if the 10,000 supply is fully minted.": {},
   "50% chance to regain 1 stamina chunk after gathering.": {},
   "50% chance to regain 1 stamina chunk.": {},
+  "6 Fighters, Lv {cap} or under": {
+    "hint": "a cup's level cap - every Yakkamon entered is this level or lower"
+  },
   "7d": {
     "hint": "market card - price change over the last 7 days"
   },
@@ -107,6 +116,7 @@
   },
   "A 90-day on-chain activity snapshot, ending 8 September, picked the wallets.": {},
   "A Calling Bell being built.": {},
+  "A Calling Bell of a random kind, ready to build on your farm.": {},
   "A Farmer's archetype sets the stamina bar it starts with: a Tank's is the longest.": {
     "hint": "Codex Guide, archetype page - on a Farmer the archetype only sets its stamina bar; Tank is one of the archetypes"
   },
@@ -255,6 +265,15 @@
   "ATK up": {},
   "ATTRACT": {
     "hint": "the main button on the Safari Zone's attraction bin - spends what is in the bin and attracts a wild Yakkamon"
+  },
+  "Abandon": {
+    "hint": "button - give up this cup run"
+  },
+  "Abandon this run?": {
+    "hint": "heading of the warning over a cup run's armed Abandon button"
+  },
+  "Abandoned": {
+    "hint": "a cup run's state - the player gave it up"
   },
   "Above 75% stamina": {},
   "Absorbent": {},
@@ -491,7 +510,6 @@
   "Backward": {
     "hint": "battle button - move this Yakkamon one place toward the back of its line"
   },
-  "Back|battle line spot": {},
   "Back|defence line place": {
     "hint": "a place in the gym defence line - the last to be reached"
   },
@@ -529,6 +547,7 @@
   "Battles": {
     "hint": "the Battles screen (gym battles and PvP) - the farm rail button, the screen's title and its first tab"
   },
+  "Battle|ticket heading": {},
   "Beacon Stack": {},
   "Bear Hug": {},
   "Beat a boss floor to unlock this area": {
@@ -957,14 +976,21 @@
   "Clear {zone} first": {
     "hint": "locked gym - {zone} is the Safari zone before this gym's, whose gyms must all be beaten"
   },
+  "Cleared": {
+    "hint": "a cup run's state - every win needed was won"
+  },
   "Close": {},
   "Close log": {},
   "Closed": {},
   "Closed alpha": {},
+  "Closes in {time}": {},
   "Clover Meadow": {},
   "Clover Meadow Gym": {},
   "Code sent!": {},
   "Codex": {},
+  "Coin Cup": {
+    "hint": "tab - the weekday cup entered with coins"
+  },
   "Coins": {},
   "Collect": {},
   "Collect charms": {
@@ -1464,6 +1490,9 @@
   "Edit fighting squad": {
     "hint": "Battles screen button - open the Squad screen on the fighting squad to change who is in it"
   },
+  "Edit team": {
+    "hint": "button - open the sheet that changes a cup team's order and skills"
+  },
   "Effective|type matchup tag": {
     "hint": "tag on a Yakkamon - its type is super effective against the opponent's team"
   },
@@ -1521,13 +1550,24 @@
     "hint": "gym row button - go into this gym, to its battles"
   },
   "Enter Design Mode": {},
+  "Enter cup": {
+    "hint": "button - register the picked team in a cup"
+  },
   "Enter the {n} digit code sent to {email}, then choose a new password.": {},
   "Enter your email first, then tap Forgot password": {},
   "Enter your {n} digit code sent to {email}": {},
   "Entered in the {species} contest": {
     "hint": "the contest entry card's line - {species} is a Yakkamon's name"
   },
+  "Entering": {
+    "hint": "button - register the picked team in a cup"
+  },
   "Enthusiast": {},
+  "Entries are closed": {},
+  "Entry": {
+    "hint": "heading over what entering a cup takes"
+  },
+  "Entry to the FLOWER Cup.": {},
   "Erosion": {},
   "Even across all four.": {
     "hint": "Codex Guide, archetype page - what a Balanced Yakkamon is like"
@@ -1634,6 +1674,12 @@
     "hint": "button in the Safari Zone - feeds a snack to a Yakkamon"
   },
   "FLOWER": {},
+  "FLOWER Cup": {
+    "hint": "tab - the weekend cup that pays FLOWER, the game's token"
+  },
+  "FLOWER Cup ticket": {
+    "hint": "a cup reward - the ticket that enters the weekend FLOWER Cup"
+  },
   "FLOWER deposited": {
     "hint": "title of the card shown when FLOWER the player deposited has landed in their game balance"
   },
@@ -1918,6 +1964,9 @@
   "Free": {
     "hint": "offer sheet line - making an offer costs the bidder nothing"
   },
+  "Free|cup entry": {
+    "hint": "what entering a cup costs when it costs nothing"
+  },
   "Friendly": {
     "hint": "tag on a Safari Zone Yakkamon that never runs away"
   },
@@ -1935,7 +1984,6 @@
   "Front": {
     "hint": "a place in the gym defence line - the one attackers meet first"
   },
-  "Front|battle line spot": {},
   "Fruit Basket": {},
   "Fruit Tart": {},
   "Fruity Friend": {},
@@ -2412,6 +2460,9 @@
   "In battle: {effect}": {
     "hint": "an item-card benefit line - {effect} is the item's battle blurb, e.g. \"Heals 30% HP\""
   },
+  "In progress": {
+    "hint": "a cup run's state - it can still be played"
+  },
   "In the Fighting Pen": {
     "hint": "market Yakkamon page, after buying - a Fighter, now in the Fighting Pen on the reader's farm"
   },
@@ -2585,6 +2636,9 @@
   "Knocked back!": {
     "hint": "battle float - a skill knocked this Yakkamon to the back row"
   },
+  "Knocked out": {
+    "hint": "a cup run's state - it ended on its last allowed loss"
+  },
   "Knows now": {
     "hint": "market Yakkamon page - heading over the skills it has already learned"
   },
@@ -2688,6 +2742,9 @@
   "Likes": {
     "hint": "heading on the Safari guide's card over what the Yakkamon likes to eat"
   },
+  "Line|team sheet tab": {
+    "hint": "team sheet switch - the Yakkamon who start the fight"
+  },
   "Link 2 enemies for this battle, splitting damage taken equally between them.": {},
   "Link all enemies this battle. Each deals 20% of damage taken as Spirit damage to the others.": {},
   "Link wallet": {
@@ -2764,6 +2821,15 @@
   "Lv": {
     "hint": "market sold column - the Yakkamon's level when it sold, abbreviated"
   },
+  "Lv {cap}": {
+    "hint": "tab over a cup's road - the level cap its Yakkamon enter under"
+  },
+  "Lv {cap} Coin Cup": {
+    "hint": "a cup's name - {cap} is the highest level a Yakkamon may be to enter; it is entered with coins and pays coins"
+  },
+  "Lv {cap} FLOWER Cup": {
+    "hint": "a cup's name - {cap} is the highest level a Yakkamon may be to enter; it pays FLOWER, the game's token"
+  },
   "Lv {level}": {
     "hint": "the level a skill unlocks at, on a Skills list row - {level} is a number"
   },
@@ -2829,7 +2895,6 @@
   "Middle": {
     "hint": "a place in the gym defence line"
   },
-  "Middle|battle line spot": {},
   "Mighty Glare": {},
   "Mimic": {},
   "Mind Shuffle": {},
@@ -2974,9 +3039,7 @@
     "hint": "market sort - the most recently caught Yakkamon first"
   },
   "News": {},
-  "Next": {
-    "hint": "tag on the skill chosen ahead - it fires when the bar fills"
-  },
+  "Next": {},
   "Next Yakkamon": {
     "hint": "arrows on the charms-ready notice - show the previous / next Yakkamon that can be levelled up"
   },
@@ -3005,6 +3068,7 @@
   "No Feeder quota set": {
     "hint": "a cook's or hauler's status line - no Feeder has been given a quota, so there is nothing to make"
   },
+  "No Fighters at level {cap} or under.": {},
   "No Fighters yet": {
     "hint": "title of the modal a gym opens while the squad has no Fighter"
   },
@@ -3027,6 +3091,7 @@
     "hint": "shown in place of a weight while the player has caught no contest Yakkamon today"
   },
   "No connection - try again when you're back online.": {},
+  "No cups today.": {},
   "No feeder selected": {
     "hint": "the Feeder screen opened with no placed feeder behind it"
   },
@@ -3045,7 +3110,6 @@
   },
   "No one has seen where it lives.": {},
   "No quests yet - expand your land to find them": {},
-  "No reach": {},
   "No recipes yet.": {},
   "No results yet": {
     "hint": "the contest board's Results tab before any contest has finished"
@@ -3300,6 +3364,7 @@
     "hint": "bubble over a greyed Fight button - {time} is a countdown like 2:00:10 until this gym's daily challenge can be fought again"
   },
   "Opens in {countdown}": {},
+  "Opens in {time}": {},
   "Open|food box": {
     "hint": "button - open a reward box and take what is inside"
   },
@@ -3331,6 +3396,9 @@
     "hint": "a survey choice for a reason not in the list"
   },
   "Our vision is to create a monster-fuelled economy where you can grow, hunt, battle and explore the world of Yakkamon in search of rare and legendary NFTs.": {},
+  "Out at {losses} losses": {
+    "hint": "a cup's rule - the run ends at this many lost battles"
+  },
   "Out of ingredients": {
     "hint": "a cook's or hauler's status line - a Feeder is short but storage has too little to make its feed"
   },
@@ -3571,6 +3639,9 @@
   "Ready in": {
     "hint": "plot card row label - time until the next harvest"
   },
+  "Really abandon?": {
+    "hint": "button - second press that really gives the cup run up"
+  },
   "Rebound": {},
   "Recent appearances": {
     "hint": "heading over the times a special Yakkamon has appeared, newest first"
@@ -3710,12 +3781,14 @@
   "Requirements": {},
   "Resend code": {},
   "Reserved coins apply only to Expansion {level}.": {},
-  "Reserves": {},
+  "Reserves": {
+    "hint": "label over the row of Yakkamon who wait behind the battle line"
+  },
   "Reserves silenced": {
     "hint": "battle float - this side's back row cannot use skills for a while"
   },
-  "Reserve|team sheet": {
-    "hint": "section heading - the Yakkamon who wait behind the battle line and come in as one falls"
+  "Reserves|team sheet tab": {
+    "hint": "team sheet switch - the Yakkamon who wait behind the line"
   },
   "Reset progress": {},
   "Resetting...": {},
@@ -3770,6 +3843,9 @@
   "Reward waiting": {},
   "Rewards": {
     "hint": "level-up tray heading - the resources the level paid"
+  },
+  "Rewards so far|cup run": {
+    "hint": "heading on the cup reward a run in hand has reached so far"
   },
   "Rightful Place": {},
   "Ring bell": {
@@ -3844,6 +3920,9 @@
     "hint": "button that saves the new username"
   },
   "Save Password": {},
+  "Save team": {
+    "hint": "button - keep the new order and skills of a cup team"
+  },
   "Saving {count} action...": {},
   "Saving {count} actions...": {},
   "Saving...": {
@@ -4022,9 +4101,7 @@
   "Signal Beam": {},
   "Signal Sense": {},
   "Signing in...": {},
-  "Silenced": {
-    "hint": "on a back-row Yakkamon that cannot use skills for now"
-  },
+  "Silenced": {},
   "Silk Show": {},
   "Silky Swing": {},
   "Silver Food Box": {},
@@ -4049,6 +4126,9 @@
   "Skill bar": {},
   "Skills": {
     "hint": "Squad screen tab - every skill a Yakkamon has or will learn"
+  },
+  "Skills {worn} / {slots}": {
+    "hint": "skills worn against the battle slots this Yakkamon has"
   },
   "Skip": {
     "hint": "button - send the contract to the back of its queue"
@@ -4504,6 +4584,12 @@
   "The results are in!": {
     "hint": "title of the card opened the day after a contest the player entered"
   },
+  "The run ends now. With no wins yet, there is nothing to claim.": {
+    "hint": "what abandoning a cup run with no wins does"
+  },
+  "The run ends now. You keep your rewards so far, but can't win any more.": {
+    "hint": "what abandoning a cup run with wins does - the run's prizes stay claimable"
+  },
   "The signature was declined.": {},
   "The top 1,000 whitelisted leaderboard trainers - a guaranteed mint.": {},
   "The top three win Gems, and one lucky trainer catches it": {},
@@ -4638,6 +4724,9 @@
   "Time left": {},
   "Time now moves on your farm. Night falls at {dusk} and lasts until {dawn}. Nobody is sent to rest for you - tap a hot spring to rest a tired Yakkamon, and it gets out by itself with a full bar.": {},
   "Time runs out in {seconds}s": {},
+  "Time up": {
+    "hint": "a cup run's state - its time ran out"
+  },
   "Timid": {
     "hint": "tag on a Safari Zone Yakkamon that can run away when fed"
   },
@@ -4982,6 +5071,9 @@
   "Vine Wall": {},
   "Volcanic Grass": {},
   "Volt Bite": {},
+  "WIN {n}": {
+    "hint": "uppercase label on a cup's reward tile - 'WIN 3'"
+  },
   "Wail": {},
   "Waiting": {
     "hint": "a monster's status line"
@@ -5161,6 +5253,9 @@
   "Win Early Access Badges at the Safari gyms": {},
   "Win the battle above to unlock": {
     "hint": "bubble over a greyed Fight button - this battle opens once the battle above it is won"
+  },
+  "Win {n}": {
+    "hint": "a row of a cup's reward ladder - the Nth win"
   },
   "Wind": {},
   "Wind Blast": {},
@@ -5393,6 +5488,7 @@
   "Your chance of catching {yakkamon} was based on how much damage you dealt - the winner is picked at random": {
     "hint": "under the community legendary's drum roll - how the raid's winner was drawn"
   },
+  "Your cup battle against {name}'s team isn't finished. Resume it from Battles, then you can level up.": {},
   "Your damage": {
     "hint": "label over the damage this player dealt the legendary Yakkamon"
   },
@@ -5430,7 +5526,9 @@
   "Your snacks": {
     "hint": "label over the snacks this player fed the sleeping Yakkamon"
   },
-  "Your team": {},
+  "Your team": {
+    "hint": "column heading on the cup entry sheet - the six Yakkamon picked for the cup"
+  },
   "Your top Attack once levelled": {
     "hint": "catch card chip - once levelled, this Fighter will have more Attack than any of the player's other Fighters"
   },
@@ -5756,6 +5854,9 @@
   "{health} HP": {
     "hint": "the raid boss's health left, e.g. \"40,994,812 HP\""
   },
+  "{held} / 1": {
+    "hint": "tickets held against the one a FLOWER Cup entry takes"
+  },
   "{held} held, {lost} lost": {
     "hint": "the gym's defence record - {held} challenges held off, {lost} let through"
   },
@@ -5777,6 +5878,9 @@
   },
   "{level} or more": {
     "hint": "market level filter - Yakkamon of this level or higher; {level} is a number"
+  },
+  "{lost} of {total} losses": {
+    "hint": "a cup run's losses so far against the number that ends it"
   },
   "{minutes} min": {},
   "{monster} can now learn {skill}": {},
@@ -5815,6 +5919,9 @@
   "{name} is no longer in your squad.": {
     "hint": "the release sheet - the Yakkamon has already left the squad"
   },
+  "{name} is registered for a cup - finish the run first.": {
+    "hint": "the release sheet - why it cannot be released; it is registered in a cup run that has not finished"
+  },
   "{name} is resting here": {
     "hint": "a bed's card - {name} is the Yakkamon asleep in it"
   },
@@ -5844,7 +5951,12 @@
     "hint": "Codex Guide, archetype page - the line about the player's highest-level Fighter - {name} is that Yakkamon, {archetype} its archetype (Tank, Swift, ...)"
   },
   "{name}'s gym held. They will find this fight in their history.": {},
+  "{name}'s team": {
+    "hint": "title of a cup battle - {name} is the player whose team this is"
+  },
   "{node} has regrown": {},
+  "{n} FLOWER": {},
+  "{n} coins": {},
   "{n} hurt": {
     "hint": "tally beside the Fighters heading - how many fighters are below full health"
   },
@@ -5876,7 +5988,7 @@
   "{percent}%+ catch": {
     "hint": "under a feed button in the Safari Zone's Feed modal - the press has at least a 50% chance to catch the Yakkamon (deliberately never says 100%)"
   },
-  "{picked} of {cap}": {},
+  "{picked} / {size}": {},
   "{reserved} / {cost} reserved": {},
   "{resource} bin is full": {},
   "{size} kg": {
@@ -5981,6 +6093,9 @@
     "hint": "on the hunting ground's card - a Yakkamon's type and the chance its best snack has, e.g. \"Grass 90%\""
   },
   "{who} that knows {skill}": {},
+  "{wins} won, {losses} lost": {
+    "hint": "a cup run's score so far"
+  },
   "{yakkamon} was defeated!": {},
   "{zone} Guide": {
     "hint": "title of the Safari Zone's guide - the zone's name, e.g. \"Clover Meadow Guide\""
