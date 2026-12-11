@@ -46,9 +46,6 @@
   "+{n} HP": {
     "hint": "the health a Fighter feed gives back"
   },
-  "+{n} Power": {
-    "hint": "why Best team suggests a Fighter - {n} is how much more Power it has than the one it replaces"
-  },
   "+{n} Speed": {
     "hint": "on a Fighter's level row - the Speed the level adds"
   },
@@ -69,12 +66,6 @@
   },
   "+{xp} XP": {
     "hint": "XP amount chip; {xp} is the number"
-  },
-  "-{n} Power": {
-    "hint": "Make room - the newcomer has {n} less Power than this squad member"
-  },
-  "-{n} Stamina": {
-    "hint": "Make room - the newcomer's stamina bar is {n} slots shorter than this squad member's"
   },
   "0x... or ronin:...": {
     "hint": "placeholder showing the two address forms accepted"
@@ -318,9 +309,6 @@
   "Adds 4,800 to a storage bin's capacity. Use it on a bin with Storage Upgrade 4.": {},
   "Adds 50 to a storage bin's capacity. Use it on a bin that has no upgrade yet.": {},
   "Adds 9,600 to a storage bin's capacity, up to 16,000. Use it on a bin with Storage Upgrade 5.": {},
-  "Add|to the squad": {
-    "hint": "button on a Yakkamon outside the squad - add this Yakkamon to the squad"
-  },
   "Advanced": {},
   "Advanced farming icons": {},
   "Affected": {
@@ -588,9 +576,6 @@
   },
   "Best offer": {
     "hint": "market Yakkamon page - the highest offer standing on it"
-  },
-  "Best team": {
-    "hint": "Squad screen button - show the strongest squad the player could field and what to swap"
   },
   "Between Two Worlds": {},
   "Big Rockfruit Basket": {},
@@ -969,7 +954,6 @@
   "Clear {zone} first": {
     "hint": "locked gym - {zone} is the Safari zone before this gym's, whose gyms must all be beaten"
   },
-  "Clear|take off every filter": {},
   "Close": {},
   "Close log": {},
   "Closed": {},
@@ -1659,9 +1643,6 @@
   "Farm Spots {used}/{spots}": {
     "hint": "Farm House card - {used} Yakkamon are out on the farm of the {spots} Farm Spots the player has"
   },
-  "Farm {count}/{cap}": {
-    "hint": "Squad screen tab - the farming squad, with its Yakkamon against its slots, as in Farm 8/10"
-  },
   "Farmer": {
     "hint": "a Yakkamon's role - it works the farm and never battles"
   },
@@ -1684,9 +1665,6 @@
   "Fast-growing feed grass. Only a grass type can raise it.": {},
   "Favourite": {
     "hint": "the heart that marks a Yakkamon as the player's favourite"
-  },
-  "Favourites": {
-    "hint": "filter chip in the Squad filter sheet - only the Yakkamon the player has hearted"
   },
   "Feast": {},
   "Feast Day Firefruit": {},
@@ -1750,9 +1728,6 @@
   "Fight it": {
     "hint": "button - start the battle against the wild Yakkamon"
   },
-  "Fight {count}/{cap}": {
-    "hint": "Squad screen tab - the fighting squad, with its Yakkamon against its slots, as in Fight 8/10"
-  },
   "Fighter": {
     "hint": "a Yakkamon's role - it battles and never works the farm"
   },
@@ -1771,9 +1746,6 @@
   "Fill all Water allies' Skill Gauges, then Exhaust them for 12s after they use a skill.": {},
   "Fills stamina": {
     "hint": "an item-card benefit line - a meal fills the whole stamina bar"
-  },
-  "Filter": {
-    "hint": "button over the Squad table - opens the sheet of filters"
   },
   "Filter by type": {
     "hint": "screen-reader name of the Squad screen's row of type filter discs"
@@ -1936,9 +1908,6 @@
   "Frazzle": {},
   "Free": {
     "hint": "offer sheet line - making an offer costs the bidder nothing"
-  },
-  "Free slot": {
-    "hint": "why Best team suggests a Yakkamon - the squad has an empty slot it can take"
   },
   "Friendly": {
     "hint": "tag on a Safari Zone Yakkamon that never runs away"
@@ -2204,9 +2173,6 @@
   "Gyms won": {
     "hint": "a gym card's stat label - other players' gyms this trainer beat"
   },
-  "Gym|in the gym": {
-    "hint": "Squad table switch - only the Fighters in the gym, outside the fighting squad"
-  },
   "HP": {
     "hint": "market table column - maximum health, abbreviated"
   },
@@ -2353,9 +2319,6 @@
   "Homebody": {
     "hint": "a Farmer's archetype - its work skills are about resting, idling and company"
   },
-  "Home|in the house": {
-    "hint": "Squad table switch - only the Farmers at home, outside the farming squad"
-  },
   "Hooray!": {
     "hint": "button closing the community legendary's congratulations card"
   },
@@ -2391,9 +2354,6 @@
   },
   "How much less each hit takes off it.": {
     "hint": "Codex Guide, what Defence does"
-  },
-  "How much work a Farmer can do before it rests. Its archetype sets the bar it starts with: a Tank's is the longest. Its growth tier adds more each level.": {
-    "hint": "the explanation behind the information button beside Stamina on the Squad table - Tank is one of the archetypes"
   },
   "How the catch works": {
     "hint": "title of the card that says how the legendary Yakkamon everyone is fighting gets caught"
@@ -2436,9 +2396,6 @@
   },
   "In battle: {effect}": {
     "hint": "an item-card benefit line - {effect} is the item's battle blurb, e.g. \"Heals 30% HP\""
-  },
-  "In squad": {
-    "hint": "caps label before the type counts over the Squad table - how many Farmers of each type are in the farming squad"
   },
   "In the Fighting Pen": {
     "hint": "market Yakkamon page, after buying - a Fighter, now in the Fighting Pen on the reader's farm"
@@ -2590,15 +2547,6 @@
   },
   "Jobs": {},
   "Jobs consume twice as much stamina and produce twice as many resources.": {},
-  "Jobs that need a type": {
-    "hint": "title of the explanation of the type counts over the Squad table"
-  },
-  "Jobs|work a squad can do": {
-    "hint": "Best team footer - how many kinds of farm work the farming squad can do"
-  },
-  "Job|what a Yakkamon is doing": {
-    "hint": "Squad table column - what a Farmer is doing right now"
-  },
   "Join the battle": {
     "hint": "the button that joins the fight against the raid's legendary Yakkamon"
   },
@@ -2823,12 +2771,6 @@
   "Make room for {name}": {
     "hint": "the squad picker's title - the squad is full, choose who {name} takes the place of"
   },
-  "Make {count} change": {
-    "hint": "Best team button - make the ticked squad changes"
-  },
-  "Make {count} changes": {
-    "hint": "Best team button - make the ticked squad changes"
-  },
   "Malandrix": {},
   "Manage": {
     "hint": "sell picker tile button - go to My trades to change or end this Yakkamon's listing"
@@ -3010,9 +2952,6 @@
   },
   "New offer on your {name}": {
     "hint": "farm log - another trainer made an offer to buy the reader's Yakkamon {name}"
-  },
-  "New type": {
-    "hint": "why Best team suggests a Farmer - the farming squad has nobody of its type yet (the type's icon stands before it)"
   },
   "New username": {
     "hint": "label above the new-username field"
@@ -3284,9 +3223,6 @@
   "One meal fills their stamina right up.": {},
   "One mint per eligible trainer per wave. Being in an earlier wave does not use up your place in a later one.": {},
   "One more lump of ore for the smith.": {},
-  "One number for how strong a Yakkamon is in a fight. It counts Attack, Defence and Health.": {
-    "hint": "the explanation behind the information button beside Power on the Squad table"
-  },
   "One ore and one clay brick for a workshop being fitted out.": {},
   "One ore and twenty firefruit for a glassblower's furnace.": {},
   "One ore and two clay bricks for a bridge builder.": {},
@@ -3426,9 +3362,6 @@
   "Pick another": {
     "hint": "market button - back from pricing a Yakkamon to choosing which one to sell"
   },
-  "Pick the Yakkamon to release": {
-    "hint": "the bulk release bar before anything is picked"
-  },
   "Picnic Order": {},
   "Pig Prowess": {},
   "Pin to bar": {
@@ -3490,9 +3423,6 @@
   "Potter's Order": {},
   "Poulterstrike": {},
   "Pounce": {},
-  "Power": {
-    "hint": "Squad table column - one number for how strong a Fighter is overall"
-  },
   "Pre-registered on yakkamon.com? Enter your email and we'll send you a code to confirm it's you - then you'll create a password for signing in from now on.": {},
   "Pre-registered with Google? Head back and use the Google sign-in button - no password needed.": {},
   "Pre-registered? Set up your password here": {},
@@ -3740,7 +3670,6 @@
   "Remove|battle line spot": {
     "hint": "button - take the Yakkamon off this spot of the battle line"
   },
-  "Remove|take a filter off the Squad table": {},
   "Rename": {
     "hint": "the pencil beside a Yakkamon's name - opens the rename field"
   },
@@ -3749,9 +3678,6 @@
   },
   "Replace {name}": {
     "hint": "the squad picker's title - choose who takes {name}'s place in the squad"
-  },
-  "Replace|this squad member": {
-    "hint": "Make room button on a squad member's row - this one leaves the squad and the chosen newcomer takes its place"
   },
   "Replay": {},
   "Replay - {challenger}": {},
@@ -3919,9 +3845,6 @@
   "Search": {
     "hint": "the button that looks up a wallet's mint waves"
   },
-  "Search by name": {
-    "hint": "screen-reader name of the Squad table's search field"
-  },
   "See all": {
     "hint": "button on a dashboard card - open the whole list"
   },
@@ -4001,9 +3924,6 @@
   "Send to Gym": {
     "hint": "button under a Hybrid Yakkamon's card - it leaves the farm and becomes a Fighter at the gym"
   },
-  "Send to the gym": {
-    "hint": "button - a Fighter leaves the fighting squad for the gym, where Fighters outside the squad stay"
-  },
   "Set quota": {
     "hint": "Feeder screen button - keep this many of the feed in the feeder as a standing request"
   },
@@ -4065,9 +3985,6 @@
     "hint": "button - open the Safari map with the zones a Calling Bell rings in marked"
   },
   "Show skills": {},
-  "Show {count}": {
-    "hint": "the Squad filter sheet's button - closes it on the {count} Yakkamon the filters leave"
-  },
   "Shredder": {},
   "Sign Up": {
     "hint": "button - go to the create-account form"
@@ -4180,9 +4097,6 @@
     "hint": "tag on the Feeder screen's \"Who eats\" row - some Yakkamon eat from feeders and some do not"
   },
   "Some Yakkamon only come out in the Safari Zone after dark.": {},
-  "Some jobs on your farm can only be done by one type, like mining by a Rock type. The number is how many of that type are in your farming squad. 0 means that job has nobody to do it.": {
-    "hint": "the explanation behind the information button beside the type counts over the Squad table"
-  },
   "Some of what you did couldn't be saved, so it was undone.": {},
   "Someone has set up a gym in this area. Clear it to unlock what is here.": {
     "hint": "the first tap on a gym standing in a locked part of a Safari zone"
@@ -4223,9 +4137,6 @@
   "Special move": {
     "hint": "tag on a Yakkamon's special skill"
   },
-  "Species": {
-    "hint": "caps heading in the Squad filter sheet - which kind of Yakkamon (Pudge, Moogma...)"
-  },
   "Speed": {
     "hint": "the SPD stat's label on the Yakkamon's card"
   },
@@ -4243,9 +4154,6 @@
   "Spite": {},
   "Squad": {
     "hint": "button - jump from a Codex page to that Yakkamon in the squad"
-  },
-  "Squad|in a squad": {
-    "hint": "Squad table switch - only the Yakkamon in the squad"
   },
   "Stab": {},
   "Stable Rations": {},
@@ -4436,12 +4344,15 @@
     "hint": "a monster's stat shape - high HP and defence, low attack"
   },
   "Tap Pudge to put him to work.": {},
-  "Tap a Yakkamon in the open and feed it a snack. If it likes it, it joins your team.": {},
-  "Tap a skill to swap {skill} in": {
-    "hint": "instruction over a Fighter's battle slots while swapping - {skill} is the learned skill chosen to go in"
+  "Tap Yakkamon to pick them": {
+    "hint": "the bulk release card before anything is picked"
   },
+  "Tap a Yakkamon in the open and feed it a snack. If it likes it, it joins your team.": {},
   "Tap a spot to place a Yakkamon": {},
   "Tap a target": {},
+  "Tap an equipped skill to replace it": {
+    "hint": "instruction on the Skills tab while choosing which equipped skill to replace"
+  },
   "Tap it and it joins you.": {},
   "Tap it to claim it.": {},
   "Tap the plot to plant some.": {},
@@ -4558,9 +4469,6 @@
   "The front ally gains 100 Shield for 12s.": {},
   "The game reloads in the language you pick.": {},
   "The gates are open. Explore the farm, put your squad to work and expand your land. This is where we will post what is new.": {},
-  "The job a Yakkamon's skills are best at. A Forester's skills help most while chopping wood. A Farmhand's skills help at any job.": {
-    "hint": "the explanation behind the information button beside Trade on the Squad table - Forester and Farmhand are two of the trades"
-  },
   "The market is paused": {
     "hint": "market - the team has paused trading; taking down and collecting still work"
   },
@@ -4691,7 +4599,6 @@
   "Tier {tier}, {build}": {
     "hint": "sell page, under the Yakkamon - its growth tier and its build"
   },
-  "Tier|growth tier": {},
   "Timber Baron": {},
   "Timber Order": {},
   "Timber Topper": {},
@@ -4774,9 +4681,7 @@
   "Toxic Blood": {},
   "Tracker: finds wild Yakkamon more often": {},
   "Trade": {},
-  "Trade|a Farmer's best job": {
-    "hint": "Squad table column - the job a Farmer's skills are best at (Forester, Miner, Farmhand...)"
-  },
+  "Trade|a Farmer's best job": {},
   "Trainer Centre": {},
   "Trainer Level": {
     "hint": "a gym card's stat label - the owner's Trainer Level"
@@ -4902,14 +4807,8 @@
   "Type a name": {
     "hint": "the name field's placeholder, while it is empty"
   },
-  "Type cover": {
-    "hint": "Squad table - how many of the farming squad's Farmers are of each type the farm's work needs"
-  },
   "Types": {
     "hint": "Codex tab - the guide to every type's strengths and weaknesses"
-  },
-  "Type|a Yakkamon's type": {
-    "hint": "Squad table column - a Yakkamon's type (Grass, Rock...), which decides the farm jobs it can do"
   },
   "Typhoon": {},
   "Tyranny": {},
@@ -4932,9 +4831,6 @@
   },
   "Undercut {price}": {},
   "Undiscovered": {},
-  "Undo": {
-    "hint": "button - take back the Best team changes just made"
-  },
   "Unique Pattern": {},
   "Unknown Yakkamon": {
     "hint": "alt text for a Yakkamon not yet caught"
@@ -5174,24 +5070,12 @@
     "hint": "the Well Fed buff's name on the Yakkamon's card"
   },
   "Whale Pack": {},
-  "What Power means": {
-    "hint": "screen-reader name of the information button beside the Power heading on the Squad table"
-  },
-  "What Stamina means": {
-    "hint": "screen-reader name of the information button beside the Stamina heading on the Squad table"
-  },
-  "What Trade means": {
-    "hint": "screen-reader name of the information button beside the Trade heading on the Squad table"
-  },
   "What do you like most?": {},
   "What draws it": {
     "hint": "codex heading - what brings this species onto the player's land"
   },
   "What is early access?": {
     "hint": "title of the page explaining early access to a new trainer"
-  },
-  "What the type counts mean": {
-    "hint": "screen-reader name of the information button beside the type counts over the Squad table"
   },
   "What would you like to see improved?": {},
   "What's getting in the way?": {},
@@ -5214,9 +5098,6 @@
     "hint": "Feeder screen row and card title - which Yakkamon eat from feeders"
   },
   "Who it hits": {},
-  "Who should {name} replace?": {
-    "hint": "the Squad table's title while the squad is full - choose which squad member {name}, the newcomer, takes the place of"
-  },
   "Who's home ({count})": {
     "hint": "Farm House button - {count} is how many Yakkamon are in the house (\"99+\" past 99)"
   },
@@ -5687,12 +5568,6 @@
   },
   "{count} action from more than an hour offline couldn't be saved.": {},
   "{count} actions from more than an hour offline couldn't be saved.": {},
-  "{count} change made": {
-    "hint": "Squad screen - how many Best team changes were just made, beside the Undo button"
-  },
-  "{count} changes made": {
-    "hint": "Squad screen - how many Best team changes were just made, beside the Undo button"
-  },
   "{count} charm": {},
   "{count} charms": {},
   "{count} coin": {},
@@ -5929,9 +5804,6 @@
     "hint": "under a feed button in the Safari Zone's Feed modal - the press has at least a 50% chance to catch the Yakkamon (deliberately never says 100%)"
   },
   "{picked} of {cap}": {},
-  "{position} of {total}": {
-    "hint": "on a Yakkamon's page - its place in the Squad table's list, as in 3 of 10"
-  },
   "{reserved} / {cost} reserved": {},
   "{resource} bin is full": {},
   "{size} cm": {
