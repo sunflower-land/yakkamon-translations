@@ -20,6 +20,8 @@
   "+{count} Skill slots": {
     "hint": "on a Fighter's level - the battle skill slots reaching it opens"
   },
+  "+{count} coin": {},
+  "+{count} coins": {},
   "+{count} stamina chunk": {
     "hint": "the Grazing buff's line on the Yakkamon's card - the stamina chunks it adds"
   },
@@ -89,6 +91,9 @@
   "1. Find them": {
     "hint": "heading of the Safari welcome's first page"
   },
+  "1st place": {
+    "hint": "heading over the contest winner's prize"
+  },
   "2,000 mints - first come, first served while they last.": {},
   "2. Feed a snack": {
     "hint": "heading of the Safari welcome's second page"
@@ -101,6 +106,9 @@
   "25% chance to gain +1 resource.": {},
   "25% chance to regain 1 stamina chunk after gathering.": {},
   "25% chance to regain 1 stamina chunk.": {},
+  "2nd - 10th": {
+    "hint": "a contest prize band - the trainers who placed second to tenth"
+  },
   "3,000 mints - first come, first served while they last.": {},
   "5% chance to fully restore stamina.": {},
   "5,000 mints - the wave ends early if the 10,000 supply is fully minted.": {},
@@ -1088,6 +1096,7 @@
   },
   "Could not load - try again later": {},
   "Could not load deposits": {},
+  "Could not load the contest - try again": {},
   "Could not load the news - try again later": {},
   "Could not open the box": {
     "hint": "shown when a reward box could not be opened"
@@ -1506,6 +1515,9 @@
   "Ended": {
     "hint": "label over when a special event ended"
   },
+  "Ends in {time}": {
+    "hint": "time left in today's contest - {time} is a countdown like \"5h 12m\""
+  },
   "Enduro Gatherer": {},
   "Enemy|team sheet column": {
     "hint": "column heading on the team sheet - the other side's Yakkamon"
@@ -1522,6 +1534,9 @@
   "Enter the {n} digit code sent to {email}, then choose a new password.": {},
   "Enter your email first, then tap Forgot password": {},
   "Enter your {n} digit code sent to {email}": {},
+  "Entered in the {species} contest": {
+    "hint": "the contest entry card's line - {species} is a Yakkamon's name"
+  },
   "Enthusiast": {},
   "Erosion": {},
   "Even across all four.": {
@@ -2326,6 +2341,9 @@
   "Holo": {
     "hint": "label on a Yakkamon in the rarest, rainbow-sheened colours"
   },
+  "Holo {species}": {
+    "hint": "the contest winner's prize - a Yakkamon of {species} in the rarest Holo colours"
+  },
   "Home": {
     "hint": "on the map - the player's own farm"
   },
@@ -2386,6 +2404,9 @@
   "Huddle": {},
   "Humid Breath": {},
   "Hungry Yakkamon? Time to cook!": {},
+  "Hunt": {
+    "hint": "button - go to the Safari to catch the contest Yakkamon"
+  },
   "Hunter's Lodge": {},
   "Hunts": {
     "hint": "the Hunts stat's label - which wild types this species can hunt"
@@ -3109,6 +3130,7 @@
   },
   "Nobody has caught it yet": {},
   "Nobody has challenged your gym yet.": {},
+  "Nobody has entered yet": {},
   "Nobody has set up a gym yet.": {},
   "Nobody has won a gym battle yet.": {},
   "Nobody here right now": {
@@ -3384,6 +3406,9 @@
   "Password must be at least length {min}": {},
   "Password must include letters and numbers": {},
   "Passwords don't match": {},
+  "Past contests": {
+    "hint": "title of the list of finished daily contests"
+  },
   "Path|landscaping path tile": {},
   "Pays": {
     "hint": "species offers column - what the offer pays, in FLOWER"
@@ -3484,6 +3509,12 @@
   },
   "Price for each": {},
   "Prickle": {},
+  "Prize claimed": {
+    "hint": "a contest prize the player has already taken"
+  },
+  "Prize waiting": {
+    "hint": "tag on a finished contest whose prize the player has not taken yet"
+  },
   "Produce +1 Chargrass.": {},
   "Produce +1 crop per harvest.": {},
   "Produce twice as many resources. Aura: other Yakkamon have a 25% chance to do the same.": {},
@@ -3755,6 +3786,12 @@
   },
   "Restores {n} health": {
     "hint": "an item-card benefit line - a Fighter feed mends {n} battle health a unit"
+  },
+  "Results": {
+    "hint": "contest board switch - the finished contests and their prizes"
+  },
+  "Results in {time}": {
+    "hint": "wait until a finished contest's results are final - {time} is a countdown"
   },
   "Resume": {
     "hint": "button - start watching the replay, or carry on a paused fight"
@@ -4540,6 +4577,9 @@
   "There is something hidden in this tree": {
     "hint": "in the Safari Zone's mystery tree modal, the heading - a Yakkamon hides in the tree, nobody knows which"
   },
+  "There's a hunting contest today! Catch the best {species} for a prize.": {
+    "hint": "the contest board's opening line - {species} is a Yakkamon's name"
+  },
   "These trainers receive a bonus prize": {
     "hint": "under \"Top damage dealt\" on the legendary raid's end card"
   },
@@ -4678,8 +4718,14 @@
     "hint": "My trades heading - sold, and the FLOWER is waiting to be collected"
   },
   "Toasty Twig": {},
+  "Today": {
+    "hint": "contest board switch - the contest running now"
+  },
   "Today {fed}/{cap}": {
     "hint": "how many snacks of the daily allowance this player has fed today, e.g. \"Today 3/10\""
+  },
+  "Today's contest": {
+    "hint": "heading over the Trainer Centre's card for the daily catching contest"
   },
   "Today: {name} Spree": {
     "hint": "the Safari map's daily event line - {name} is the Yakkamon species on a spree today"
@@ -4982,6 +5028,9 @@
   "Verify": {},
   "Vicious Bite": {},
   "Victory": {},
+  "View contest": {
+    "hint": "button - open the daily contest's leaderboard"
+  },
   "View details": {},
   "View more special catches": {
     "hint": "button on the note left where a special Yakkamon was caught - opens the Trainer Centre's list of them"
@@ -5292,6 +5341,9 @@
     "hint": "the Safari Zone's Feed modal, asking before a wild Yakkamon is sent away - sends it away"
   },
   "Yes, reset": {},
+  "Yesterday": {
+    "hint": "when a finished contest was held - the day before today"
+  },
   "You and target ally gain +20% ATK for 12s.": {},
   "You are here": {
     "hint": "on the Safari map - the zone the player is standing in"
@@ -5386,6 +5438,12 @@
   },
   "Your best {species}": {
     "hint": "release sheet reason to keep it - no other of its species has as good a tier"
+  },
+  "Your best {species} today!": {
+    "hint": "title of the card shown when a catch becomes the player's daily contest entry - {species} is a Yakkamon's name"
+  },
+  "Your best: {size} cm": {
+    "hint": "the player's own entry in today's contest - {size} is its size in centimetres"
   },
   "Your chance of catching {yakkamon} was based on how many snacks you fed it - the winner is picked at random": {
     "hint": "under the community legendary's drum roll - how the sleeping legendary's winner was drawn"
@@ -5876,8 +5934,14 @@
   },
   "{reserved} / {cost} reserved": {},
   "{resource} bin is full": {},
+  "{size} cm": {
+    "hint": "a Yakkamon's size in centimetres - {size} is the number"
+  },
   "{skill}: {copied}": {
     "hint": "a skill's name, then the skill it copied - \"Mimic: Throw\""
+  },
+  "{species} contest": {
+    "hint": "title of the daily contest's leaderboard - {species} is a Yakkamon's name"
   },
   "{species} loves {resource}": {
     "hint": "a hint on the attraction bin's Guide tab - {species} is a Yakkamon, {resource} a farm good in the plural, e.g. \"Conkar loves berries\""
