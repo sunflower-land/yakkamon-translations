@@ -3068,6 +3068,9 @@
   "No Feeder quota set": {
     "hint": "a cook's or hauler's status line - no Feeder has been given a quota, so there is nothing to make"
   },
+  "No Fighter has health left": {
+    "hint": "bubble over a greyed Fight button - every Fighter in the squad is at zero health"
+  },
   "No Fighters at level {cap} or under.": {},
   "No Fighters yet": {
     "hint": "title of the modal a gym opens while the squad has no Fighter"
@@ -3815,6 +3818,9 @@
     "hint": "button - start watching the replay, or carry on a paused fight"
   },
   "Resume battle": {},
+  "Resume your open battle first": {
+    "hint": "bubble over a greyed Fight button - a battle the player started is still open, and the Resume battle button under the list goes back to it"
+  },
   "Retreat target enemy, replacing it with a random Reserve. Exhaust the replacement for 6s.": {},
   "Retreat target enemy. If it cannot Retreat, Stun it for 4s instead.": {},
   "Retreat.": {},
