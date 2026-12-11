@@ -2307,8 +2307,8 @@
   "Here now|guide tab": {
     "hint": "Safari guide tab - the Yakkamon standing in this zone right now"
   },
-  "Here's your reward": {
-    "hint": "heading over what the community legendary paid this player, on its end card"
+  "Here's your reward for waking {yakkamon}": {
+    "hint": "heading over what the sleeping legendary paid this player for helping feed it awake, on its end card"
   },
   "Heroic Entry": {},
   "Hex": {},
@@ -5645,10 +5645,22 @@
     "hint": "lowercase, mid-sentence - 'No {resource}', 'Growing {crop}'"
   },
   "slot / round": {},
+  "snack fed": {
+    "hint": "under the number of snacks every player together fed the sleeping Yakkamon"
+  },
+  "snacks fed": {
+    "hint": "under the number of snacks every player together fed the sleeping Yakkamon"
+  },
   "stone": {
     "hint": "lowercase, mid-sentence - 'No {resource}', 'Growing {crop}'"
   },
   "the free mint docs": {},
+  "trainer": {
+    "hint": "under the number of players who together fed the sleeping Yakkamon awake"
+  },
+  "trainers": {
+    "hint": "under the number of players who together fed the sleeping Yakkamon awake"
+  },
   "turn your phone to play in the browser": {},
   "water": {
     "hint": "lowercase, mid-sentence - 'No {resource}', 'Growing {crop}'"
@@ -5794,12 +5806,8 @@
   "{count} seconds": {},
   "{count} skill": {},
   "{count} skills": {},
-  "{count} snack": {
-    "hint": "snacks one trainer fed the sleeping legendary Yakkamon, on its leaderboard"
-  },
-  "{count} snacks": {
-    "hint": "snacks one trainer fed the sleeping legendary Yakkamon, on its leaderboard"
-  },
+  "{count} snack": {},
+  "{count} snacks": {},
   "{count} stars": {},
   "{count} stored": {},
   "{count} trade left today": {
