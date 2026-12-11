@@ -79,7 +79,7 @@ for 2, 3 and 4.
 
 ## Fixed terms
 
-- Russian: `Common` is `Базовый` for Yakkamon, skills and charms. `Normal` is `Обычный` for the type.
+- Russian: `Common` and `Uncommon` are `Обычный` and `Необычный` for rarity. `Normal` is `Стандартный` for the battle type.
 
 | English | Español | Português | Bahasa Indonesia | Русский | 简体中文 |
 |---|---|---|---|---|---|
@@ -125,13 +125,13 @@ for 2, 3 and 4.
 | seconds in short labels ("12s") | 12s | 12s | 12 dtk | 12 с | 12秒 |
 | Pot (battle item), Potion Workshop | Poción, Taller de pociones | Poção, Oficina de poções | Ramuan, Bengkel Ramuan | Зелье, Мастерская зелий | 药水, 药水工坊 |
 | Plant / Mineral / Energy Feed | Alimento vegetal / mineral / energético | Ração vegetal / mineral / energética | Pakan Tanaman / Mineral / Energi | Растительный / Минеральный / Энергетический корм | 植物饲料 / 矿物饲料 / 能量饲料 |
-| Common, Uncommon, Rare, Legendary (skill tiers) | Común, Poco común, Rara, Legendaria | Comum, Incomum, Rara, Lendária | Umum, Tak Umum, Langka, Legendaris | Базовый, Необычный, Редкий, Легендарный | 普通, 少见, 稀有, 传说 |
+| Common, Uncommon, Rare, Legendary (skill tiers) | Común, Poco común, Rara, Legendaria | Comum, Incomum, Rara, Lendária | Umum, Tak Umum, Langka, Legendaris | Обычный, Необычный, Редкий, Легендарный | 普通, 少见, 稀有, 传说 |
 | Release (a Yakkamon), Command Cap | Liberar, Límite de mando | Soltar, Limite de comando | Lepaskan, Batas Komando | Отпустить, Предел командования | 放生, 指挥上限 |
 | attack, defence, speed, health (stats in prose) | ataque, defensa, velocidad, salud | ataque, defesa, velocidade, vida | serangan, pertahanan, kecepatan, darah | атака, защита, скорость, здоровье | 攻击, 防御, 速度, 生命 |
 | ally, enemy | aliado, enemigo | aliado, inimigo | kawan, musuh | союзник, враг | 友方, 敌方 |
 | squares (a range on the battle field) | casillas | casas | petak | клетки | 格 |
 | Type (monster type) | Tipo | Tipo | Tipe | Тип | 属性 |
-| Types: Grass, Fire, Water, Rock, Wind, Bug, Dark, Dragon, Electric, Flying, Ice, Normal, Psychic, Spirit, Cutting | Planta, Fuego, Agua, Roca, Viento, Bicho, Siniestro, Dragón, Eléctrico, Volador, Hielo, Normal, Psíquico, Espíritu, Cortante | Planta, Fogo, Água, Pedra, Vento, Inseto, Sombrio, Dragão, Elétrico, Voador, Gelo, Normal, Psíquico, Espírito, Cortante | Rumput, Api, Air, Batu, Angin, Serangga, Kegelapan, Naga, Listrik, Terbang, Es, Normal, Psikis, Roh, Tebas | Трава, Огонь, Вода, Камень, Ветер, Жук, Тьма, Дракон, Электро, Полёт, Лёд, Обычный, Психо, Дух, Режущий | 草, 火, 水, 岩石, 风, 虫, 暗, 龙, 电, 飞行, 冰, 一般, 超能, 灵, 斩 |
+| Types: Grass, Fire, Water, Rock, Wind, Bug, Dark, Dragon, Electric, Flying, Ice, Normal, Psychic, Spirit, Cutting | Planta, Fuego, Agua, Roca, Viento, Bicho, Siniestro, Dragón, Eléctrico, Volador, Hielo, Normal, Psíquico, Espíritu, Cortante | Planta, Fogo, Água, Pedra, Vento, Inseto, Sombrio, Dragão, Elétrico, Voador, Gelo, Normal, Psíquico, Espírito, Cortante | Rumput, Api, Air, Batu, Angin, Serangga, Kegelapan, Naga, Listrik, Terbang, Es, Normal, Psikis, Roh, Tebas | Трава, Огонь, Вода, Камень, Ветер, Жук, Тьма, Дракон, Электро, Полёт, Лёд, Стандартный, Психо, Дух, Режущий | 草, 火, 水, 岩石, 风, 虫, 暗, 龙, 电, 飞行, 冰, 一般, 超能, 灵, 斩 |
 | Skill (a battle move) | Habilidad | Habilidade | Jurus | Навык | 技能 |
 | Stun / stunned | Aturdir / aturdido | Atordoar / atordoado | Lumpuhkan / lumpuh | Оглушить / оглушён | 眩晕 / 眩晕 |
 | Shield (a battle state: extra health) | Escudo | Escudo | Perisai | Щит | 护盾 |
