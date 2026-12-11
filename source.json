@@ -5763,6 +5763,9 @@
     "hint": "XP readout - {into} earned of {step} needed for the next level"
   },
   "{item} - tap, then tap the ground near a hungry Yakkamon to feed it": {},
+  "{item} x{count}": {
+    "hint": "one good in an airdrop's list, e.g. \"Lumber x4\""
+  },
   "{level} / {top}": {
     "hint": "a Yakkamon's level against the highest it can reach, e.g. \"3 / 10\""
   },

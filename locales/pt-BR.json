@@ -3435,6 +3435,7 @@
   "{index} of {total}": "{index} de {total}",
   "{into} / {step} XP": "{into} / {step} XP",
   "{item} - tap, then tap the ground near a hungry Yakkamon to feed it": "{item} - toque e depois toque no chão perto de um Yakkamon com fome para alimentá-lo",
+  "{item} x{count}": "{item} x{count}",
   "{level} / {top}": "{level} / {top}",
   "{level} or more": "{level} ou mais",
   "{minutes} min": "{minutes} min",
