@@ -3046,6 +3046,9 @@
   "No quests yet - expand your land to find them": {},
   "No reach": {},
   "No recipes yet.": {},
+  "No results yet": {
+    "hint": "the contest board's Results tab before any contest has finished"
+  },
   "No sales match these filters": {
     "hint": "market sold list - the filters set leave no sale to show"
   },
