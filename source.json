@@ -541,13 +541,13 @@
     "hint": "tapping a locked Safari area that only a tower boss floor's win can open"
   },
   "Beat best {price}": {},
-  "Beat the next tower floor": {
-    "hint": "tapping a locked Safari area with no tower floor won to spend on it"
-  },
   "Beaten today": {
     "hint": "alt text - a rival whose gym the player beat today"
   },
   "Become immune to Fire damage for 8s.": {},
+  "Bell": {
+    "hint": "a gym challenge's prize - the bell that calls a Yakkamon"
+  },
   "Bell ready!": {
     "hint": "modal title - a Calling Bell has been built and picked up"
   },
@@ -621,18 +621,6 @@
   "Boosted!": {
     "hint": "a news post the player has already boosted"
   },
-  "Boss fight - a chance to catch a Yakkamon": {
-    "hint": "a gym challenge's prize - beating its boss lets the player call a Yakkamon out in the Safari to be caught"
-  },
-  "Boss fight - a chance to catch an Exotic Yakkamon": {
-    "hint": "a gym challenge's prize - beating its boss lets the player call an Exotic (the third rarity tier) Yakkamon out in the Safari to be caught"
-  },
-  "Boss fight - a chance to catch an Uncommon Yakkamon": {
-    "hint": "a gym challenge's prize - beating its boss lets the player call an Uncommon (the second rarity tier) Yakkamon out in the Safari to be caught"
-  },
-  "Boss fight - a high tier Yakkamon appears": {
-    "hint": "a gym challenge's prize once the area's rare Yakkamon are caught - beating its boss calls a strong (high growth tier) Yakkamon out in the Safari"
-  },
   "Bought": {
     "hint": "market table - tag on a listing the reader has just bought"
   },
@@ -644,22 +632,9 @@
   "Bountiful Bloom": {},
   "Brace": {},
   "Brain Fry": {},
-  "Bramble East Gym": {},
-  "Bramble Far East Gym": {},
-  "Bramble Far West Gym": {},
   "Bramble Fields": {},
+  "Bramble Fields Gym": {},
   "Bramble Snare": {},
-  "Bramble Tower Floor 1": {},
-  "Bramble Tower Floor 10": {},
-  "Bramble Tower Floor 11": {},
-  "Bramble Tower Floor 13": {},
-  "Bramble Tower Floor 14": {},
-  "Bramble Tower Floor 2": {},
-  "Bramble Tower Floor 4": {},
-  "Bramble Tower Floor 5": {},
-  "Bramble Tower Floor 7": {},
-  "Bramble Tower Floor 8": {},
-  "Bramble West Gym": {},
   "Brazito": {},
   "Brick Biscuit": {},
   "Brick and Char": {},
@@ -928,6 +903,12 @@
     "hint": "plot card button - opens the crop picker for an empty plot"
   },
   "Choose which Yakkamon to deliver.": {},
+  "Choose which area you want to spawn a high-tier Yakkamon in": {
+    "hint": "Safari HUD banner while the player picks the area a gym challenge's bell calls a strong Yakkamon into"
+  },
+  "Choose which high tier Yakkamon to spawn": {
+    "hint": "a Safari gym challenge's prize - a bell the player rings over an open area they pick, which calls a strong Yakkamon there"
+  },
   "Choose who rests": {},
   "Choose who uses the feeder.": {},
   "Choose your team": {
@@ -941,6 +922,9 @@
     "hint": "button - take the gift"
   },
   "Claim Early Access Role": {},
+  "Claim reward": {
+    "hint": "the button after winning a Safari gym tower floor or challenge - it goes to the tower, where the reward (an area to unlock, a bell to ring) waits"
+  },
   "Claimed": {},
   "Claimed {when}": {
     "hint": "when the player took a gift the team sent, e.g. \"Claimed 2 days ago\""
@@ -983,21 +967,8 @@
   "Close log": {},
   "Closed": {},
   "Closed alpha": {},
-  "Clover East Gym": {},
-  "Clover Far East Gym": {},
-  "Clover Far West Gym": {},
   "Clover Meadow": {},
-  "Clover Tower Floor 1": {},
-  "Clover Tower Floor 10": {},
-  "Clover Tower Floor 11": {},
-  "Clover Tower Floor 13": {},
-  "Clover Tower Floor 14": {},
-  "Clover Tower Floor 2": {},
-  "Clover Tower Floor 4": {},
-  "Clover Tower Floor 5": {},
-  "Clover Tower Floor 7": {},
-  "Clover Tower Floor 8": {},
-  "Clover West Gym": {},
+  "Clover Meadow Gym": {},
   "Code sent!": {},
   "Codex": {},
   "Coins": {},
@@ -1343,6 +1314,9 @@
     "hint": "sort-by option - the catalog's own order"
   },
   "Defeat": {},
+  "Defeat every floor of this gym to unlock its daily challenge": {
+    "hint": "under a locked daily gym challenge - the whole Safari gym tower must be beaten first"
+  },
   "Defeated": {
     "hint": "state of a legendary Yakkamon everyone fights together"
   },
@@ -1794,7 +1768,7 @@
     "hint": "gym row button - the Yakkamon this gym's last win called is waiting uncaught in the Safari; the press takes the player to it"
   },
   "Find it above the {gym}": {
-    "hint": "{gym} is a gym's name, e.g. \"Clover West Gym\""
+    "hint": "{gym} is a gym's name, e.g. \"Clover Meadow Gym\""
   },
   "Find it asleep by the {gym}": {
     "hint": "{gym} is a gym's name, e.g. \"Clover East Gym\""
@@ -2887,21 +2861,8 @@
   "Missing: {feeds}": {
     "hint": "a feeder's warning - {feeds} lists the feeds (e.g. \"Mineral Feed, Energy Feed\") a working Yakkamon needs and no feeder holds"
   },
-  "Mistmere East Gym": {},
-  "Mistmere Far East Gym": {},
-  "Mistmere Far West Gym": {},
   "Mistmere Marsh": {},
-  "Mistmere Tower Floor 1": {},
-  "Mistmere Tower Floor 10": {},
-  "Mistmere Tower Floor 11": {},
-  "Mistmere Tower Floor 13": {},
-  "Mistmere Tower Floor 14": {},
-  "Mistmere Tower Floor 2": {},
-  "Mistmere Tower Floor 4": {},
-  "Mistmere Tower Floor 5": {},
-  "Mistmere Tower Floor 7": {},
-  "Mistmere Tower Floor 8": {},
-  "Mistmere West Gym": {},
+  "Mistmere Marsh Gym": {},
   "Mobilise": {},
   "Molting": {},
   "Monomania": {},
@@ -4568,6 +4529,9 @@
   "Thirty chargrass for the smokehouse's biggest order.": {},
   "Thirty psycrops for the apothecary's stock.": {},
   "Thirty rockfruit for a press running day and night.": {},
+  "This area cannot be unlocked yet": {
+    "hint": "a Safari area that cannot be opened right now, for a reason with no line of its own"
+  },
   "This area will open up once early access has ended.": {},
   "This cannot be undone. Are you sure?": {},
   "This gym is not open yet": {
@@ -4909,11 +4873,14 @@
   "Unlock": {
     "hint": "the plate over a locked Safari hunting area - spend a won tower floor to open it"
   },
+  "Unlock a new area": {
+    "hint": "a Safari tower's first floor's prize - it opens the part of the zone the tower stands in"
+  },
   "Unlock expansion {n}": {
     "hint": "{n} is the number of the expansion being bought - the cloud plate's label and the confirm dialog's title"
   },
-  "Unlock the highlighted area first": {
-    "hint": "tapping a locked Safari area while the game still says which area to open first"
+  "Unlock the tower's area first": {
+    "hint": "tapping a locked Safari area before the area the gym tower stands in is unlocked"
   },
   "Unlock this area first": {
     "hint": "tapping a Yakkamon hidden under the clouds of a Safari area that can be opened"
@@ -5341,6 +5308,9 @@
     "hint": "what the player holds against a contract's ask, and the shortfall"
   },
   "You need a Fighter to beat him.": {},
+  "You need to beat the next floor of the gym": {
+    "hint": "tapping a locked Safari area with no tower floor won to spend on it"
+  },
   "You offered": {
     "hint": "withdraw-offer sheet line - what the reader's offer would pay"
   },
