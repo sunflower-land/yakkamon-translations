@@ -1387,6 +1387,9 @@
   "Done": {
     "hint": "button label on a finished quest's card - inert"
   },
+  "Done in": {
+    "hint": "stat label - how long until the diggers refill the clay pit, at their buffed pace"
+  },
   "Done|close a reveal": {
     "hint": "button - close the reward box reveal"
   },
