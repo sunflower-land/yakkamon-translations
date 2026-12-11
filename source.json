@@ -916,9 +916,6 @@
     "hint": "plot card button - opens the crop picker for an empty plot"
   },
   "Choose which Yakkamon to deliver.": {},
-  "Choose which area you want to spawn a high-tier Yakkamon in": {
-    "hint": "Safari HUD banner while the player picks the area a gym challenge's bell calls a strong Yakkamon into"
-  },
   "Choose which high tier Yakkamon to spawn": {
     "hint": "a Safari gym challenge's prize - a bell the player rings over an open area they pick, which calls a strong Yakkamon there"
   },
@@ -5854,6 +5851,9 @@
   },
   "{fielded}, {ago} ago": {
     "hint": "{fielded} is how many Yakkamon the challenger fielded; {ago} how long ago"
+  },
+  "{first} or {second}": {
+    "hint": "the two Yakkamon a Safari area can give when a gym challenge's bell is rung there - the bell calls ONE of them"
   },
   "{food} - tap, then tap the ground near a hungry Yakkamon to feed it": {},
   "{food} x{n}": {
