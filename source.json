@@ -1396,6 +1396,7 @@
   "Discover": {
     "hint": "Safari guide tab - every Yakkamon this zone can have, and when it appears"
   },
+  "Discovered": {},
   "Disintegrate": {},
   "Dismiss": {},
   "Display": {},
@@ -5718,6 +5719,9 @@
     "hint": "My trades row - {bidder} offered the reader {price} for their Yakkamon, which the reader has for sale at {listed}"
   },
   "{building} order complete - {amount} {item}": {},
+  "{caught} of {total}": {
+    "hint": "how many Yakkamon species the player has caught out of all of them, beside a \"discovered\" icon"
+  },
   "{caught} of {total} caught": {
     "hint": "under the Safari guide's list - how many of this zone's Yakkamon species the player has caught, e.g. \"3 of 9 caught\""
   },
