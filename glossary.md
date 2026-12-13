@@ -79,6 +79,8 @@ for 2, 3 and 4.
 
 ## Fixed terms
 
+- Russian: `Common` and `Uncommon` are `Обычный` and `Необычный` for rarity. `Normal` is `Стандартный` for the battle type.
+
 | English | Español | Português | Bahasa Indonesia | Русский | 简体中文 |
 |---|---|---|---|---|---|
 | Trainer | Entrenador | Treinador | Pelatih | Тренер | 训练师 |
@@ -129,7 +131,7 @@ for 2, 3 and 4.
 | ally, enemy | aliado, enemigo | aliado, inimigo | kawan, musuh | союзник, враг | 友方, 敌方 |
 | squares (a range on the battle field) | casillas | casas | petak | клетки | 格 |
 | Type (monster type) | Tipo | Tipo | Tipe | Тип | 属性 |
-| Types: Grass, Fire, Water, Rock, Wind, Bug, Dark, Dragon, Electric, Flying, Ice, Normal, Psychic, Spirit, Cutting | Planta, Fuego, Agua, Roca, Viento, Bicho, Siniestro, Dragón, Eléctrico, Volador, Hielo, Normal, Psíquico, Espíritu, Cortante | Planta, Fogo, Água, Pedra, Vento, Inseto, Sombrio, Dragão, Elétrico, Voador, Gelo, Normal, Psíquico, Espírito, Cortante | Rumput, Api, Air, Batu, Angin, Serangga, Kegelapan, Naga, Listrik, Terbang, Es, Normal, Psikis, Roh, Tebas | Трава, Огонь, Вода, Камень, Ветер, Жук, Тьма, Дракон, Электро, Полёт, Лёд, Обычный, Психо, Дух, Режущий | 草, 火, 水, 岩石, 风, 虫, 暗, 龙, 电, 飞行, 冰, 一般, 超能, 灵, 斩 |
+| Types: Grass, Fire, Water, Rock, Wind, Bug, Dark, Dragon, Electric, Flying, Ice, Normal, Psychic, Spirit, Cutting | Planta, Fuego, Agua, Roca, Viento, Bicho, Siniestro, Dragón, Eléctrico, Volador, Hielo, Normal, Psíquico, Espíritu, Cortante | Planta, Fogo, Água, Pedra, Vento, Inseto, Sombrio, Dragão, Elétrico, Voador, Gelo, Normal, Psíquico, Espírito, Cortante | Rumput, Api, Air, Batu, Angin, Serangga, Kegelapan, Naga, Listrik, Terbang, Es, Normal, Psikis, Roh, Tebas | Трава, Огонь, Вода, Камень, Ветер, Жук, Тьма, Дракон, Электро, Полёт, Лёд, Стандартный, Психо, Дух, Режущий | 草, 火, 水, 岩石, 风, 虫, 暗, 龙, 电, 飞行, 冰, 一般, 超能, 灵, 斩 |
 | Skill (a battle move) | Habilidad | Habilidade | Jurus | Навык | 技能 |
 | Stun / stunned | Aturdir / aturdido | Atordoar / atordoado | Lumpuhkan / lumpuh | Оглушить / оглушён | 眩晕 / 眩晕 |
 | Shield (a battle state: extra health) | Escudo | Escudo | Perisai | Щит | 护盾 |
