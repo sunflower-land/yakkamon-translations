@@ -599,6 +599,9 @@
   "Best offer": {
     "hint": "market Yakkamon page - the highest offer standing on it"
   },
+  "Best skill": {
+    "hint": "a Farmer's card - its rarest work skill"
+  },
   "Between Two Worlds": {},
   "Big Rockfruit Basket": {},
   "Big Stack": {},
@@ -2464,6 +2467,9 @@
   "In the Fighting Pen": {
     "hint": "market Yakkamon page, after buying - a Fighter, now in the Fighting Pen on the reader's farm"
   },
+  "In the Gym": {
+    "hint": "Squad screen section - the Fighters in neither squad, who live at the gym"
+  },
   "In the gym": {
     "hint": "a Fighter Yakkamon's place - it lives at the gym, off the farm (Squad screen's mark)"
   },
@@ -3175,6 +3181,12 @@
     "hint": "market resource list - nobody is selling this resource right now"
   },
   "None left": {},
+  "None|no special job": {
+    "hint": "a Farmer's card - its type opens no special job"
+  },
+  "None|no work skill": {
+    "hint": "a Farmer's card - it has no work skill"
+  },
   "Normal": {},
   "Not effective": {},
   "Not eligible": {},
