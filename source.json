@@ -3405,6 +3405,9 @@
   "Orodoron": {},
   "Other Yakkamon gain +1 stamina chunk for 1h after resting.": {},
   "Other {name} for sale": {},
+  "Others": {
+    "hint": "Squad screen section heading - every Yakkamon in neither the farming nor the fighting squad, Farmers in the house and Fighters at the gym"
+  },
   "Other|survey choice": {
     "hint": "a survey choice for a reason not in the list"
   },
