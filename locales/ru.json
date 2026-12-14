@@ -811,6 +811,7 @@
   "Deal massive damage to target enemy. Lose 30 DEF for 12s.": "Нанеси выбранному врагу огромный урон. Потеряй 30 ЗАЩ на 12 с.",
   "Deal medium Bug damage to target enemy. Poison it.": "Нанеси выбранному врагу средний урон Жуком. Отрави его.",
   "Deal medium Bug damage. Reduce target enemy's SPD by 20 for 12s.": "Нанеси средний урон Жуком. Снизь СКР выбранного врага на 20 на 12 с.",
+  "Deal medium Bug damage. Shift to the back slot.": "Наносит средний урон типа Жук. Сдвигается на заднюю позицию.",
   "Deal medium Dark damage to target enemy. Echo.": "Нанеси выбранному врагу средний урон Тьмой. Эхо.",
   "Deal medium Dark damage, hitting 3 times if target has used no skills this battle.": "Нанеси средний урон Тьмой. Если цель ещё не использовала навыки в этом бою, ударь 3 раза.",
   "Deal medium Dark damage.": "Нанеси средний урон Тьмой.",

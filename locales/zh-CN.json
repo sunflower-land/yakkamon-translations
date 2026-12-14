@@ -811,6 +811,7 @@
   "Deal massive damage to target enemy. Lose 30 DEF for 12s.": "对目标敌方造成巨额伤害。防御降低30，持续12秒。",
   "Deal medium Bug damage to target enemy. Poison it.": "对目标敌方造成中等虫伤害。使其中毒。",
   "Deal medium Bug damage. Reduce target enemy's SPD by 20 for 12s.": "造成中等虫伤害。使目标敌方的速度降低20，持续12秒。",
+  "Deal medium Bug damage. Shift to the back slot.": "造成中等虫属性伤害。移位至后排。",
   "Deal medium Dark damage to target enemy. Echo.": "对目标敌方造成中等暗伤害。回响。",
   "Deal medium Dark damage, hitting 3 times if target has used no skills this battle.": "造成中等暗伤害。若目标本场战斗中未使用过技能，则攻击3次。",
   "Deal medium Dark damage.": "造成中等暗伤害。",

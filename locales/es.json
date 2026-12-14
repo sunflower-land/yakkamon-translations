@@ -811,6 +811,7 @@
   "Deal massive damage to target enemy. Lose 30 DEF for 12s.": "Inflige daño masivo al enemigo objetivo. Pierde 30 DEF durante 12s.",
   "Deal medium Bug damage to target enemy. Poison it.": "Inflige daño medio de tipo Bicho al enemigo objetivo. Envenénalo.",
   "Deal medium Bug damage. Reduce target enemy's SPD by 20 for 12s.": "Inflige daño medio de tipo Bicho. Reduce la VEL del enemigo objetivo en 20 durante 12s.",
+  "Deal medium Bug damage. Shift to the back slot.": "Inflige daño medio de tipo Bicho. Desplázate a la posición trasera.",
   "Deal medium Dark damage to target enemy. Echo.": "Inflige daño medio de tipo Siniestro al enemigo objetivo. Eco.",
   "Deal medium Dark damage, hitting 3 times if target has used no skills this battle.": "Inflige daño medio de tipo Siniestro, golpeando 3 veces si el objetivo no ha usado habilidades en este combate.",
   "Deal medium Dark damage.": "Inflige daño medio de tipo Siniestro.",
