@@ -3084,6 +3084,9 @@
     "hint": "button on a delivered contract's card - go to the next contract"
   },
   "Next contract in {wait}": {},
+  "Next in {wait}": {
+    "hint": "under a delivered contract slot - how long until its next contract"
+  },
   "Next reward available in {wait}": {},
   "Next|next item in a list": {},
   "Nibble": {},
@@ -4888,6 +4891,9 @@
   },
   "Trainer Level {level}|what a lock asks": {
     "hint": "under a locked Safari zone's padlock on the map - the Trainer Level the Safari opens at"
+  },
+  "Trainer Lv {level}": {
+    "hint": "under a locked contract slot - the trainer level that opens it"
   },
   "Trainer Name": {},
   "Trainer Rewards": {},
