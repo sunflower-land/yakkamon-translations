@@ -101,6 +101,7 @@
   "25% chance to regain 1 stamina chunk after gathering.": {},
   "25% chance to regain 1 stamina chunk.": {},
   "3,000 mints - first come, first served while they last.": {},
+  "5 damage a second for the rest of the battle.": {},
   "5% chance to fully restore stamina.": {},
   "5,000 mints - the wave ends early if the 10,000 supply is fully minted.": {},
   "50% chance to regain 1 stamina chunk after gathering.": {},
@@ -541,6 +542,7 @@
   },
   "Battle replay": {},
   "Battle speed": {},
+  "Battle words": {},
   "Battle {n}": {
     "hint": "a gym battle's name - {n} is its place on the gym's track"
   },
@@ -1038,6 +1040,7 @@
   "Confirmed": {
     "hint": "deposit row state - the transfer has settled on chain"
   },
+  "Confuse": {},
   "Confuse target enemy for 12s.": {},
   "Confused": {},
   "Congratulations!": {
@@ -1457,6 +1460,7 @@
   "Each spot lets one Yakkamon be out on your farm.": {
     "hint": "level-up explainer - a farm spot is one place for a Yakkamon out on the farm"
   },
+  "Each stack deals 1 damage a second for 6s.": {},
   "Early Access Badge": {
     "hint": "part of a gym's reward - one Early Access Badge, an item"
   },
@@ -1484,6 +1488,9 @@
   "Eating at the feeder": {},
   "Eats|food column": {
     "hint": "column heading on the Feeder's \"Who eats\" card - the feed each Yakkamon eats"
+  },
+  "Echo": {
+    "hint": "battle keyword on a skill card - the skill's effect repeats once later"
   },
   "Edit defence": {
     "hint": "button - open the picker that sets who defends the player's gym"
@@ -1620,6 +1627,7 @@
     "hint": "under the health bar of the legendary Yakkamon everyone fights - one of those who fight it will catch it"
   },
   "Everyone who fights wins coins: {least} to {most}, by damage dealt": {},
+  "Exhaust": {},
   "Exhaust all Yakkamon for 12s.": {},
   "Exhaust all Yakkamon for 6s.": {},
   "Exhaust target Yakkamon for 2s. Any damage it takes refreshes this duration.": {},
@@ -2239,6 +2247,7 @@
   },
   "Hand over a {species} and its value goes straight toward Expansion {level}. It never enters your purse, and the offer repeats until the shortfall is covered.": {},
   "Hangry": {},
+  "Happens when this skill knocks its target out.": {},
   "Hard to decorate": {},
   "Hard to find what I want": {},
   "Hard to follow": {},
@@ -2611,6 +2620,7 @@
   "Its owner's farm needs it right now": {
     "hint": "market Yakkamon page - why it cannot be bought or sold right now: its owner's farm needs it (their last Yakkamon, or their only Farmer of a type)"
   },
+  "Its skills fire at random targets.": {},
   "Jeweller's Commission": {},
   "Job": {
     "hint": "sort-by option - what each squad member is doing"
@@ -2625,7 +2635,9 @@
   },
   "Just now": {},
   "Just sold": {},
-  "KO": {},
+  "KO": {
+    "hint": "battle keyword on a skill card - \"KO:\" leads what happens on a knock-out"
+  },
   "Keep it": {
     "hint": "the release sheet's button - keep the Yakkamon after all"
   },
@@ -2684,6 +2696,7 @@
   "Leave it": {
     "hint": "decline-offer sheet - close the sheet and leave the offer standing"
   },
+  "Leaves for the Reserve and a replacement comes in.": {},
   "Left in your purse": {},
   "Legendary": {
     "hint": "skill rarity tier"
@@ -2964,6 +2977,9 @@
   "Move": {
     "hint": "button - pick the bed or feeder up to place it somewhere else"
   },
+  "Moves along the line. The others slide to make room.": {},
+  "Moves an enemy toward their back.": {},
+  "Moves an enemy toward their front.": {},
   "Move|landscaping tool": {},
   "Much love,": {
     "hint": "sign-off of the team's welcome note, above the team's name"
@@ -3093,6 +3109,7 @@
     "hint": "sell picker - the reader has no Rare or Legendary Yakkamon, the only kinds that can be sold"
   },
   "No achievements yet": {},
+  "No attacks, no skills and the Skill Gauge stops.": {},
   "No building selected": {},
   "No catch yet": {
     "hint": "shown in place of a weight while the player has caught no contest Yakkamon today"
@@ -3127,6 +3144,7 @@
   "No seat for {name}": {
     "hint": "crop picker tile - the clicked monster has no seat in this crop; {name} is its name"
   },
+  "No skills and the Skill Gauge stops. It still attacks.": {},
   "No special catches yet": {},
   "No such bin": {},
   "No such food": {},
@@ -3509,6 +3527,7 @@
   "Please agree to the Terms and Conditions": {},
   "Please confirm you are 18 or older": {},
   "Plot Lumber": {},
+  "Poison": {},
   "Poison target enemy. Take very low damage every second for 10s.": {},
   "Poison target enemy. When it leaves combat, Poison all enemies.": {},
   "Poisoned": {},
@@ -3577,6 +3596,9 @@
   "Psycrops infused with a fire type's heat on a crop plot, beside a psycrop grower.": {},
   "Public Trainers": {},
   "Pudge": {},
+  "Pull": {
+    "hint": "battle keyword on a skill card - dragging an enemy toward the front of their line"
+  },
   "Pull target enemy to the front slot. Deal low Rock damage to it.": {},
   "Pull target enemy to the front slot. Stun it for 2s.": {},
   "Pumpkin Pete": {},
@@ -3779,6 +3801,7 @@
   "Rename": {
     "hint": "the pencil beside a Yakkamon's name - opens the rename field"
   },
+  "Repeats once, after its user's next skill without Echo.": {},
   "Replace": {
     "hint": "button - swap one Yakkamon in a squad for another"
   },
@@ -3833,6 +3856,9 @@
   "Resume battle": {},
   "Resume your open battle first": {
     "hint": "bubble over a greyed Fight button - a battle the player started is still open, and the Resume battle button under the list goes back to it"
+  },
+  "Retreat": {
+    "hint": "battle keyword on a skill card - leaving the fight for the Reserve"
   },
   "Retreat target enemy, replacing it with a random Reserve. Exhaust the replacement for 6s.": {},
   "Retreat target enemy. If it cannot Retreat, Stun it for 4s instead.": {},
@@ -4078,6 +4104,9 @@
     "hint": "battle float - the Yakkamon shelled up: half damage, no attacks for a while"
   },
   "Shield": {},
+  "Shift": {
+    "hint": "battle keyword on a skill card - moving to another place in the battle line"
+  },
   "Shift back 2. Gain +20% DEF.": {},
   "Shift back 2. Gain +50 DEF for 12s.": {},
   "Shift forward 1. If already in front, deal medium Bug damage to the front enemy twice.": {},
@@ -4099,7 +4128,9 @@
   },
   "Shooing the clouds away...": {},
   "Shop|landscaping shop tab": {},
-  "Shove": {},
+  "Shove": {
+    "hint": "battle keyword on a skill card - pushing an enemy toward the back of their line"
+  },
   "Shove front enemy 2. If unmoved, deal high Grass damage.": {},
   "Show more": {
     "hint": "market list - try the next page of rows again after it failed"
@@ -4274,7 +4305,11 @@
   "Spirit Bond": {},
   "Spirit Guardian": {},
   "Spirit Strike": {},
+  "Spirit damage ignores DEF.": {},
   "Spiritual Leader": {},
+  "Spirit|battle keyword": {
+    "hint": "battle keyword on a skill card - the Spirit type, as in \"Spirit damage\""
+  },
   "Spite": {},
   "Squad": {
     "hint": "button - jump from a Codex page to that Yakkamon in the squad"
@@ -4386,6 +4421,7 @@
     "hint": "catch card chip beside a rare colour's badge - its colours lift its health"
   },
   "Stump": {},
+  "Stun": {},
   "Stun all enemies for 2s.": {},
   "Stun target enemy for 2s for each buff it has.": {},
   "Stunned": {
@@ -4422,6 +4458,7 @@
   "Swap with target ally. Both gain +20 ATK.": {},
   "Swap with target ally. Both gain +20% Skill Gauge.": {},
   "Swap with target ally. That ally gains +100 DEF for 12s.": {},
+  "Swap|battle keyword": {},
   "Swarm": {},
   "Sweet wild berries. Quick to pick, quicker to fruit again.": {},
   "Swift": {
@@ -4457,6 +4494,7 @@
   "Take potion": {
     "hint": "button - take the potion off the picked-up Yakkamon, back to the shelf"
   },
+  "Takes damage before HP does. Shields add up.": {},
   "Takes too long": {},
   "Takes {kind}": {
     "hint": "under a waiting slot - {kind} is the class of contract it takes"
@@ -4495,6 +4533,7 @@
   "Target ally gains +50% Skill Gauge.": {},
   "Target enemy gains +50 DEF and loses 50 ATK for 12s.": {},
   "Target enemy takes 50% more Dragon damage for 12s.": {},
+  "Taunt": {},
   "Taunt all enemies for 10s.": {},
   "Taunt all enemies for 24s.": {},
   "Taunt all enemies for 6s.": {},
@@ -4610,6 +4649,7 @@
     "hint": "what abandoning a cup run with wins does - the run's prizes stay claimable"
   },
   "The signature was declined.": {},
+  "The taunted must aim their skills at the taunter.": {},
   "The top 1,000 whitelisted leaderboard trainers - a guaranteed mint.": {},
   "The top three win Gems, and one lucky trainer catches it": {},
   "The whitelist service is not reachable from this page.": {},
@@ -4938,6 +4978,7 @@
   "Two rock charms for the quarry's foremen.": {},
   "Two rockfruit and a bag of Mineral Feed for a rock type's keeper.": {},
   "Two rockfruit pressed by a rock type at the ripening house.": {},
+  "Two trade places. Nobody else moves.": {},
   "Two water charms for a ferryman who will not sail without them.": {},
   "Two water for a bathhouse by the swamp.": {},
   "Two {species} at the same level: the S one has nearly twice the stats of the F one. For a Farmer, it is how much stamina each level adds.": {
