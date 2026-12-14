@@ -983,6 +983,7 @@
   },
   "Close": {},
   "Close log": {},
+  "Close search": {},
   "Closed": {},
   "Closed alpha": {},
   "Closes in {time}": {},
@@ -1156,6 +1157,7 @@
   },
   "Create Password": {},
   "Create an account to link a wallet.": {},
+  "Create|makes the new tag shown beside it": {},
   "Creating account...": {
     "hint": "button - open a new account"
   },
@@ -1361,6 +1363,7 @@
   "Defends your Gym": {
     "hint": "release sheet reason to keep it - it stands in the player's Gym lineup"
   },
+  "Delete": {},
   "Deliver": {
     "hint": "button - hand the contract's goods or monster over"
   },
@@ -1500,6 +1503,9 @@
   },
   "Edit team": {
     "hint": "button - open the sheet that changes a cup team's order and skills"
+  },
+  "Edit|edit the player's tags": {
+    "hint": "toggles the tag sheet into editing its tags"
   },
   "Effective|type matchup tag": {
     "hint": "tag on a Yakkamon - its type is super effective against the opponent's team"
@@ -3001,6 +3007,7 @@
   "Name": {
     "hint": "sort-by option - alphabetical"
   },
+  "Name or #tag": {},
   "Name your {species}": {
     "hint": "the label over the catch card's name field - {species} is what was just caught"
   },
@@ -3795,6 +3802,7 @@
   "Remove all your buffs and debuffs.": {},
   "Remove all your debuffs.": {},
   "Remove all your debuffs. Gain +10 ATK for each debuff removed.": {},
+  "Remove from {count} Yakkamon?": {},
   "Remove|battle line spot": {
     "hint": "button - take the Yakkamon off this spot of the battle line"
   },
@@ -4132,6 +4140,7 @@
     "hint": "battle keyword on a skill card - pushing an enemy toward the back of their line"
   },
   "Shove front enemy 2. If unmoved, deal high Grass damage.": {},
+  "Show every type": {},
   "Show more": {
     "hint": "market list - try the next page of rows again after it failed"
   },
@@ -4478,6 +4487,8 @@
   },
   "Tackle": {},
   "Tactical Roll": {},
+  "Tags|a Yakkamon's tags": {},
+  "Tag|a button that adds a tag to a Yakkamon": {},
   "Tail Sweep": {},
   "Tailwind": {},
   "Take damage equal to 20% max HP. Deal that damage as Grass damage to target enemy.": {},
@@ -4990,6 +5001,7 @@
   "Type a name": {
     "hint": "the name field's placeholder, while it is empty"
   },
+  "Type a tag": {},
   "Types": {
     "hint": "Codex tab - the guide to every type's strengths and weaknesses"
   },
