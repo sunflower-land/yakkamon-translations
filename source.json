@@ -1006,6 +1006,9 @@
   "Collides": {},
   "Come back later to build feeders and more.": {},
   "Come back tomorrow for this one": {},
+  "Comes from": {
+    "hint": "heading over the portraits of the Yakkamon whose catch gives this charm"
+  },
   "Coming soon": {
     "hint": "the padlock on the map's next region - tapping it says the region is coming soon"
   },
