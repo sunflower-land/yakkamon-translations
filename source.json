@@ -1468,7 +1468,7 @@
   "Each spot lets one Yakkamon be out on your farm.": {
     "hint": "level-up explainer - a farm spot is one place for a Yakkamon out on the farm"
   },
-  "Each stack deals 1 damage a second for 6s.": {},
+  "Each stack deals 1 damage a second for 12s. A new stack restarts the timer.": {},
   "Early Access Badge": {
     "hint": "part of a gym's reward - one Early Access Badge, an item"
   },
@@ -5813,6 +5813,8 @@
   "{condition}: {effect}": {
     "hint": "a work skill in one line - {condition} is when it holds (\"Night-time\"), {effect} what it does"
   },
+  "{count} Burn stack": {},
+  "{count} Burn stacks": {},
   "{count} Farmer available": {
     "hint": "the squad picker - how many Farmers at home could take the slot"
   },
