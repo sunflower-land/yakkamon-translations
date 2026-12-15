@@ -545,6 +545,9 @@
     "hint": "the contest species' starting weight, before tier, health and luck"
   },
   "Based on recent Ronin on-chain activity, not the Yakkamon leaderboard - no pre-registration needed.": {},
+  "Base|place on the map": {
+    "hint": "a place on the world map and the name over it once there - the player's second home, a camp on bare rock"
+  },
   "Bash": {},
   "Bask": {},
   "Battle Sim": {},
