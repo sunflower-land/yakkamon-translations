@@ -1408,6 +1408,9 @@
   "Digging the seam": {
     "hint": "a monster's status line - a bug or rock type digging a spent clay pit's seam so it refills"
   },
+  "Dig|battle keyword": {
+    "hint": "battle keyword on a skill card - going underground, out of reach of Wind and Electric attacks"
+  },
   "Disable your autoattacks. Gain +60 ATK for this battle.": {},
   "Disconnect": {},
   "Discover": {
@@ -5342,6 +5345,7 @@
   },
   "Wind": {},
   "Wind Blast": {},
+  "Wind and Electric attacks on it are blocked.": {},
   "Wing Swipe": {},
   "Winner's prize": {
     "hint": "heading over what the winner of today's contest will be given"
