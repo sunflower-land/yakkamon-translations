@@ -3093,6 +3093,9 @@
   "Needs Storage Upgrade {n} first": {
     "hint": "refusal over a bin - the tiers go on in order; {n} is the tier it still needs"
   },
+  "Needs Upgrade {n} first": {
+    "hint": "bubble over a dimmed Craft button on a storage upgrade - {n} is the tier a bin must take first"
+  },
   "Needs a {type} type": {},
   "Needs {types} type": {
     "hint": "on-plot warning - the seats a crop still needs; {types} is \"Rock + Fire\""
