@@ -291,9 +291,7 @@
   },
   "Above 75% stamina": {},
   "Absorbent": {},
-  "Accept": {
-    "hint": "My trades - the owner sells their Yakkamon into this offer"
-  },
+  "Accept": {},
   "Achievements": {},
   "Acid Spit": {},
   "Activate the gym's bell in the Safari!": {
@@ -2400,6 +2398,9 @@
   "High tame chance": {
     "hint": "in the Safari Zone's Feed modal, beside a Yakkamon's tame points - it holds many, so a feed is likely to tame it"
   },
+  "Higher offer open": {
+    "hint": "species offers row - the reader's Yakkamon fits this offer, but a higher offer it fits is open and only that one can be sold into"
+  },
   "Higher tier, bigger stats": {
     "hint": "Codex Guide, growth tier page - point 2's heading"
   },
@@ -3280,7 +3281,9 @@
   },
   "Normal": {},
   "Not effective": {},
-  "Not eligible": {},
+  "Not eligible": {
+    "hint": "species offers row - the reader holds this species but none meets the offer's conditions"
+  },
   "Not enough to do": {},
   "Not fun": {},
   "Not hungry": {},
@@ -5729,9 +5732,6 @@
   },
   "Yours": {
     "hint": "market table - this listing or offer is the reader's own"
-  },
-  "Yours does not fit": {
-    "hint": "species offers row - the reader holds this species but none meets the offer's conditions"
   },
   "Yours!": {
     "hint": "market Yakkamon page - stamped over a Yakkamon the reader has just bought"
