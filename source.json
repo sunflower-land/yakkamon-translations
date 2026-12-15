@@ -221,6 +221,7 @@
   "A lure here always brings it": {
     "hint": "Safari heat map key - the yellow patch: a lure placed there always brings this Yakkamon with the next arrivals"
   },
+  "A lv 20 trio that only raises and lowers stats.": {},
   "A market stall wants four berries for its morning trade.": {},
   "A market stall wants four bundles of grass for its morning trade.": {},
   "A misty lake ringed with reeds, where the water Yakkamon gather.": {},
@@ -4463,6 +4464,7 @@
   "Starts {time}": {
     "hint": "a legendary raid not open yet - {time} is a date and time on the player's own clock"
   },
+  "Stat Show": {},
   "State": {
     "hint": "plot card row label - the plot's status (Growing, Needs Normal, Bin full...)"
   },
