@@ -679,6 +679,12 @@
   "Bring someone out to work.": {
     "hint": "Farm House card, a Farm Spot is free - a Yakkamon in the house can come out onto the farm"
   },
+  "Bring to Base": {
+    "hint": "button - a Yakkamon out on the farm comes over to the base, where the player is"
+  },
+  "Bring to Farm": {
+    "hint": "button - a Yakkamon out at the base comes back to the farm, where the player is"
+  },
   "Bronze Food Box": {},
   "Bronze Loot Box": {},
   "Bronze Referral Box": {},
