@@ -4792,6 +4792,12 @@
   "This gym is not unlocked yet": {
     "hint": "tapping a Safari gym whose turn has not come - the gym before it must be cleared first"
   },
+  "This gym's bell is spent and will not call another. Win the gym's challenge again for a new bell - it opens in {time}.": {
+    "hint": "under the Shoo question in the Safari Zone's Feed modal, for a Yakkamon a gym's bell called - {time} is a countdown like 2:00:10 until the gym's daily challenge can be fought again"
+  },
+  "This gym's bell is spent and will not call another. Win the gym's challenge again for a new bell.": {
+    "hint": "under the Shoo question in the Safari Zone's Feed modal, for a Yakkamon a gym's bell called - sending it away does not ring the gym's bell again; the zone's other Yakkamon are unaffected"
+  },
   "This is Pudge, your first farming Yakkamon.": {},
   "This is a boss fight!": {
     "hint": "title of the sheet where the player sends Yakkamon to fight the legendary Yakkamon everyone is fighting together"
