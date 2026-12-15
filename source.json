@@ -64,6 +64,9 @@
   "+{n} Stamina for {time} after resting": {
     "hint": "on a Farmer's level - stamina chunks lent for {time} after every rest in a hot spring"
   },
+  "+{n}%": {
+    "hint": "a Farmer's card - the work speed its levels add, as a percentage"
+  },
   "+{n}% Work speed": {
     "hint": "on a Farmer's level row - the work speed the level adds, as a percentage"
   },
@@ -90,6 +93,12 @@
   },
   "1 Yakkamon roams this area.": {
     "hint": "the hunting ground's card - one wild Yakkamon is hiding in the area"
+  },
+  "1 berry = 1 stamina": {
+    "hint": "stamina update notice - one berry fills one slot of a Yakkamon's stamina bar"
+  },
+  "1 feed = 5 stamina": {
+    "hint": "stamina update notice - one feed fills five slots of a Yakkamon's stamina bar"
   },
   "1 {name} is waking up!": {
     "hint": "under the full community bar - {name} is the one Yakkamon everyone has been feeding"
@@ -127,9 +136,6 @@
   "A 90-day on-chain activity snapshot, ending 8 September, picked the wallets.": {},
   "A Calling Bell being built.": {},
   "A Calling Bell of a random kind, ready to build on your farm.": {},
-  "A Farmer's archetype sets the stamina bar it starts with: a Tank's is the longest.": {
-    "hint": "Codex Guide, archetype page - on a Farmer the archetype only sets its stamina bar; Tank is one of the archetypes"
-  },
   "A Grass type grows it and a Fire type chars it.": {},
   "A Tough Customer": {},
   "A VIP member's damage counts {times}x towards their chance": {},
@@ -1619,6 +1625,9 @@
   "Every 10 minutes": {},
   "Every 5 minutes, each worker has a 25% chance to regain 1 stamina chunk.": {},
   "Every 60s, 50% chance to regain 1 stamina chunk.": {},
+  "Every Farmer has the same stamina bar, whatever its archetype.": {
+    "hint": "Codex Guide, archetype page - a Farmer's archetype changes nothing about its farm work"
+  },
   "Every Yakkamon": {
     "hint": "market Yakkamon tab - show one tile per Yakkamon, of every species"
   },
@@ -2135,6 +2144,9 @@
   "Gathering Stone": {},
   "Gathering Water": {},
   "Gathering Wood": {},
+  "Gathering berries is now free": {
+    "hint": "stamina update notice - a Yakkamon picking berries uses no stamina"
+  },
   "Gathering {resource}": {
     "hint": "{resource} is a lowercase resource name - the farm card's status line too"
   },
@@ -2487,6 +2499,9 @@
   },
   "Huddle": {},
   "Humid Breath": {},
+  "Hungry Yakkamon keep working, very slowly": {
+    "hint": "stamina update notice - a Yakkamon with an empty stamina bar no longer stops, it works slowly"
+  },
   "Hungry Yakkamon? Time to cook!": {},
   "Hunt": {
     "hint": "button - go to the Safari to catch the contest Yakkamon"
@@ -2813,6 +2828,9 @@
     "hint": "Squad screen tab - a Yakkamon's levels and the charms each one costs"
   },
   "Levels cost charms.": {},
+  "Levels now raise work speed, not stamina": {
+    "hint": "stamina update notice - a Farmer's level makes it work faster and no longer lengthens its stamina bar"
+  },
   "Levels|codex guide": {},
   "Life Drain": {},
   "Life Link": {},
@@ -4277,6 +4295,7 @@
   "Skills {worn} / {slots}": {
     "hint": "skills worn against the battle slots this Yakkamon has"
   },
+  "Skills, perks and buffs related to stamina will be rebalanced in the next 1 to 2 days.": {},
   "Skip": {
     "hint": "button - send the contract to the back of its queue"
   },
@@ -4428,6 +4447,9 @@
   "Stalker": {},
   "Stamina": {
     "hint": "sort-by option - the farm stamina bar, fullest first"
+  },
+  "Stamina Updates": {
+    "hint": "title of the one-time notice about the changes to stamina"
   },
   "Stamina at Lv {level}": {
     "hint": "a Farmer's card - how many stamina slots it will have at its top level, e.g. \"Stamina at Lv 10\""
@@ -4801,6 +4823,7 @@
   "This is a boss fight!": {
     "hint": "title of the sheet where the player sends Yakkamon to fight the legendary Yakkamon everyone is fighting together"
   },
+  "This is in preparation for upcoming economy and balancing changes.": {},
   "This is your Workshop!": {},
   "This type cannot grow": {},
   "This wallet can mint in {count} wave. Come back when it opens and mint on the Ronin Launchpad.": {},
@@ -5094,7 +5117,7 @@
   "Two trade places. Nobody else moves.": {},
   "Two water charms for a ferryman who will not sail without them.": {},
   "Two water for a bathhouse by the swamp.": {},
-  "Two {species} at the same level: the S one has nearly twice the stats of the F one. For a Farmer, it is how much stamina each level adds.": {
+  "Two {species} at the same level: the S one has nearly twice the stats of the F one. For a Farmer, it is how much work speed each level adds.": {
     "hint": "Codex Guide, growth tier page - point 2"
   },
   "Type ?": {
@@ -5486,6 +5509,9 @@
   "Wood refined at the lumber yard, squared up and ready for real building.": {},
   "Woody Snack": {},
   "Woogett": {},
+  "Work speed at Lv {level}": {
+    "hint": "a Farmer's card - how much faster it will work at its top level, e.g. \"Work speed at Lv 10\""
+  },
   "Worked by": {
     "hint": "stat label - the value is the name of the monster working here"
   },
