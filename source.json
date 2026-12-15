@@ -1176,6 +1176,9 @@
   "Crystal Snack": {},
   "Crystal Three": {},
   "Crystalcrop": {},
+  "Cup closed": {
+    "hint": "a cup run's state - its time ran out before it was finished"
+  },
   "Curing Shed": {},
   "Cyclone": {},
   "DAY {day}": {
@@ -4802,9 +4805,6 @@
   "Time left": {},
   "Time now moves on your farm. Night falls at {dusk} and lasts until {dawn}. Nobody is sent to rest for you - tap a hot spring to rest a tired Yakkamon, and it gets out by itself with a full bar.": {},
   "Time runs out in {seconds}s": {},
-  "Time up": {
-    "hint": "a cup run's state - its time ran out"
-  },
   "Timid": {
     "hint": "tag on a Safari Zone Yakkamon that can run away when fed"
   },
