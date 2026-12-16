@@ -1870,6 +1870,9 @@
     "hint": "screen-reader name of the Squad screen's row of type filter discs"
   },
   "Final Blossom": {},
+  "Final warning": {
+    "hint": "title of the page an account warned for botting must acknowledge"
+  },
   "Find 1 Wood, Grass or Berry.": {},
   "Find another": {
     "hint": "button - Gym Challenge, look for a different opponent"
@@ -2529,6 +2532,7 @@
   "I agree to the {terms}": {},
   "I confirm I am 18 years of age or older": {},
   "I didn't understand it": {},
+  "I understand that automation is against the rules.": {},
   "Ice": {},
   "Idle": {
     "hint": "a monster's status line"
@@ -2536,6 +2540,7 @@
   "Idling": {},
   "If already in front, deal medium damage and Shove target 1. Otherwise, Shift forward 1.": {},
   "If in front, gain +40 ATK. Otherwise, Shift forward 1 and deal low damage.": {},
+  "If it happens again, you will be permanently banned and lose your Yakkamon and items.": {},
   "If you leave combat, Stun target enemy for 12s.": {},
   "Ignition Burst": {},
   "Illuminate": {},
@@ -5375,6 +5380,7 @@
   "Waves 1, 2, 4 and 5 come from a trainer dashboard snapshot taken on {snapshot}. Anything that moved your rank or deposit after that does not change these lists.": {},
   "We Need Your Help": {},
   "We could not reach the whitelist service. Please try again.": {},
+  "We detected automation on your account. Playing with bots, scripts or auto-clickers is against the rules.": {},
   "We have updated our Terms and Conditions. Please accept them to continue playing.": {},
   "We're so grateful for your support so far, and we can't wait to build this next chapter of Yakkamon with you.": {},
   "Weak attack, but a quick skill bar.": {
