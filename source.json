@@ -699,6 +699,7 @@
   },
   "Bug": {},
   "Bug Rush": {},
+  "Bug type": {},
   "Bugabuzz": {},
   "Bugs": {},
   "Build": {
@@ -1237,6 +1238,7 @@
   "Dampen": {},
   "Dark": {},
   "Dark dims the menus and cards. The farm keeps its own day and night.": {},
+  "Dark type": {},
   "Darkens the farm after nightfall. Off keeps the world lit at every hour - the clock still tells you the time of day.": {},
   "Dark|display theme": {
     "hint": "display theme choice - dark cards and menus"
@@ -1477,6 +1479,7 @@
   "Dragon Duel": {},
   "Dragon Mark": {},
   "Dragon Regeneration": {},
+  "Dragon type": {},
   "Dream Dust": {},
   "Drench": {},
   "Drop rates": {
@@ -1559,6 +1562,7 @@
   "Eight water for a bathhouse filling its pools for the festival.": {},
   "Eighty grass for winter feed.": {},
   "Electric": {},
+  "Electric type": {},
   "Electrolyze": {},
   "Eligible": {},
   "Email": {},
@@ -1901,6 +1905,7 @@
   "Fire Spit": {},
   "Fire Strike": {},
   "Fire clay into bricks.": {},
+  "Fire type": {},
   "Firefruit": {},
   "Firefruit Dozen": {},
   "Firefruit Feed": {},
@@ -2226,6 +2231,7 @@
   "Grass Forty": {},
   "Grass Sixty": {},
   "Grass cured over a fire type's heat on a crop plot, beside a grass grower. The ladder's first processed crop.": {},
+  "Grass type": {},
   "Grassy Takeover": {},
   "Grass|crop": {},
   "Grazing": {},
@@ -2517,6 +2523,7 @@
   "I didn't understand it": {},
   "I understand that automation is against the rules.": {},
   "Ice": {},
+  "Ice type": {},
   "Idle": {
     "hint": "a monster's status line"
   },
@@ -2959,6 +2966,7 @@
   "Map key": {
     "hint": "title of the Safari heat map's colour key"
   },
+  "Mark Show": {},
   "Market fee, {percent}%": {},
   "Mason's Charm": {},
   "Mason's Showpiece": {},
@@ -3282,6 +3290,7 @@
     "hint": "a Farmer's card - it has no work skill"
   },
   "Normal": {},
+  "Normal type": {},
   "Not effective": {},
   "Not eligible": {
     "hint": "species offers row - the reader holds this species but none meets the offer's conditions"
@@ -3670,6 +3679,7 @@
   "Psychic Claws": {},
   "Psychic Slap": {},
   "Psychic Wave": {},
+  "Psychic type": {},
   "Psychokinesis": {},
   "Psycrop Maker": {},
   "Psycrops": {},
@@ -4006,6 +4016,7 @@
   "Rock Fruit Enthusiast": {},
   "Rock Scatter": {},
   "Rock Throw": {},
+  "Rock type": {},
   "Rockfruit": {},
   "Rockfruit Cart": {},
   "Rockfruit Fifteen": {},
@@ -4247,6 +4258,7 @@
   "Silver Referral Box": {},
   "Silver Resource Box": {},
   "Six a Side": {},
+  "Six at lv 25 that dig in, grow spikes, mark and change types.": {},
   "Six bags of Energy Feed for a psychic circle that will not break for lunch.": {},
   "Six bags of Firefruit Feed for a gym that trains past dark.": {},
   "Six berries for a jam kitchen stocking up before the season turns.": {},
@@ -4401,6 +4413,7 @@
   "Spirit Guardian": {},
   "Spirit Strike": {},
   "Spirit damage ignores DEF.": {},
+  "Spirit type": {},
   "Spiritual Leader": {},
   "Spirit|battle keyword": {
     "hint": "battle keyword on a skill card - the Spirit type, as in \"Spirit damage\""
@@ -5340,6 +5353,7 @@
   "Water Hundred": {},
   "Water Spring": {},
   "Water Thirty": {},
+  "Water type": {},
   "Waterbearer": {
     "hint": "a Farmer's archetype - its work skills favour drawing water"
   },
@@ -5452,6 +5466,7 @@
   "Wind": {},
   "Wind Blast": {},
   "Wind and Electric attacks on it are blocked.": {},
+  "Wind type": {},
   "Wing Swipe": {},
   "Winner's prize": {
     "hint": "heading over what the winner of today's contest will be given"
