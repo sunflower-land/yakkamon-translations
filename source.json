@@ -198,6 +198,9 @@
   "A grumpy mole with a soft spot for shiny stones.": {},
   "A hardened lv 5 trio - the wall before real content.": {},
   "A heap of charms it cannot resist. Always catches it.": {},
+  "A high-tier {name} is hiding": {
+    "hint": "a Yakkamon of the best growth tier is hiding in the Safari Zone - {name} is its species"
+  },
   "A horned dragon that never, ever sleeps.": {},
   "A hot-headed calf that snorts little sparks.": {},
   "A hundred and fifty rockfruit - every plot's worth.": {},
@@ -413,6 +416,9 @@
   },
   "An ancient dragon forever in full bloom.": {},
   "An island grocer pays well for fifteen pieces of rockfruit. Grow it, pick it, send it over.": {},
+  "An ultra-rare Yakkamon is hiding": {
+    "hint": "a Yakkamon in rare colours is hiding in the Safari Zone - which one is kept secret"
+  },
   "And the winner is...": {
     "hint": "the line held during the contest's drum roll, before the winner's name"
   },
@@ -683,8 +689,14 @@
   "Bricks Ten": {},
   "Bricks Twenty": {},
   "Bridge Builder's Order": {},
+  "Bring it out": {
+    "hint": "button on a finished Safari sighting - the one hidden Yakkamon steps out"
+  },
   "Bring someone out to work.": {
     "hint": "Farm House card, a Farm Spot is free - a Yakkamon in the house can come out onto the farm"
+  },
+  "Bring them out": {
+    "hint": "button on a finished Safari sighting - the hidden Yakkamon, several of them, step out"
   },
   "Bring to Base": {
     "hint": "button - a Yakkamon out on the farm comes over to the base, where the player is"
@@ -851,6 +863,21 @@
   "Catch this gym's Yakkamon in the Safari first": {
     "hint": "bubble over a greyed Fight button - the Yakkamon this gym's bell called is still out in the Safari, uncaught"
   },
+  "Catch {count} Yakkamon": {
+    "hint": "a Safari sighting task"
+  },
+  "Catch {count} at night": {
+    "hint": "a Safari sighting task - {count} Yakkamon caught while it is night in the game"
+  },
+  "Catch {count} by day": {
+    "hint": "a Safari sighting task - {count} Yakkamon caught while it is day in the game"
+  },
+  "Catch {count} {name}": {
+    "hint": "a Safari sighting task - {name} is a Yakkamon's name"
+  },
+  "Catch {count} {type} Yakkamon": {
+    "hint": "a Safari sighting task - {type} is a Yakkamon type such as Fire"
+  },
   "Catch {type} Yakkamon": {
     "hint": "step 1 of the level-up guide - {type} is a Yakkamon type, e.g. \"Catch Grass Yakkamon\""
   },
@@ -997,6 +1024,9 @@
     "hint": "under a locked Safari zone's padlock on the map - open every area of the zone before it, its gyms included, to open this one"
   },
   "Clear spring water, drawn by a water type. Cooking and clay bricks both want it by the bucket.": {},
+  "Clear the zone: catch {count}": {
+    "hint": "a Safari sighting task - catch every Yakkamon standing in the zone, {count} of them"
+  },
   "Clear {crop}?": {
     "hint": "hold-to-confirm title - {crop} is the crop growing now"
   },
@@ -1250,6 +1280,9 @@
     "hint": "display theme choice - dark cards and menus"
   },
   "Day": {},
+  "Day in {time}": {
+    "hint": "how long until it is day in the game - {time} is a countdown like 20m"
+  },
   "Daytime": {},
   "Deal 1% of target's max HP as damage. +1% for each use this battle.": {},
   "Deal current DEF as Bug damage to all enemies. Then lose all DEF.": {},
@@ -2653,6 +2686,7 @@
     "hint": "the word over a Yakkamon in the Safari Zone as it runs off after a snack"
   },
   "It has not appeared yet": {},
+  "It is too noisy for {name} to sleep.": {},
   "It lands on your farm": {},
   "It must be": {
     "hint": "species offer sheet - label over the conditions the Yakkamon must meet"
@@ -3179,6 +3213,9 @@
     "hint": "title of the one-off modal shown the moment the game clock starts moving"
   },
   "Night Owl": {},
+  "Night in {time}": {
+    "hint": "how long until it is night in the game - {time} is a countdown like 20m"
+  },
   "Night tint": {},
   "Night-time": {},
   "No Feeder quota set": {
@@ -3274,6 +3311,9 @@
     "hint": "Safari guide's Here now tab when no Yakkamon stands in the zone"
   },
   "Nobody is defending yet": {},
+  "Nobody is hiding here right now": {
+    "hint": "the Safari's Sightings window with no special Yakkamon hiding in this zone"
+  },
   "Nobody is out on the farm": {
     "hint": "Feeder screen, \"Who eats\" card - no Yakkamon is out on the farm"
   },
@@ -3779,6 +3819,9 @@
   "Ready in": {
     "hint": "plot card row label - time until the next harvest"
   },
+  "Ready to come out!": {
+    "hint": "the Safari sighting is finished and its hidden Yakkamon can be brought out"
+  },
   "Really abandon?": {
     "hint": "button - second press that really gives the cup run up"
   },
@@ -4249,6 +4292,9 @@
     "hint": "the Squad filter sheet's button - closes it on the {count} Yakkamon the filters leave"
   },
   "Shredder": {},
+  "Sightings": {
+    "hint": "title of the Safari window listing the special Yakkamon spotted hiding in the zone and the task that brings them out"
+  },
   "Sign Up": {
     "hint": "button - go to the create-account form"
   },
@@ -4312,6 +4358,7 @@
   "Smelter Run": {},
   "Smith's Charm": {},
   "Smith's Kit": {},
+  "Smoke keeps {name} in its hive.": {},
   "Smokehouse Order": {},
   "Smoky Crisp": {},
   "Smush": {},
@@ -4373,6 +4420,7 @@
   "Someone has set up a gym on this land. Clear it to unlock what is here.": {
     "hint": "the first tap on a gym standing on a locked farm tile"
   },
+  "Something very exciting has been spotted in the area. Clear the zone to bring it out.": {},
   "Something went wrong - please try again.": {},
   "Something went wrong - try again": {},
   "Something went wrong on screen. Reload to carry on - your progress is saved.": {},
@@ -4779,12 +4827,24 @@
     "hint": "what abandoning a cup run with wins does - the run's prizes stay claimable"
   },
   "The signature was declined.": {},
+  "The strongest {name} is waiting behind the others.": {},
   "The taunted must aim their skills at the taunter.": {},
   "The top 1,000 whitelisted leaderboard trainers - a guaranteed mint.": {},
   "The top three win Gems, and one lucky trainer catches it": {},
   "The whitelist service is not reachable from this page.": {},
   "The wild {monster} got away.": {},
   "The winner is picked at random, so anyone who fights can win": {},
+  "The {other} are blocking its stream.": {},
+  "The {other} are eating all its leaves.": {},
+  "The {other} are sitting in its nest.": {},
+  "The {other} are sitting on its burrow.": {},
+  "The {other} are taking all its flowers.": {},
+  "The {other} fell asleep in its tree.": {},
+  "The {other} keep breaking its web.": {},
+  "The {other} keep digging up its nest.": {},
+  "The {other} keep pinching its arms.": {},
+  "The {other} think it is a fruit.": {},
+  "The {other} won't share the mud.": {},
   "The {species} contest is over": {
     "hint": "under \"The results are in!\" - {species} is a Yakkamon's name"
   },
@@ -5142,6 +5202,9 @@
   "Tyranny": {},
   "USD": {},
   "USD$ {amount}": {},
+  "Ultra-rare": {
+    "hint": "tag under a hidden Yakkamon whose identity is kept secret"
+  },
   "Uncommon": {
     "hint": "skill rarity tier"
   },
@@ -5944,6 +6007,9 @@
   "{count} Yakkamon": {
     "hint": "under the zone's name in the Safari HUD - how many Yakkamon stand in the zone right now, e.g. \"2 Yakkamon\""
   },
+  "{count} Yakkamon are hiding": {
+    "hint": "several Yakkamon of different species are hiding in the Safari Zone"
+  },
   "{count} Yakkamon roam this area.": {
     "hint": "the hunting ground's card - several wild Yakkamon are hiding in the area"
   },
@@ -6024,6 +6090,12 @@
   "{count} trainers fed it": {},
   "{count} trainers fought it": {},
   "{count} trainers took part": {},
+  "{count} ultra-rare Yakkamon are hiding": {
+    "hint": "a Yakkamon in rare colours is hiding in the Safari Zone - which one is kept secret"
+  },
+  "{count} {name} are hiding": {
+    "hint": "several Yakkamon of one species are hiding in the Safari Zone - {name} is the species, e.g. \"2 Araknit are hiding\""
+  },
   "{count}/{cap}": {
     "hint": "a squad's Yakkamon against its slots, as in 6/7"
   },
@@ -6109,12 +6181,16 @@
   "{name} - {zone} - {ago}": {
     "hint": "what a trainer caught, where and when - \"Conkar - Clover Meadow - 3 hours ago\""
   },
+  "{name} came out!": {
+    "hint": "a note over a special Yakkamon as it steps out of hiding in the Safari Zone - {name} is its species"
+  },
   "{name} can grow": {
     "hint": "crop picker title when a monster was clicked onto an empty plot - {name} is its name"
   },
   "{name} can now be found in {zone}!": {
     "hint": "a farm log line - the player caught their first {name} from a gym's bell, so that Yakkamon now turns up in the Safari zone {zone} by itself"
   },
+  "{name} comes up from the deep at night.": {},
   "{name} has been deposited in your house": {
     "hint": "title of the card for a Yakkamon the player deposited from their wallet, when it was put in their house because the farm is full - {name} is the species"
   },
@@ -6124,6 +6200,10 @@
   "{name} is Lv {level} of {cap}": {
     "hint": "Codex Guide, levels page - the line about one of the player's Yakkamon - {name} is that Yakkamon, {level} its level, {cap} its role's level cap"
   },
+  "{name} is hiding": {
+    "hint": "a Yakkamon is hiding in the Safari Zone - {name} is its species"
+  },
+  "{name} is napping. Make some noise.": {},
   "{name} is no longer in your squad.": {
     "hint": "the release sheet - the Yakkamon has already left the squad"
   },
@@ -6133,6 +6213,9 @@
   "{name} is resting here": {
     "hint": "a bed's card - {name} is the Yakkamon asleep in it"
   },
+  "{name} is scared of fire.": {},
+  "{name} is tired of bumping into rocks.": {},
+  "{name} is too shy to come out with so many around.": {},
   "{name} is your last Yakkamon, so it can't be released.": {
     "hint": "the release sheet - why it cannot be released"
   },
@@ -6145,13 +6228,24 @@
   "{name} leaves your squad for good.": {
     "hint": "the release sheet's warning"
   },
+  "{name} looks after the {other}. Catch a few and it will come looking.": {},
+  "{name} needs the sun to warm up.": {},
   "{name} needs to level up.": {},
+  "{name} only comes up to sunbathe.": {},
+  "{name} only flies at night.": {},
+  "{name} only flies by day.": {},
+  "{name} only glides by day.": {},
+  "{name} only shows itself at night.": {},
+  "{name} only wakes up at night.": {},
   "{name} sighted": {
     "hint": "a rare Yakkamon {name} has been sighted in this Safari zone for a limited time"
   },
   "{name} steps up next at Lv {level}": {
     "hint": "Codex Guide, the line about the player's Yakkamon with a milestone ahead - {name} is that Yakkamon, {level} the milestone's level"
   },
+  "{name} waits until the wood is quiet.": {},
+  "{name} wants the lake to itself.": {},
+  "{name} won't spark near water.": {},
   "{name}'s Gym": {
     "hint": "title of a gym - {name} is its owner"
   },
