@@ -271,6 +271,12 @@
   "A wide-eyed owl that never misses a thing.": {},
   "A wild {monster} wandered onto your land! Wild Yakkamon turn up on their own when your farm suits them. {how}": {},
   "A wild {monster} wandered onto your land. {how}": {},
+  "A {name} is sleeping in this tree. Wait until daytime for it to appear.": {
+    "hint": "over a tree in the Safari Zone at night - the named Yakkamon only comes out by day, e.g. \"A Kodikub is sleeping in this tree...\""
+  },
+  "A {name} is sleeping in this tree. Wait until nighttime for it to appear.": {
+    "hint": "over a tree in the Safari Zone by day - the named Yakkamon only comes out at night, e.g. \"A Catuccino is sleeping in this tree...\""
+  },
   "ATK +{amount}": {
     "hint": "battle float - a potion lifted its bearer's attack for the fight"
   },

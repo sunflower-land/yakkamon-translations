@@ -175,6 +175,8 @@
   "A wide-eyed owl that never misses a thing.": "Burung hantu bermata lebar yang tidak pernah melewatkan apa pun.",
   "A wild {monster} wandered onto your land! Wild Yakkamon turn up on their own when your farm suits them. {how}": "Seekor {monster} liar masuk ke lahanmu! Yakkamon liar datang sendiri kalau kebunmu cocok untuk mereka. {how}",
   "A wild {monster} wandered onto your land. {how}": "Seekor {monster} liar masuk ke lahanmu. {how}",
+  "A {name} is sleeping in this tree. Wait until daytime for it to appear.": "{name} sedang tidur di pohon ini. Tunggu sampai siang agar muncul.",
+  "A {name} is sleeping in this tree. Wait until nighttime for it to appear.": "{name} sedang tidur di pohon ini. Tunggu sampai malam agar muncul.",
   "ATK +{amount}": "ATK +{amount}",
   "ATK down": "ATK turun",
   "ATK up": "ATK naik",

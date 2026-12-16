@@ -175,6 +175,8 @@
   "A wide-eyed owl that never misses a thing.": "Большеглазая сова, от которой ничто не ускользнёт.",
   "A wild {monster} wandered onto your land! Wild Yakkamon turn up on their own when your farm suits them. {how}": "Дикий {monster} забрёл на твою землю! Дикие Yakkamon приходят сами, когда им нравится твоя ферма. {how}",
   "A wild {monster} wandered onto your land. {how}": "Дикий {monster} забрёл на твою землю. {how}",
+  "A {name} is sleeping in this tree. Wait until daytime for it to appear.": "{name} спит на этом дереве. Подожди до дня, чтобы увидеть его.",
+  "A {name} is sleeping in this tree. Wait until nighttime for it to appear.": "{name} спит на этом дереве. Подожди до ночи, чтобы увидеть его.",
   "ATK +{amount}": "АТК +{amount}",
   "ATK down": "АТК снижена",
   "ATK up": "АТК повышена",

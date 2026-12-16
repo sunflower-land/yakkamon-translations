@@ -175,6 +175,8 @@
   "A wide-eyed owl that never misses a thing.": "Un búho de ojos enormes al que no se le escapa nada.",
   "A wild {monster} wandered onto your land! Wild Yakkamon turn up on their own when your farm suits them. {how}": "¡Un {monster} salvaje llegó a tu terreno! Los Yakkamon salvajes aparecen solos cuando tu granja les gusta. {how}",
   "A wild {monster} wandered onto your land. {how}": "Un {monster} salvaje llegó a tu terreno. {how}",
+  "A {name} is sleeping in this tree. Wait until daytime for it to appear.": "{name} duerme en este árbol. Espera hasta que sea de día para que aparezca.",
+  "A {name} is sleeping in this tree. Wait until nighttime for it to appear.": "{name} duerme en este árbol. Espera hasta que sea de noche para que aparezca.",
   "ATK +{amount}": "ATQ +{amount}",
   "ATK down": "ATQ baja",
   "ATK up": "ATQ sube",

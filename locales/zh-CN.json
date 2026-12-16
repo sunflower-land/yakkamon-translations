@@ -175,6 +175,8 @@
   "A wide-eyed owl that never misses a thing.": "一只大眼睛猫头鹰，什么动静都逃不过它。",
   "A wild {monster} wandered onto your land! Wild Yakkamon turn up on their own when your farm suits them. {how}": "一只野生 {monster} 闯进了你的土地！如果你的农场合它们心意，野生 Yakkamon 就会自己出现。{how}",
   "A wild {monster} wandered onto your land. {how}": "一只野生 {monster} 闯进了你的土地。{how}",
+  "A {name} is sleeping in this tree. Wait until daytime for it to appear.": "{name} 正在这棵树上睡觉。等到白天，它就会出现。",
+  "A {name} is sleeping in this tree. Wait until nighttime for it to appear.": "{name} 正在这棵树上睡觉。等到夜晚，它就会出现。",
   "ATK +{amount}": "攻击 +{amount}",
   "ATK down": "攻击下降",
   "ATK up": "攻击提升",
