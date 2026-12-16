@@ -483,6 +483,7 @@
   "Attacking": {
     "hint": "types guide heading - what this type's own attacks do to other types"
   },
+  "Attack|the team sent to fight another trainer": {},
   "Attempt to Retreat target Yakkamon.": {},
   "Attempt to exchange current HP with target Yakkamon.": {},
   "Attraction Bin": {
@@ -1391,6 +1392,7 @@
   "Defence": {
     "hint": "defence - the DEF stat's label on the Yakkamon's card, and the gym rail button for the gym's defence screen"
   },
+  "Defence|the team other trainers fight": {},
   "Defending|type matchup": {
     "hint": "types guide heading - what other types' attacks do to this type"
   },
@@ -1535,6 +1537,8 @@
   "Echo": {
     "hint": "battle keyword on a skill card - the skill's effect repeats once later"
   },
+  "Edit attack": {},
+  "Edit defence": {},
   "Edit fighting squad": {
     "hint": "Battles screen button - open the Squad screen on the fighting squad to change who is in it"
   },
@@ -4179,9 +4183,7 @@
   "Send to Gym": {
     "hint": "button under a Hybrid Yakkamon's card - it leaves the farm and becomes a Fighter at the gym"
   },
-  "Set defence": {
-    "hint": "button - open the sheet that sets the three Fighters defending against other trainers"
-  },
+  "Set defence": {},
   "Set quota": {
     "hint": "Feeder screen button - keep this many of the feed in the feeder as a standing request"
   },
@@ -5471,7 +5473,6 @@
   "Will take": {
     "hint": "species offers column - the conditions a Yakkamon must meet"
   },
-  "Win +{xp} Trainer XP": {},
   "Win Early Access Badges at the Safari gyms": {},
   "Win the battle above to unlock": {
     "hint": "bubble over a greyed Fight button - this battle opens once the battle above it is won"
@@ -6174,9 +6175,6 @@
   "{node} has regrown": {},
   "{n} FLOWER": {},
   "{n} coins": {},
-  "{n}/{max} wins": {
-    "hint": "Gym Challenge - wins that paid Trainer XP today out of the day's most, \"2/5 wins\""
-  },
   "{n}v{n}": {
     "hint": "a battle's format - {n} Yakkamon a side, as in \"3v3\""
   },
@@ -6318,9 +6316,6 @@
   },
   "{wins}/{max} wins today - {xp}/{cap} Trainer XP": {
     "hint": "verdict line - today's Gym Challenge wins that paid, out of the most a day pays, and the Trainer XP earned out of the daily allowance"
-  },
-  "{xp}/{max} Trainer XP": {
-    "hint": "Gym Challenge - Trainer XP earned today out of the daily allowance, \"100/250 Trainer XP\""
   },
   "{yakkamon} was defeated!": {},
   "{zone} Guide": {
