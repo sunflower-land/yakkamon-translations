@@ -5879,9 +5879,7 @@
   },
   "{amount}x {item}": {},
   "{amount}x {name}": {},
-  "{amount}x {resource}": {
-    "hint": "a snack's price in the Safari Zone's Feed modal - how much of one resource it costs, e.g. \"6x Wood\""
-  },
+  "{amount}x {resource}": {},
   "{bidder} offered you {price}": {
     "hint": "My trades row - {bidder} is the trainer who offered the reader {price} for their Yakkamon"
   },
