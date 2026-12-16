@@ -1861,7 +1861,7 @@
     "hint": "an item-card benefit line - a meal fills the whole stamina bar"
   },
   "Filter": {
-    "hint": "button over the Squad table - opens the sheet of filters"
+    "hint": "button over the Squad table and a team sheet's bench - opens the sheet of filters"
   },
   "Filter by type": {
     "hint": "screen-reader name of the Squad screen's row of type filter discs"
@@ -3182,6 +3182,7 @@
     "hint": "bubble over a greyed Fight button - every Fighter in the squad is at zero health"
   },
   "No Fighters at level {cap} or under.": {},
+  "No Fighters match your filters.": {},
   "No Fighters yet": {
     "hint": "title of the modal a gym opens while the squad has no Fighter"
   },
@@ -3758,6 +3759,9 @@
   },
   "Rarity": {},
   "Raw iron ore, dug and stockpiled for the expansions still to come.": {},
+  "Reach": {
+    "hint": "caps heading in a team sheet's filter sheet - who strikes up close, who from afar"
+  },
   "Reach Trainer Level {level}": {
     "hint": "locked gym - the Trainer Level that opens the Safari Zone it stands in"
   },
