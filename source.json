@@ -50,9 +50,7 @@
   "+{n} HP": {
     "hint": "the health a Fighter feed gives back"
   },
-  "+{n} Power": {
-    "hint": "why Best team suggests a Fighter - {n} is how much more Power it has than the one it replaces"
-  },
+  "+{n} Power": {},
   "+{n} Speed": {
     "hint": "on a Fighter's level row - the Speed the level adds"
   },
@@ -315,9 +313,6 @@
   "Add to Farm": {
     "hint": "button - put a Farmer at home out on the farm, in the farming squad"
   },
-  "Add to Fighters": {
-    "hint": "button - put a Fighter at home into the fighting squad"
-  },
   "Add to Home Screen": {
     "hint": "Apple's own Share-sheet item"
   },
@@ -461,7 +456,7 @@
     "hint": "heading over the monster assigned to this spot"
   },
   "At Home": {
-    "hint": "Squad screen section - every Yakkamon in neither squad"
+    "hint": "Squad screen section - the Farmers in the house, off the farm"
   },
   "At Lv {first} and Lv {second} it gets stronger and gains a skill slot.": {
     "hint": "Codex Guide, Fighter & Farmer page - a Fighter's milestones - {first} and {second} are levels"
@@ -1465,6 +1460,7 @@
   "Done|close a reveal": {
     "hint": "button - close the reward box reveal"
   },
+  "Done|close the feed sheet": {},
   "Done|leave landscaping mode": {},
   "Done|team sheet": {
     "hint": "button - close the team sheet and go back to the battle"
@@ -1539,9 +1535,6 @@
   },
   "Edit attack": {},
   "Edit defence": {},
-  "Edit fighting squad": {
-    "hint": "Battles screen button - open the Squad screen on the fighting squad to change who is in it"
-  },
   "Edit team": {
     "hint": "button - open the sheet that changes a cup team's order and skills"
   },
@@ -1774,7 +1767,7 @@
   "Farming Rock Fruit": {},
   "Farming Yakkamon do work on your farm.": {},
   "Farming squad": {
-    "hint": "Squad screen section and sheet title - the Farmers out on the farm / the Fighters kept ready to battle"
+    "hint": "Squad screen section and sheet title - the Farmers out on the farm"
   },
   "Fast-growing feed grass. Only a grass type can raise it.": {},
   "Favourite": {
@@ -1845,8 +1838,8 @@
   "Fight it": {
     "hint": "button - start the battle against the wild Yakkamon"
   },
-  "Fight {count}/{cap}": {
-    "hint": "Squad screen tab - the fighting squad, with its Yakkamon against its slots, as in Fight 8/10"
+  "Fight {count}": {
+    "hint": "Squad screen tab - every Fighter the player has, with how many, as in Fight 23"
   },
   "Fighter": {
     "hint": "a Yakkamon's role - it battles and never works the farm"
@@ -1855,11 +1848,7 @@
   "Fighters": {
     "hint": "Squad screen tab over the list - only the Yakkamon that battle"
   },
-  "Fighters hang out here in the Fighting Pen.": {},
-  "Fighting Pen": {},
-  "Fighting squad": {
-    "hint": "Squad screen section and sheet title - the Farmers out on the farm / the Fighters kept ready to battle"
-  },
+  "Fighters live off the farm. Find them in your Squad.": {},
   "Fights battles, gyms and raids. Levels up to {cap}.": {
     "hint": "Codex Guide, Fighter & Farmer page - what a Fighter does - {cap} is its level cap"
   },
@@ -1902,7 +1891,6 @@
   "Finish a gym challenge you started first": {
     "hint": "bubble over a greyed Fight button - three gym challenges are started and not finished, so one must be won before another is begun"
   },
-  "Finish the battle first": {},
   "Finish your battle first": {
     "hint": "the disabled Level up button while a battle is still running - no level-ups until it ends"
   },
@@ -2207,9 +2195,6 @@
     "hint": "the squad picker - this Yakkamon leaves the squad and goes home"
   },
   "Goes straight to your balance when claimed.": {},
-  "Goes to the gym": {
-    "hint": "the squad picker - this Fighter leaves the fighting squad and goes back to the gym"
-  },
   "Gold Food Box": {},
   "Gold Loot Box": {},
   "Gold Referral Box": {},
@@ -2319,9 +2304,6 @@
   "Gyms": {
     "hint": "section heading - gyms not yet cleared"
   },
-  "Gym|in the gym": {
-    "hint": "Squad table switch - only the Fighters in the gym, outside the fighting squad"
-  },
   "HP": {
     "hint": "market table column - maximum health, abbreviated"
   },
@@ -2413,9 +2395,6 @@
     "hint": "button on the level-up guide on a Yakkamon's card - puts the guide away for good"
   },
   "Hide Away": {},
-  "Hide Fighters at home": {
-    "hint": "Battles screen button - fold the Fighters at home away again"
-  },
   "High tame chance": {
     "hint": "in the Safari Zone's Feed modal, beside a Yakkamon's tame points - it holds many, so a feed is likely to tame it"
   },
@@ -2561,12 +2540,6 @@
   },
   "In squad": {
     "hint": "caps label before the type counts over the Squad table - how many Farmers of each type are in the farming squad"
-  },
-  "In the Fighting Pen": {
-    "hint": "market Yakkamon page, after buying - a Fighter, now in the Fighting Pen on the reader's farm"
-  },
-  "In the Gym": {
-    "hint": "Squad screen section - the Fighters in neither squad, who live at the gym"
   },
   "In the gym": {
     "hint": "a Fighter Yakkamon's place - it lives at the gym, off the farm (Squad screen's mark)"
@@ -2857,6 +2830,9 @@
   "Lightshow": {},
   "Likes": {
     "hint": "heading on the Safari guide's card over what the Yakkamon likes to eat"
+  },
+  "Line|team sheet row": {
+    "hint": "label over the Yakkamon who start the fight, on a team sheet"
   },
   "Line|team sheet tab": {
     "hint": "team sheet switch - the Yakkamon who start the fight"
@@ -3485,9 +3461,6 @@
   "Open the area beside it first": {
     "hint": "tapping a locked Safari area that touches no open ground yet"
   },
-  "Open the gym": {
-    "hint": "Fighting Pen button - opens the Battles screen"
-  },
   "Open this page in {safari}, then tap {share}": {},
   "Open your browser's {glyph} {menu}, then tap {install} (or {add}).": {},
   "Open {app} from your home screen": {},
@@ -3526,7 +3499,7 @@
   "Other Yakkamon gain +1 stamina chunk for 1h after resting.": {},
   "Other {name} for sale": {},
   "Others": {
-    "hint": "Squad screen section heading - every Yakkamon in neither the farming nor the fighting squad, Farmers in the house and Fighters at the gym"
+    "hint": "Squad screen section heading - every Yakkamon outside the farming squad, Farmers in the house and the Fighters"
   },
   "Other|survey choice": {
     "hint": "a survey choice for a reason not in the list"
@@ -3946,6 +3919,7 @@
   "Resetting...": {},
   "Resisted by": {},
   "Resists": {},
+  "Resize": {},
   "Resonance": {},
   "Resources": {},
   "Resting": {
@@ -5274,12 +5248,6 @@
     "hint": "button on the note left where a special Yakkamon was caught - opens the Trainer Centre's list of them"
   },
   "View rewards": {},
-  "View {count} other Fighter at home": {
-    "hint": "Battles screen button under the fighting squad - show the Fighters who are not in it"
-  },
-  "View {count} other Fighters at home": {
-    "hint": "Battles screen button under the fighting squad - show the Fighters who are not in it"
-  },
   "Vine Blade": {},
   "Vine Wall": {},
   "Volcanic Grass": {},
@@ -5492,6 +5460,9 @@
   "Winter Troughs": {},
   "Wiped out in {seconds}s": {},
   "Wipes your farm, monsters, items and battles and starts you over. You stay logged in and keep your name.": {},
+  "With your Fighters": {
+    "hint": "market Yakkamon page, after buying - a Fighter, now listed among the reader's Fighters"
+  },
   "Withdraw": {
     "hint": "withdraw-offer sheet button - take the reader's offer off the market"
   },
@@ -5714,7 +5685,6 @@
   },
   "Your farm is open in another tab or window. You can play in one at a time.": {},
   "Your fight with a wild Yakkamon isn't finished. Resume it from Battles, then you can level up.": {},
-  "Your fighting team hangs out here, itching for a scrap. Any extra Fighters wait at the gym.": {},
   "Your hardest hitter is {name}": {
     "hint": "Codex Guide, the line about the player's own Fighter with the most Attack - {name} is that Yakkamon"
   },
@@ -5737,9 +5707,7 @@
   "Your snacks": {
     "hint": "label over the snacks this player fed the sleeping Yakkamon"
   },
-  "Your team": {
-    "hint": "column heading on the cup entry sheet - the six Yakkamon picked for the cup"
-  },
+  "Your team": {},
   "Your top Attack once levelled": {
     "hint": "catch card chip - once levelled, this Fighter will have more Attack than any of the player's other Fighters"
   },
@@ -6203,7 +6171,9 @@
   "{percent}%+ catch": {
     "hint": "under a feed button in the Safari Zone's Feed modal - the press has at least a 50% chance to catch the Yakkamon (deliberately never says 100%)"
   },
-  "{picked} / {size}": {},
+  "{picked} / {size}": {
+    "hint": "how many of the cup team's places are filled"
+  },
   "{position} of {total}": {
     "hint": "on a Yakkamon's page - its place in the Squad table's list, as in 3 of 10"
   },
