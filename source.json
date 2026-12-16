@@ -293,6 +293,7 @@
   "Above 75% stamina": {},
   "Absorbent": {},
   "Accept": {},
+  "Account suspended": {},
   "Achievements": {},
   "Acid Spit": {},
   "Activate the gym's bell in the Safari!": {
@@ -427,6 +428,9 @@
     "hint": "species offer with no conditions - any Yakkamon of the species {name} will do"
   },
   "Anything else? (optional)": {},
+  "Appeal": {
+    "hint": "button that opens the support page to appeal a suspension"
+  },
   "Appears": {
     "hint": "column on the dev snack-rates table - how likely the species is in the wood: its share of one dealt slot, and the chance it stands in a round of three"
   },
@@ -4788,6 +4792,8 @@
   "They do your battling for you.": {},
   "Thick Skinned": {},
   "Things looking a bit cramped?": {},
+  "Think this is a mistake? Appeal with a support ticket": {},
+  "Think this is a mistake? Appeal with a support ticket.": {},
   "Thirty chargrass for a smokehouse that never goes cold.": {},
   "Thirty chargrass for the smokehouse's biggest order.": {},
   "Thirty psycrops for the apothecary's stock.": {},
