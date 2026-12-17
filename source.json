@@ -4227,12 +4227,6 @@
     "hint": "Farm House card, farm full - sending a Yakkamon into the house frees a Farm Spot for one waiting inside"
   },
   "Send them from your wallet to your deposit address": {},
-  "Send to Farm": {
-    "hint": "button under a Hybrid Yakkamon's card - it leaves the gym and becomes a Farmer on the farm"
-  },
-  "Send to Gym": {
-    "hint": "button under a Hybrid Yakkamon's card - it leaves the farm and becomes a Fighter at the gym"
-  },
   "Set defence": {},
   "Set quota": {
     "hint": "Feeder screen button - keep this many of the feed in the feeder as a standing request"
