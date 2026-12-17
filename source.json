@@ -1589,6 +1589,9 @@
   "Edit|edit the player's tags": {
     "hint": "toggles the tag sheet into editing its tags"
   },
+  "Effective against {name}": {
+    "hint": "bench filter chip's label for screen readers - only the Yakkamon whose strikes do extra damage to {name}"
+  },
   "Effective|type matchup tag": {
     "hint": "tag on a Yakkamon - its type is super effective against the opponent's team"
   },
@@ -3351,6 +3354,9 @@
   "Normal": {},
   "Normal type": {},
   "Not effective": {},
+  "Not effective against {name}": {
+    "hint": "bench filter chip's label for screen readers - only the Yakkamon whose strikes do reduced damage to {name}"
+  },
   "Not eligible": {
     "hint": "species offers row - the reader holds this species but none meets the offer's conditions"
   },
