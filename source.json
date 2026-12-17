@@ -3821,7 +3821,9 @@
   "Rare|tag over the early access legendary": {
     "hint": "the tag over the early access legendary walking in the Safari"
   },
-  "Rarity": {},
+  "Rarity": {
+    "hint": "sort-by option - the species rarity, Legendary first and Common last"
+  },
   "Raw iron ore, dug and stockpiled for the expansions still to come.": {},
   "Reach": {
     "hint": "caps heading in a team sheet's filter sheet - who strikes up close, who from afar"
