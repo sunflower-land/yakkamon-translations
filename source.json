@@ -4713,6 +4713,12 @@
   "Tap the plot to plant some.": {},
   "Tap the {menu} in your browser": {},
   "Tap the {menu}, then {share}": {},
+  "Tap to bring it out": {
+    "hint": "under the Safari's Sightings book once its task is done - tap the book to bring the one hidden Yakkamon out"
+  },
+  "Tap to bring them out": {
+    "hint": "under the Safari's Sightings book once its task is done - tap the book to bring the hidden Yakkamon, several of them, out"
+  },
   "Tap to find it": {
     "hint": "small line under \"Arok is disguised on the map\" - a tap goes to the part of the map to search"
   },
