@@ -3699,6 +3699,7 @@
   "{skill}: {copied}": "{skill}：{copied}",
   "{species} contest": "{species} 大赛",
   "{species} loves {resource}": "{species}最喜欢{resource}",
+  "{speed} work speed": "{speed} 工作速度",
   "{stat} +{amount}": "{stat} +{amount}",
   "{stat} -{amount}": "{stat} -{amount}",
   "{step}, then {add}.": "先{step}，再{add}。",

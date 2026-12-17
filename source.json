@@ -5578,7 +5578,7 @@
   "Woody Snack": {},
   "Woogett": {},
   "Work speed at Lv {level}": {
-    "hint": "a Farmer's card - how much faster it will work at its top level, e.g. \"Work speed at Lv 10\""
+    "hint": "a Farmer's card - how much faster its level makes it work, e.g. \"Work speed at Lv 10\""
   },
   "Worked by": {
     "hint": "stat label - the value is the name of the monster working here"
@@ -6308,6 +6308,9 @@
   },
   "{species} loves {resource}": {
     "hint": "a hint on the attraction bin's Guide tab - {species} is a Yakkamon, {resource} a farm good in the plural, e.g. \"Conkar loves berries\""
+  },
+  "{speed} work speed": {
+    "hint": "the farm card's live work speed - {speed} is a pill such as \"▲ +60%\""
   },
   "{stat} +{amount}": {},
   "{stat} -{amount}": {},

@@ -3699,6 +3699,7 @@
   "{skill}: {copied}": "{skill}: {copied}",
   "{species} contest": "Competição de {species}",
   "{species} loves {resource}": "{species} adora {resource}",
+  "{speed} work speed": "{speed} velocidade de trabalho",
   "{stat} +{amount}": "{stat} +{amount}",
   "{stat} -{amount}": "{stat} -{amount}",
   "{step}, then {add}.": "{step} e depois {add}.",

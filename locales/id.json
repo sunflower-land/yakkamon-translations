@@ -3699,6 +3699,7 @@
   "{skill}: {copied}": "{skill}: {copied}",
   "{species} contest": "Kontes {species}",
   "{species} loves {resource}": "{species} suka {resource}",
+  "{speed} work speed": "{speed} kecepatan kerja",
   "{stat} +{amount}": "{stat} +{amount}",
   "{stat} -{amount}": "{stat} -{amount}",
   "{step}, then {add}.": "{step}, lalu {add}.",
