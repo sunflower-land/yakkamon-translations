@@ -408,6 +408,7 @@
   "Amount": {
     "hint": "market table column - the tick that adds a listing to the purchase"
   },
+  "An Echo will hit it again, or one Type hurts it more.": {},
   "An S tier {name}!": {
     "hint": "the post-catch card's title once its S growth tier (the top roll) has had its moment - {name} is the species"
   },
@@ -490,6 +491,7 @@
   "Attacking": {
     "hint": "types guide heading - what this type's own attacks do to other types"
   },
+  "Attacks of one Type do nothing to it.": {},
   "Attack|the team sent to fight another trainer": {},
   "Attempt to Retreat target Yakkamon.": {},
   "Attempt to exchange current HP with target Yakkamon.": {},
@@ -507,6 +509,7 @@
   "Auto": {
     "hint": "tag on a skill that fires by itself on its beat"
   },
+  "Autoattacks can miss it. Skills still hit.": {},
   "Available at end of early access": {
     "hint": "market - this Yakkamon cannot be bought or sold until early access is over"
   },
@@ -1490,6 +1493,9 @@
   "Dive and Cover": {},
   "Divers' Dance": {},
   "Docs": {},
+  "Dodge": {
+    "hint": "battle float - this Yakkamon may now dodge attacks for a while (not \"Dodged\", which is one attack missing it)"
+  },
   "Dodged": {},
   "Dojo - Force Refresh": {},
   "Done": {
@@ -3010,6 +3016,9 @@
     "hint": "title of the Safari heat map's colour key"
   },
   "Mark Show": {},
+  "Marked": {
+    "hint": "battle keyword - a crosshair under a Yakkamon an enemy skill has marked"
+  },
   "Market fee, {percent}%": {},
   "Mason's Charm": {},
   "Mason's Showpiece": {},
@@ -4317,7 +4326,7 @@
   "Silver Referral Box": {},
   "Silver Resource Box": {},
   "Six a Side": {},
-  "Six at lv 25 that dig in, grow spikes, mark and change types.": {},
+  "Six at lv 25 that dig in, grow spikes, mark, change types, dodge and turn a Type away.": {},
   "Six bags of Energy Feed for a psychic circle that will not break for lunch.": {},
   "Six bags of Firefruit Feed for a gym that trains past dark.": {},
   "Six berries for a jam kitchen stocking up before the season turns.": {},
@@ -4576,6 +4585,7 @@
   "Storm Charged": {},
   "Storm Conduit": {},
   "Storm-Seeker": {},
+  "Strain": {},
   "Strained": {},
   "Strange, slow crops that hum faintly. Only a psychic type can coax them up.": {},
   "Strategy": {},
@@ -4676,6 +4686,7 @@
   "Take potion": {
     "hint": "button - take the potion off the picked-up Yakkamon, back to the shelf"
   },
+  "Takes a weak hit each time it attacks or uses a skill.": {},
   "Takes damage before HP does. Shields add up.": {},
   "Takes too long": {},
   "Takes {kind}": {
@@ -4899,6 +4910,9 @@
   "This was a battle simulation.": {},
   "This week's box has changed. Check the reward track before your week rolls over - unclaimed tiers do not carry across.": {},
   "Thorned Crown": {},
+  "Thorns": {
+    "hint": "battle keyword - spikes round a Yakkamon that hurt whoever attacks it"
+  },
   "Thorny fields beyond the meadow, with a brook running through.": {},
   "Three arok trading stuns - survive the headbutts.": {},
   "Three bags each of Chargrass and Firefruit Feed for a title fight.": {},
@@ -5521,6 +5535,7 @@
   "Who's home ({count})": {
     "hint": "Farm House button - {count} is how many Yakkamon are in the house (\"99+\" past 99)"
   },
+  "Whoever attacks it is hurt, burned or weakened.": {},
   "Wiggle Nose": {},
   "Wild {name} - Lv {level}": {
     "hint": "a wild Yakkamon on the farm - {name} is its species, {level} its level"
