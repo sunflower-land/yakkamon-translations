@@ -2581,6 +2581,9 @@
   "In battle: {effect}": {
     "hint": "an item-card benefit line - {effect} is the item's battle blurb, e.g. \"Heals 30% HP\""
   },
+  "In disguise": {
+    "hint": "heading in the Safari's Sightings window - the one Yakkamon a day dressed up as part of the map for the player to find; never the word used for \"hiding\""
+  },
   "In progress": {
     "hint": "a cup run's state - it can still be played"
   },
@@ -4699,6 +4702,9 @@
   "Tap the plot to plant some.": {},
   "Tap the {menu} in your browser": {},
   "Tap the {menu}, then {share}": {},
+  "Tap to find it": {
+    "hint": "small line under \"Arok is disguised on the map\" - a tap goes to the part of the map to search"
+  },
   "Tap {dots} at the bottom right, then {share}": {},
   "Tap {install} or {add}": {},
   "Tap {name} to see how.": {},
@@ -5678,6 +5684,9 @@
   },
   "You caught {yakkamon}!": {},
   "You decide who eats!": {},
+  "You found {name}": {
+    "hint": "the day's disguised Yakkamon has been found on the Safari map - {name} is its species"
+  },
   "You get {price}": {
     "hint": "My trades row - the reader's share of what their Yakkamon sold for, after the fee"
   },
@@ -6199,6 +6208,12 @@
   },
   "{name} is Lv {level} of {cap}": {
     "hint": "Codex Guide, levels page - the line about one of the player's Yakkamon - {name} is that Yakkamon, {level} its level, {cap} its role's level cap"
+  },
+  "{name} is disguised in {zone}": {
+    "hint": "a farm log line - a Yakkamon is dressed up as part of the map for the player to find; {name} is its species, {zone} the zone's name; never the word used for \"hiding\""
+  },
+  "{name} is disguised on the map": {
+    "hint": "a Yakkamon is dressed up as part of the Safari map for the player to find - {name} is its species; never the word used for \"hiding\""
   },
   "{name} is hiding": {
     "hint": "a Yakkamon is hiding in the Safari Zone - {name} is its species"
