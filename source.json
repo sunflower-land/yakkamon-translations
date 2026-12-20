@@ -254,6 +254,9 @@
   "A sly fox with a smoulder in its tail.": {},
   "A sly prowler that finds your thoughts funny.": {},
   "A spare hot spring. Place it anywhere on your land and it joins the rotation.": {},
+  "A special Arok is roaming these lands": {
+    "hint": "Christmas welcome - an Arok is a Yakkamon species"
+  },
   "A special one!": {
     "hint": "the post-catch card's first title when the Yakkamon caught wears rare (5%) colours"
   },
@@ -807,6 +810,9 @@
   "Calm|safari": {
     "hint": "a row's button in the Safari Zone's Feed modal - gives the Yakkamon a snack that calms it, clearing its frights"
   },
+  "Came from an event": {
+    "hint": "release sheet reason to keep it - it wears an outfit only an event gave, such as a Christmas one"
+  },
   "Camp Fodder": {},
   "Camp Kit": {},
   "Camp Supplies": {},
@@ -838,6 +844,9 @@
   },
   "Cancel|lifted potion": {
     "hint": "button - put the lifted potion back on the shelf without giving it"
+  },
+  "Candy Cane": {
+    "hint": "a Yakkamon dressed as a candy cane"
   },
   "Capamori": {},
   "Capstone Bricks": {},
@@ -990,15 +999,29 @@
   "Choose {count} Yakkamon to deliver. {chosen} of {count} chosen.": {},
   "Chop Off": {},
   "Chopping a little wood...": {},
+  "Christmas Stamps": {
+    "hint": "title of the Christmas event's card of daily stamps"
+  },
+  "Christmas Tree": {
+    "hint": "a Yakkamon dressed as a Christmas tree"
+  },
+  "Christmas {done}/{total}": {
+    "hint": "the Christmas event on the map - {done} of {total} daily stamps collected"
+  },
   "Circle Up": {},
   "Claim": {
     "hint": "button - take the gift"
   },
   "Claim Early Access Role": {},
+  "Claim prize": {
+    "hint": "button at the end of the Christmas stamps - takes the player to their mystery Yakkamon, once all five are earned"
+  },
   "Claim reward": {
     "hint": "the button after winning a Safari gym tower floor or challenge - it goes to the tower, where the reward (an area to unlock, a bell to ring) waits"
   },
-  "Claimed": {},
+  "Claimed": {
+    "hint": "the Christmas card's prize has been taken"
+  },
   "Claimed {when}": {
     "hint": "when the player took a gift the team sent, e.g. \"Claimed 2 days ago\""
   },
@@ -1097,6 +1120,9 @@
   },
   "Community feed": {
     "hint": "tag on a sleeping Yakkamon that all players feed together"
+  },
+  "Complete 5 days of research tasks to catch an Arok": {
+    "hint": "the Christmas card's goal, under its five stamps - an Arok is a Yakkamon species"
   },
   "Completed": {},
   "Completing my collection": {},
@@ -1445,6 +1471,9 @@
   "Deliver it for a new one tomorrow": {
     "hint": "the second line under a contract that cannot be skipped"
   },
+  "Deliver {count} contracts": {
+    "hint": "one of the Christmas card's two tasks for the day - {count} is always well over one"
+  },
   "Delivered today": {},
   "Delivering {name}": {},
   "Deluge": {},
@@ -1671,6 +1700,9 @@
   "Erosion": {},
   "Even across all four.": {
     "hint": "Codex Guide, archetype page - what a Balanced Yakkamon is like"
+  },
+  "Event ends in {time}": {
+    "hint": "how long the Christmas event still runs - {time} is a countdown like \"4d 3h\""
   },
   "Every": {
     "hint": "stat label over a duration - the yield stands beside it, \"1x stone / every / 2m\""
@@ -2222,6 +2254,9 @@
   "Get the Yakkamon app": {},
   "Gets repetitive": {},
   "Ghost Sleeper": {},
+  "Gingerbread": {
+    "hint": "a Yakkamon dressed as gingerbread"
+  },
   "Give it a name": {
     "hint": "the name field's warning when it has been emptied"
   },
@@ -3187,6 +3222,9 @@
   "New offer on your {name}": {
     "hint": "farm log - another trainer made an offer to buy the reader's Yakkamon {name}"
   },
+  "New tasks in {time}": {
+    "hint": "today's Christmas tasks are done - {time} is a countdown to the next ones, like \"5h 12m\""
+  },
   "New type": {
     "hint": "why Best team suggests a Farmer - the farming squad has nobody of its type yet (the type's icon stands before it)"
   },
@@ -3365,6 +3403,9 @@
   "Not enough to do": {},
   "Not fun": {},
   "Not hungry": {},
+  "Not just any trainer can catch it. Finish 5 days of research tasks to catch your Arok.": {
+    "hint": "Christmas welcome - an Arok is a Yakkamon species"
+  },
   "Not listed yet": {},
   "Not now": {
     "hint": "button - dismiss the install offer"
@@ -3728,6 +3769,9 @@
   "Prize waiting": {
     "hint": "tag on a finished contest whose prize the player has not taken yet"
   },
+  "Prizes": {
+    "hint": "Christmas card switch - the outfits the prize Yakkamon may come in, and their chances"
+  },
   "Produce +1 Chargrass.": {},
   "Produce +1 crop per harvest.": {},
   "Produce twice as many resources. Aura: other Yakkamon have a 25% chance to do the same.": {},
@@ -3757,6 +3801,9 @@
   "Psycrops crystallised by a rock type working a crop plot beside a psycrop grower. The rarest thing the farm makes.": {},
   "Psycrops infused with a fire type's heat on a crop plot, beside a psycrop grower.": {},
   "Public Trainers": {},
+  "Pudding": {
+    "hint": "a Yakkamon dressed as a Christmas pudding"
+  },
   "Pudge": {},
   "Pull": {
     "hint": "battle keyword on a skill card - dragging an enemy toward the front of their line"
@@ -3989,6 +4036,9 @@
     "hint": "column heading over a contract's asks, beside Rewards"
   },
   "Requirements": {},
+  "Research tasks": {
+    "hint": "button on the Christmas welcome - opens the card of daily tasks"
+  },
   "Resend code": {},
   "Reserved coins apply only to Expansion {level}.": {},
   "Reserves": {
@@ -4127,6 +4177,9 @@
   "Same board again": {},
   "Sanctuary": {},
   "Sand Dive": {},
+  "Santa": {
+    "hint": "a Yakkamon dressed as Santa"
+  },
   "Sap Strength": {},
   "Sassoon": {},
   "Save": {
@@ -4428,6 +4481,9 @@
     "hint": "the explanation behind the information button beside the type counts over the Squad table"
   },
   "Some of what you did couldn't be saved, so it was undone.": {},
+  "Somebody is waiting in Clover Meadow": {
+    "hint": "the Christmas card is full - a hidden Yakkamon is waiting in the first Safari zone, Clover Meadow"
+  },
   "Someone has set up a gym in this area. Clear it to unlock what is here.": {
     "hint": "the first tap on a gym standing in a locked part of a Safari zone"
   },
@@ -4513,6 +4569,9 @@
     "hint": "a Farmer's card - how many stamina slots it will have at its top level, e.g. \"Stamina at Lv 10\""
   },
   "Stampede": {},
+  "Stamps": {
+    "hint": "Christmas card switch - the five stamps and today's tasks"
+  },
   "Standard": {
     "hint": "small tab - the standard contract queue, as opposed to VIP"
   },
@@ -5041,6 +5100,9 @@
   "Today's contest": {
     "hint": "heading over the Trainer Centre's card for the daily catching contest"
   },
+  "Today's research tasks": {
+    "hint": "heading over the Christmas card's two tasks for today"
+  },
   "Today: {name} Spree": {
     "hint": "the Safari map's daily event line - {name} is the Yakkamon species on a spree today"
   },
@@ -5490,6 +5552,9 @@
   "Weekly Rewards Rotate": {},
   "Welcome": {},
   "Welcome Back": {},
+  "Welcome to Arokmas!": {
+    "hint": "title of the Christmas event's welcome - \"Arokmas\" is Christmas named after the Yakkamon Arok"
+  },
   "Welcome to Early Access!": {
     "hint": "the banner a trainer sees the first time they enter the game in early access"
   },
@@ -5564,6 +5629,12 @@
   "Win Early Access Badges at the Safari gyms": {},
   "Win the battle above to unlock": {
     "hint": "bubble over a greyed Fight button - this battle opens once the battle above it is won"
+  },
+  "Win {count} Gym Challenges": {
+    "hint": "one of the Christmas card's two tasks for the day - {count} wins in the Gym Challenge (the fights against other players' teams)"
+  },
+  "Win {count} battles": {
+    "hint": "one of the Christmas card's two tasks for the day - {count} is always well over one"
   },
   "Win {n}": {
     "hint": "a row of a cup's reward ladder - the Nth win"
@@ -6377,6 +6448,9 @@
   },
   "{time} left": {
     "hint": "how long the rare sighting lasts - {time} is a countdown like 3h 20m"
+  },
+  "{time} left today": {
+    "hint": "time left to finish today's Christmas tasks - {time} is a countdown like \"5h 12m\""
   },
   "{total}/{capacity} full": {
     "hint": "a feeder's fill - {total} portions in it of {capacity}"
