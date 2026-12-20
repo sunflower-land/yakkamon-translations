@@ -3198,7 +3198,9 @@
     "hint": "market sort - the most recently caught Yakkamon first"
   },
   "News": {},
-  "Next": {},
+  "Next": {
+    "hint": "contest board switch - the next contest, on a day without one"
+  },
   "Next Yakkamon": {
     "hint": "arrows on the charms-ready notice - show the previous / next Yakkamon that can be levelled up"
   },
@@ -4014,9 +4016,7 @@
   "Restores {n} health": {
     "hint": "an item-card benefit line - a Fighter feed mends {n} battle health a unit"
   },
-  "Results": {
-    "hint": "contest board switch - the finished contests and their prizes"
-  },
+  "Results": {},
   "Results in {time}": {
     "hint": "wait until a finished contest's results are final - {time} is a countdown"
   },
@@ -4531,6 +4531,9 @@
   },
   "Starter materials. Enough to break the first ground.": {},
   "Starting": {},
+  "Starts in {time}": {
+    "hint": "time until the next hunting contest begins - {time} is a countdown like \"1d 5h\""
+  },
   "Starts {time}": {
     "hint": "a legendary raid not open yet - {time} is a date and time on the player's own clock"
   },
