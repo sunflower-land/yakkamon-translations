@@ -306,9 +306,6 @@
   "Account suspended": {},
   "Achievements": {},
   "Acid Spit": {},
-  "Activate the gym's bell in the Safari!": {
-    "hint": "after winning a Safari gym's daily challenge - the player can now press Activate under the gym in the Safari Zone, which rings its bell and calls a Yakkamon out"
-  },
   "Active": {
     "hint": "a farm skill's status on a Skills list row - learned, so always working"
   },
@@ -593,9 +590,6 @@
   },
   "Beat best {price}": {},
   "Become immune to Fire damage for 8s.": {},
-  "Bell": {
-    "hint": "a gym challenge's prize - the bell that calls a Yakkamon"
-  },
   "Bell ready!": {
     "hint": "modal title - a Calling Bell has been built and picked up"
   },
@@ -924,6 +918,9 @@
     "hint": "crop picker title when re-picking a plot's crop"
   },
   "Change price": {},
+  "Change reward": {
+    "hint": "button under a gym challenge's reward - pick a different Yakkamon to fight for"
+  },
   "Change the price?": {},
   "Change username": {
     "hint": "title of the screen that changes the trainer's username"
@@ -988,15 +985,15 @@
     "hint": "plot card button - opens the crop picker for an empty plot"
   },
   "Choose which Yakkamon to deliver.": {},
-  "Choose which high tier Yakkamon to spawn": {
-    "hint": "a Safari gym challenge's prize - a bell the player rings over an open area they pick, which calls a strong Yakkamon there"
-  },
   "Choose who rests": {},
   "Choose who uses the feeder.": {},
   "Choose your team": {
     "hint": "sheet title - choose who stands on each spot of the battle line"
   },
   "Choose {count} Yakkamon to deliver. {chosen} of {count} chosen.": {},
+  "Choose {name}": {
+    "hint": "button - make this Yakkamon the gym challenge's reward; {name} is its species"
+  },
   "Chop Off": {},
   "Chopping a little wood...": {},
   "Christmas Stamps": {
@@ -1922,6 +1919,9 @@
   "Fight": {
     "hint": "challenge row button - go into this battle"
   },
+  "Fight for which Yakkamon?": {
+    "hint": "title of the sheet that picks which Yakkamon a gym challenge's win brings out"
+  },
   "Fight it": {
     "hint": "button - start the battle against the wild Yakkamon"
   },
@@ -2276,6 +2276,9 @@
   "Go": {
     "hint": "button - save your trainer name and enter the game"
   },
+  "Go catch it": {
+    "hint": "the button after winning a Safari gym's daily challenge - it goes to the Safari Zone, where the Yakkamon the win brought out stands"
+  },
   "Go find one in the Safari!": {},
   "Go hunting": {},
   "Go to login": {},
@@ -2372,6 +2375,9 @@
   },
   "Guaranteed catch": {
     "hint": "in the Safari Zone's Feed modal, beside the Gem Snack's name - it catches every time"
+  },
+  "Guaranteed tier {high} or {low}": {
+    "hint": "the two tiers a gym challenge's reward can arrive at; {high} and {low} are the tier chips S and A"
   },
   "Guaranteed: the wave's supply matches its whitelist exactly.": {},
   "Guide": {
@@ -3239,6 +3245,12 @@
     "hint": "market sort - the most recently caught Yakkamon first"
   },
   "News": {},
+  "New|never caught": {
+    "hint": "tag on a Yakkamon the player has never caught"
+  },
+  "New|new feature": {
+    "hint": "tag on a button the player has not tried yet"
+  },
   "Next": {
     "hint": "contest board switch - the next contest, on a day without one"
   },
@@ -6242,9 +6254,6 @@
   "{fed} charms spent on it - {back} come back": {
     "hint": "release sheet reason to keep it - {fed} charms were spent on its levels; only {back} of them come back on release"
   },
-  "{first} or {second}": {
-    "hint": "the two Yakkamon a Safari area can give when a gym challenge's bell is rung there - the bell calls ONE of them"
-  },
   "{food} - tap, then tap the ground near a hungry Yakkamon to feed it": {},
   "{food} x{n}": {
     "hint": "a food and how many of it the player holds - \"Chargrass Feed x4\""
@@ -6263,6 +6272,9 @@
   },
   "{held} → {after}": {
     "hint": "the release sheet's goal bar - the charms held now, then after the release"
+  },
+  "{high} or {low}": {
+    "hint": "the two tiers a gym challenge's reward can arrive at; {high} and {low} are the tier chips S and A"
   },
   "{index} of {total}": {
     "hint": "market Yakkamon page - which of the list's Yakkamon this is, e.g. \"3 of 6\""
@@ -6343,6 +6355,9 @@
   "{name} is scared of fire.": {},
   "{name} is tired of bumping into rocks.": {},
   "{name} is too shy to come out with so many around.": {},
+  "{name} is waiting for you in the Safari!": {
+    "hint": "after winning a Safari gym's daily challenge - {name} is the Yakkamon the win brought out, now standing in the Safari Zone to be caught"
+  },
   "{name} is your last Yakkamon, so it can't be released.": {
     "hint": "the release sheet - why it cannot be released"
   },
