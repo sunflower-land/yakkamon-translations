@@ -771,6 +771,7 @@
   "Buy VIP": {
     "hint": "button - opens the VIP membership's offer"
   },
+  "Buy VIP for {percent}% off the gems you bought - {flower} FLOWER back": {},
   "Buy for {flower}": {
     "hint": "button - buys the VIP membership for this much FLOWER, whose icon follows"
   },
@@ -5482,9 +5483,11 @@
   "VIP brings a bonus contract a day for each VIP slot, with rarer asks that pay better. One VIP slot opens with VIP, more with your Trainer level.": {},
   "VIP contract slots with rarer, better-paying asks": {},
   "VIP gets {percent}% off every pack": {},
+  "VIP saves ${amount} on this pack": {},
   "VIP x{times}": {
     "hint": "badge on a VIP member's snack count, meaning each counts this many times, e.g. \"VIP x2\""
   },
+  "VIP's {percent}% off covers the gems you bought - {flower} FLOWER back": {},
   "Venomous Bite": {},
   "Venomous Jaws": {},
   "Verdant Touch": {},
