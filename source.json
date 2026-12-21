@@ -521,7 +521,9 @@
   "BACK": {
     "hint": "the Safari welcome's second page button - back to the first page"
   },
-  "BUILD": {},
+  "BUILD": {
+    "hint": "button - pay a Calling Bell's recipe and make one, kept in My items until it is put down on the farm"
+  },
   "Back": {
     "hint": "button - leave a picker back to the card"
   },
@@ -828,15 +830,12 @@
     "hint": "button - leave the mode in hand (swapping skills, picking Yakkamon to release) without doing it"
   },
   "Cancel Order": {},
-  "Cancel and refund": {
-    "hint": "button - call off a Calling Bell nobody has worked on yet; everything paid for it comes back"
-  },
   "Cancel job": {},
-  "Cancel this bell? Everything paid for it comes back.": {
-    "hint": "asked before calling off a Calling Bell nobody has worked on yet"
-  },
   "Cancel this bell? Nothing paid for it comes back.": {
     "hint": "asked before calling off a Calling Bell that has been worked on"
+  },
+  "Cancel, back to items": {
+    "hint": "button - call off a Calling Bell nobody has worked on yet; the bell goes back to Design Mode's My items to be put down again"
   },
   "Cancel, no refund": {
     "hint": "button - call off a Calling Bell that has been worked on; nothing paid for it comes back"
@@ -3685,6 +3684,9 @@
   },
   "PICK UP": {
     "hint": "button - take a finished Calling Bell off the farm into the bag"
+  },
+  "PLACE": {
+    "hint": "button - leave the Calling Bells for Design Mode with a bell made here in hand, to put it down on the farm"
   },
   "PLACEHOLDER": {
     "hint": "dev stand-in until species descriptions are written - leave as is"
