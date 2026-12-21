@@ -684,6 +684,9 @@
   "Boulder Broker": {},
   "Bountiful Bloom": {},
   "Brace": {},
+  "Bragging rights only - no rewards": {
+    "hint": "tag over the Survival challenge - a run gives no rewards, only a place on the board"
+  },
   "Brain Fry": {},
   "Bramble Fields": {},
   "Bramble Fields Gym": {},
@@ -5656,6 +5659,7 @@
   "Which one would you like to level up?": {},
   "Whirlpool": {},
   "Whitelists were finalised on 10 September. See {docs} for how each wave was picked, and the {ronin} for the Ronin team's list.": {},
+  "Who can last the longest?": {},
   "Who caught {yakkamon}?": {
     "hint": "title over the drum roll before the community legendary's winner is named"
   },
