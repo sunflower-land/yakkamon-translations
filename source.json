@@ -424,7 +424,6 @@
     "hint": "the line held during the contest's drum roll, before the winner's name"
   },
   "Another trainer caught {yakkamon}!": {},
-  "Answers a {type} lure": {},
   "Answers now": {
     "hint": "a Calling Bell's place - the Yakkamon there comes when the bell is rung now"
   },
@@ -2089,7 +2088,6 @@
   "Forward": {
     "hint": "battle button - move this Yakkamon one place toward the front of its line"
   },
-  "Found by Hunters working the {ground}": {},
   "Found by day": {
     "hint": "hover text in the Safari guide - the Yakkamon is about by day only"
   },
@@ -2099,7 +2097,9 @@
   "Found day and night": {
     "hint": "hover text in the Safari guide - the Yakkamon is about day and night"
   },
-  "Found hunting in the {grounds}": {},
+  "Found in {zones}": {
+    "hint": "codex - {zones} is one or more Safari zone names, e.g. \"Clover Meadow and Mistmere Marsh\""
+  },
   "Foundry Contract": {},
   "Foundry Order": {},
   "Four bags of Chargrass Feed for fighters between bouts.": {},
@@ -3570,6 +3570,8 @@
   "Only 1 {name} will wake up at {target} snacks!": {
     "hint": "under the community bar - there is only one; {name} is the sleeping Yakkamon everyone feeds"
   },
+  "Only comes out at night": {},
+  "Only comes out by day": {},
   "Only for battle": {},
   "Only one on this kind of job": {},
   "Only what the earlier waves left - the wave may never open if the supply is gone.": {},
