@@ -2133,7 +2133,7 @@
     "hint": "tag on a Safari Zone Yakkamon that never runs away"
   },
   "Friendly Yakkamon never run away.": {
-    "hint": "hover hint on the Friendly tag of a Safari Zone Yakkamon"
+    "hint": "hint on the Friendly tag of a Safari Zone Yakkamon, opened by a tap or a hover"
   },
   "Friends who sign up with your link now receive a referral box on arrival, tiered by your lifetime points.": {},
   "Fright": {},
@@ -5101,7 +5101,7 @@
     "hint": "tag on a Safari Zone Yakkamon that can run away when fed"
   },
   "Timid Yakkamon can run away when you feed them.": {
-    "hint": "hover hint on the Timid tag of a Safari Zone Yakkamon"
+    "hint": "hint on the Timid tag of a Safari Zone Yakkamon, opened by a tap or a hover"
   },
   "Tips|attraction bin guide": {
     "hint": "heading of the hints at the top of the attraction bin's Guide tab"
@@ -5209,7 +5209,7 @@
     "hint": "tag on a Safari Zone Yakkamon a snack has charmed - it is now easier to catch"
   },
   "Trusting Yakkamon are easier to catch.": {
-    "hint": "hover hint on the Trusting tag of a Safari Zone Yakkamon"
+    "hint": "hint on the Trusting tag of a Safari Zone Yakkamon, opened by a tap or a hover"
   },
   "Try again": {
     "hint": "button - try to reconnect to the server now"
@@ -5385,10 +5385,10 @@
   "Untangling a Yakkamon...": {},
   "Until accepted or withdrawn": {},
   "Until caught, it comes with every {n}rd arrival of new Yakkamon by night - the clock's or a spawn's. A bait can draw it any time, at a long shot.": {
-    "hint": "hover text in the Safari guide - a rare that comes with every Nth arrival of new Yakkamon dealt by night, the clock's or a spawn's, until caught"
+    "hint": "hint (tap or hover) in the Safari guide - a rare that comes with every Nth arrival of new Yakkamon dealt by night, the clock's or a spawn's, until caught"
   },
   "Until caught, it comes with every {n}th arrival of new Yakkamon by day - the clock's or a spawn's. A bait can draw it any time, at a long shot.": {
-    "hint": "hover text in the Safari guide - a rare that comes with every Nth arrival of new Yakkamon dealt by day, the clock's or a spawn's, until caught"
+    "hint": "hint (tap or hover) in the Safari guide - a rare that comes with every Nth arrival of new Yakkamon dealt by day, the clock's or a spawn's, until caught"
   },
   "Up to {max} characters": {
     "hint": "the name field's warning - {max} is the longest a name may be"
