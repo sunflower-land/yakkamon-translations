@@ -5213,6 +5213,9 @@
   "Toxic Blood": {},
   "Tracker: finds wild Yakkamon more often": {},
   "Trade": {},
+  "Trades removed": {
+    "hint": "title of the card listing the player's market listings that the market took down"
+  },
   "Trade|a Farmer's best job": {},
   "Trainer Centre": {},
   "Trainer Level": {},
@@ -5870,6 +5873,9 @@
   "You need a Fighter to beat him.": {},
   "You need to beat the next floor of the gym": {
     "hint": "tapping a locked Safari area with no tower floor won to spend on it"
+  },
+  "You no longer have enough to sell these.": {
+    "hint": "under the \"Trades removed\" title - why the listings below were taken off the market; nothing was sold"
   },
   "You offered": {
     "hint": "withdraw-offer sheet line - what the reader's offer would pay"
