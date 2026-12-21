@@ -1337,7 +1337,7 @@
   "Gain +100 DEF and +100 SPD for 6s. Then Exhaust yourself for 6s.": "Получает +100 ЗАЩ и +100 СКР на 6 с. Затем становится истощённым на 6 с.",
   "Gain +100 DEF for 12s. You cannot autoattack during this time.": "Получает +100 ЗАЩ на 12 с. В это время не может использовать автоатаки.",
   "Gain +100% XP.": "Получает +100% опыта.",
-  "Gain +120 DEF for 12s. This bonus decays by 12 every second.": "Получает +120 ЗАЩ на 12 с. Этот бонус снижается на 12 каждую секунду.",
+  "Gain +120 DEF for 12s. This bonus decays by 10 every second.": "Получи +120 ЗАЩ на 12 с. Это усиление уменьшается на 10 каждую секунду.",
   "Gain +120 DEF. This bonus decays by 5 every second.": "Получает +120 ЗАЩ. Этот бонус снижается на 5 каждую секунду.",
   "Gain +2 stamina chunks for 1h.": "Даёт +2 сегмента выносливости на 1 ч.",
   "Gain +20 SPD for each Water ally.": "Получает +20 СКР за каждого союзника типа Вода.",

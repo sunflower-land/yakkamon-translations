@@ -1337,7 +1337,7 @@
   "Gain +100 DEF and +100 SPD for 6s. Then Exhaust yourself for 6s.": "获得+100防御和+100速度，持续6秒。随后自身力竭6秒。",
   "Gain +100 DEF for 12s. You cannot autoattack during this time.": "获得+100防御，持续12秒。期间无法普通攻击。",
   "Gain +100% XP.": "获得+100%经验值。",
-  "Gain +120 DEF for 12s. This bonus decays by 12 every second.": "获得+120防御，持续12秒。该加成每秒减少12。",
+  "Gain +120 DEF for 12s. This bonus decays by 10 every second.": "获得+120防御，持续12秒。此增益每秒减少10。",
   "Gain +120 DEF. This bonus decays by 5 every second.": "获得+120防御。该加成每秒减少5。",
   "Gain +2 stamina chunks for 1h.": "获得 2 格额外体力，持续 1 小时。",
   "Gain +20 SPD for each Water ally.": "每有一个水属性友方，速度+20。",

@@ -1337,7 +1337,7 @@
   "Gain +100 DEF and +100 SPD for 6s. Then Exhaust yourself for 6s.": "Dapatkan +100 DEF dan +100 SPD selama 6 dtk. Lalu Lelahkan dirimu 6 dtk.",
   "Gain +100 DEF for 12s. You cannot autoattack during this time.": "Dapatkan +100 DEF selama 12 dtk. Kamu tidak bisa memakai serangan otomatis selama itu.",
   "Gain +100% XP.": "Dapatkan +100% XP.",
-  "Gain +120 DEF for 12s. This bonus decays by 12 every second.": "Dapatkan +120 DEF selama 12 dtk. Bonus ini berkurang 12 tiap detik.",
+  "Gain +120 DEF for 12s. This bonus decays by 10 every second.": "Dapatkan +120 DEF selama 12 dtk. Bonus ini berkurang 10 setiap detik.",
   "Gain +120 DEF. This bonus decays by 5 every second.": "Dapatkan +120 DEF. Bonus ini berkurang 5 tiap detik.",
   "Gain +2 stamina chunks for 1h.": "Dapatkan +2 bagian stamina selama 1 jam.",
   "Gain +20 SPD for each Water ally.": "Dapatkan +20 SPD untuk tiap kawan Air.",

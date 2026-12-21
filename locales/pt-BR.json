@@ -1337,7 +1337,7 @@
   "Gain +100 DEF and +100 SPD for 6s. Then Exhaust yourself for 6s.": "Ganhe +100 DEF e +100 VEL por 6s. Depois, fique Exausto por 6s.",
   "Gain +100 DEF for 12s. You cannot autoattack during this time.": "Ganhe +100 DEF por 12s. Você não pode usar ataque automático nesse tempo.",
   "Gain +100% XP.": "Ganhe +100% de XP.",
-  "Gain +120 DEF for 12s. This bonus decays by 12 every second.": "Ganhe +120 DEF por 12s. Este bônus cai 12 a cada segundo.",
+  "Gain +120 DEF for 12s. This bonus decays by 10 every second.": "Ganhe +120 DEF por 12s. Esse bônus diminui em 10 a cada segundo.",
   "Gain +120 DEF. This bonus decays by 5 every second.": "Ganhe +120 DEF. Este bônus cai 5 a cada segundo.",
   "Gain +2 stamina chunks for 1h.": "Ganha +2 segmentos de energia por 1 h.",
   "Gain +20 SPD for each Water ally.": "Ganhe +20 VEL por cada aliado de Água.",

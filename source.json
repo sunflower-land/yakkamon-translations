@@ -2189,7 +2189,7 @@
   "Gain +100 DEF and +100 SPD for 6s. Then Exhaust yourself for 6s.": {},
   "Gain +100 DEF for 12s. You cannot autoattack during this time.": {},
   "Gain +100% XP.": {},
-  "Gain +120 DEF for 12s. This bonus decays by 12 every second.": {},
+  "Gain +120 DEF for 12s. This bonus decays by 10 every second.": {},
   "Gain +120 DEF. This bonus decays by 5 every second.": {},
   "Gain +2 stamina chunks for 1h.": {},
   "Gain +20 SPD for each Water ally.": {},
