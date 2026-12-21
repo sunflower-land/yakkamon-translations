@@ -66,8 +66,8 @@
   "+{n}% Work speed": {
     "hint": "on a Farmer's level row - the work speed the level adds, as a percentage"
   },
-  "+{n}|charms gained": {
-    "hint": "on the catch card, beside a charm icon - {n} is the charms this catch just paid"
+  "+{n}|charms from a release": {
+    "hint": "on the catch card as it is released, beside a charm icon - {n} is the charms the release pays"
   },
   "+{percent}% work speed - {duration} left": {
     "hint": "the Fed buff's line - its work-speed lift, then how long it has left"
@@ -860,13 +860,9 @@
     "hint": "bubble on the post-catch card - what the Hauling job does"
   },
   "Casgator": {},
-  "Catch a Yakkamon and it leaves you its charm.": {},
   "Catch a couple of spare {species} in the Safari and let them go.": {},
-  "Catch a couple of spare {species} in the Safari.": {},
   "Catch a spare in the Safari and let it go.": {},
-  "Catch a spare in the Safari.": {},
   "Catch a spare {species} in the Safari and let it go.": {},
-  "Catch a spare {species} in the Safari.": {},
   "Catch one": {
     "hint": "Codex Guide, levels page - the loop's first step"
   },
@@ -1088,9 +1084,6 @@
   },
   "Coins": {},
   "Collect": {},
-  "Collect charms": {
-    "hint": "step 2 of the level-up guide on a Yakkamon's card, under a picture of the charm"
-  },
   "Collect the bins to bring it all in.": {},
   "Collect {amount}": {
     "hint": "button on the welcome-back report - opens My trades, where the FLOWER from the player's sales is collected"
@@ -1462,9 +1455,6 @@
     "hint": "defence - the DEF stat's label on the Yakkamon's card, and the gym rail button for the gym's defence screen"
   },
   "Defence|the team other trainers fight": {},
-  "Defend your Gym": {
-    "hint": "bulk release confirm, the key - picks in the player's Gym lineup"
-  },
   "Defending|type matchup": {
     "hint": "types guide heading - what other types' attacks do to this type"
   },
@@ -1710,6 +1700,9 @@
   "Erosion": {},
   "Even across all four.": {
     "hint": "Codex Guide, archetype page - what a Balanced Yakkamon is like"
+  },
+  "Event": {
+    "hint": "bulk release confirm, a reason chip on a Yakkamon's row - it wears an outfit only an event gave, such as a Christmas one"
   },
   "Event ends in {time}": {
     "hint": "how long the Christmas event still runs - {time} is a countdown like \"4d 3h\""
@@ -2413,6 +2406,9 @@
   "Gym challenges": {
     "hint": "section heading - cleared gyms that can be fought again once a day"
   },
+  "Gym defender": {
+    "hint": "bulk release confirm, a reason chip on a Yakkamon's row - it stands in the player's Gym lineup"
+  },
   "Gyms": {
     "hint": "section heading - gyms not yet cleared"
   },
@@ -2826,6 +2822,9 @@
   "KO": {
     "hint": "battle keyword on a skill card - \"KO:\" leads what happens on a knock-out"
   },
+  "Keep": {
+    "hint": "the catch card's button - keep the Yakkamon just caught"
+  },
   "Keep it": {
     "hint": "the release sheet's button - keep the Yakkamon after all"
   },
@@ -3049,6 +3048,9 @@
   "Lv {n}": {
     "hint": "the level the release helps a Yakkamon reach, {n} is the level's number"
   },
+  "Lv {n}|its level": {
+    "hint": "bulk release confirm, under a Yakkamon's name on its row - its own level, abbreviated; {n} is the number"
+  },
   "MILESTONE": {
     "hint": "small uppercase badge on a reward day"
   },
@@ -3062,6 +3064,9 @@
     "hint": "market Yakkamon page button - offer a price for this Yakkamon"
   },
   "Make offer": {},
+  "Make room": {
+    "hint": "the catch card's button when the home is over its limit - opens the release board to make space"
+  },
   "Make room for {name}": {
     "hint": "the squad picker's title - the squad is full, choose who {name} takes the place of"
   },
@@ -3896,6 +3901,9 @@
   "Rare colours": {
     "hint": "heading on the mystery tree's drop rates - the rare colour variants any Yakkamon out of the tree can come in"
   },
+  "Rare colours|release reason": {
+    "hint": "bulk release confirm, a reason chip on a Yakkamon's row - it wears a colour variant"
+  },
   "Rare crops by the crate. The stuff the late game is built out of.": {},
   "Rare premium gems. Spent on the finest things the game will sell.": {},
   "Rarely here": {
@@ -4015,11 +4023,14 @@
     "hint": "button under the Yakkamon's card, greyed - a hearted or NFT Yakkamon cannot be released"
   },
   "Release +{n}": {
-    "hint": "button under the Yakkamon's card - let it go and get back charms spent levelling it (a sheet confirms); {n} is how many come back"
+    "hint": "a Yakkamon card's button - let it go for charms; {n} is how many charms the release pays"
   },
   "Release a Yakkamon and it leaves you its charm.": {},
   "Release for a charm": {
     "hint": "Codex Guide, levels page - the loop's second step: releasing a Yakkamon pays a charm"
+  },
+  "Release for charms": {
+    "hint": "step 2 of the level-up guide on a Yakkamon's card, under a picture of the charm - letting a Yakkamon go pays charms"
   },
   "Release many": {
     "hint": "Squad screen - start picking several Yakkamon to release at once (the button over the list, and the title of the card it opens)"
@@ -5103,9 +5114,6 @@
   "Tier": {
     "hint": "sort-by option - the growth tier, S first"
   },
-  "Tier A": {
-    "hint": "bulk release confirm, the key - picks with the second best growth tier"
-  },
   "Tier S": {
     "hint": "species offer condition - only the best growth tier, S"
   },
@@ -5607,9 +5615,6 @@
   "Weak|growth tier": {
     "hint": "Codex Guide, the word under growth tier E"
   },
-  "Wear rare colours": {
-    "hint": "bulk release confirm, the key - picks in a colour variant"
-  },
   "Wears rare colours": {
     "hint": "release sheet reason to keep it - a colour variant"
   },
@@ -5924,11 +5929,11 @@
   "Your Survival run isn't finished. Resume it from Battles, then you can level up.": {},
   "Your battle against {name}'s gym isn't finished. Resume it from Battles, then you can level up.": {},
   "Your battle at {gym} isn't finished. Resume it from Battles, then you can level up.": {},
+  "Your best": {
+    "hint": "bulk release confirm, a reason chip on a Yakkamon's row - it is the best of its species the player owns"
+  },
   "Your best growth tier: {tier} {name}": {
     "hint": "Codex Guide, the line about the player's Yakkamon with the best growth tier - {tier} is its letter, {name} the Yakkamon"
-  },
-  "Your best of their kind": {
-    "hint": "bulk release confirm, the key - picks that are each the best of their species the player owns"
   },
   "Your best {species}": {
     "hint": "release sheet reason to keep it - no other of its species has as good a tier"
@@ -6309,11 +6314,11 @@
   "{effect} - until its next sleep": {
     "hint": "a food buff's effect line - what it does, then how long it lasts"
   },
-  "{fed} charms spent - {back} come back": {
-    "hint": "bulk release confirm, the key - {fed} charms were spent levelling these picks; only {back} come back on release"
-  },
   "{fed} charms spent on it - {back} come back": {
     "hint": "release sheet reason to keep it - {fed} charms were spent on its levels; only {back} of them come back on release"
+  },
+  "{fed} spent, {back} back": {
+    "hint": "bulk release confirm, a reason chip on a Yakkamon's row - {fed} charms were spent on its levels; only {back} of them come back on release"
   },
   "{food} - tap, then tap the ground near a hungry Yakkamon to feed it": {},
   "{food} x{n}": {
@@ -6425,9 +6430,6 @@
   "{name} is your only {type} Farmer, and your farm needs one to keep working.": {
     "hint": "the release sheet - why it cannot be released; {type} is its type, and a Farmer is a Yakkamon that works the farm (a Fighter of that type does not count)"
   },
-  "{name} joined your team!": {
-    "hint": "post-catch card title - {name} is the species"
-  },
   "{name} leaves your squad for good.": {
     "hint": "the release sheet's warning"
   },
@@ -6448,6 +6450,9 @@
   },
   "{name} waits until the wood is quiet.": {},
   "{name} wants the lake to itself.": {},
+  "{name} wants to join your team!": {
+    "hint": "post-catch card title, over the choice to keep it or release it - {name} is the species"
+  },
   "{name} won't spark near water.": {},
   "{name}'s Gym": {
     "hint": "title of a gym - {name} is its owner"
