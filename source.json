@@ -1458,6 +1458,9 @@
     "hint": "defence - the DEF stat's label on the Yakkamon's card, and the gym rail button for the gym's defence screen"
   },
   "Defence|the team other trainers fight": {},
+  "Defend your Gym": {
+    "hint": "bulk release confirm, the key - picks in the player's Gym lineup"
+  },
   "Defending|type matchup": {
     "hint": "types guide heading - what other types' attacks do to this type"
   },
@@ -5046,6 +5049,9 @@
   "Tier": {
     "hint": "sort-by option - the growth tier, S first"
   },
+  "Tier A": {
+    "hint": "bulk release confirm, the key - picks with the second best growth tier"
+  },
   "Tier S": {
     "hint": "species offer condition - only the best growth tier, S"
   },
@@ -5544,6 +5550,9 @@
   "Weak|growth tier": {
     "hint": "Codex Guide, the word under growth tier E"
   },
+  "Wear rare colours": {
+    "hint": "bulk release confirm, the key - picks in a colour variant"
+  },
   "Wears rare colours": {
     "hint": "release sheet reason to keep it - a colour variant"
   },
@@ -5852,6 +5861,9 @@
   "Your battle at {gym} isn't finished. Resume it from Battles, then you can level up.": {},
   "Your best growth tier: {tier} {name}": {
     "hint": "Codex Guide, the line about the player's Yakkamon with the best growth tier - {tier} is its letter, {name} the Yakkamon"
+  },
+  "Your best of their kind": {
+    "hint": "bulk release confirm, the key - picks that are each the best of their species the player owns"
   },
   "Your best {species}": {
     "hint": "release sheet reason to keep it - no other of its species has as good a tier"
@@ -6223,6 +6235,9 @@
   "{damage} damage dealt": {},
   "{effect} - until its next sleep": {
     "hint": "a food buff's effect line - what it does, then how long it lasts"
+  },
+  "{fed} charms spent - {back} come back": {
+    "hint": "bulk release confirm, the key - {fed} charms were spent levelling these picks; only {back} come back on release"
   },
   "{fed} charms spent on it - {back} come back": {
     "hint": "release sheet reason to keep it - {fed} charms were spent on its levels; only {back} of them come back on release"
