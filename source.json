@@ -4539,6 +4539,9 @@
   "Special move": {
     "hint": "tag on a Yakkamon's special skill"
   },
+  "Special|a Farmer's special job": {
+    "hint": "Squad table column - the farm job only a Farmer's type can do (Regenerate, Irrigate...)"
+  },
   "Species": {
     "hint": "caps heading in the Squad filter sheet - which kind of Yakkamon (Pudge, Moogma...)"
   },
@@ -4547,6 +4550,9 @@
   },
   "Speed up": {
     "hint": "title of the sheet that buys out a standing expansion's build time with gems"
+  },
+  "Speed|a Farmer's work speed now": {
+    "hint": "Squad table column - how much faster (or slower) a Farmer works right now, as a percentage"
   },
   "Spell Tag": {},
   "Spice Caravan": {},
