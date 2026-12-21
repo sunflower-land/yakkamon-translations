@@ -633,6 +633,12 @@
   "Best team": {
     "hint": "Squad screen button - show the strongest squad the player could field and what to swap"
   },
+  "Best this week: {beaten}": {
+    "hint": "Survival verdict - the player's best run this week, {beaten} is how many enemies it knocked out"
+  },
+  "Best this week: {beaten}, {damage} damage": {
+    "hint": "the player's best Survival run this week - {beaten} is like \"7 beaten\", {damage} a number"
+  },
   "Between Two Worlds": {},
   "Big Rockfruit Basket": {},
   "Big Stack": {},
@@ -1662,6 +1668,9 @@
   "Ended": {
     "hint": "label over when a special event ended"
   },
+  "Endless {name}": {
+    "hint": "heading on the Survival tab - {name} is the one Yakkamon the week's enemy queue is made of"
+  },
   "Ends in {time}": {
     "hint": "time left in today's contest - {time} is a countdown like \"5h 12m\""
   },
@@ -2276,6 +2285,9 @@
   "Go": {
     "hint": "button - save your trainer name and enter the game"
   },
+  "Go again": {
+    "hint": "button - start another Survival run straight away"
+  },
   "Go catch it": {
     "hint": "the button after winning a Safari gym's daily challenge - it goes to the Safari Zone, where the Yakkamon the win brought out stands"
   },
@@ -2853,7 +2865,9 @@
     "hint": "button - put the egg's hatch away after it failed"
   },
   "Lazy Cat": {},
-  "Leaderboard": {},
+  "Leaderboard": {
+    "hint": "heading over the weekly Survival ranking of players"
+  },
   "Leaf Cutter": {},
   "Learned": {
     "hint": "heading on a Farmer's Skills tab - the skills it already has"
@@ -2864,7 +2878,9 @@
   "Learns later": {
     "hint": "the divider over the skills a Yakkamon unlocks at later levels"
   },
-  "Leave": {},
+  "Leave": {
+    "hint": "button - leave Survival and go back to the Battles screen"
+  },
   "Leave it": {
     "hint": "decline-offer sheet - close the sheet and leave the offer standing"
   },
@@ -3225,6 +3241,9 @@
   "New Yakkamon!": {
     "hint": "a note over the Yakkamon an attraction bin just brought out in the Safari Zone"
   },
+  "New best this week!": {
+    "hint": "Survival verdict - this run is the player's best of the week"
+  },
   "New here? Create an account. Already a trainer? Log in.": {},
   "New here? Sign up instead": {},
   "New hunting area": {},
@@ -3337,6 +3356,7 @@
   "No results yet": {
     "hint": "the contest board's Results tab before any contest has finished"
   },
+  "No run yet this week": {},
   "No sales match these filters": {
     "hint": "market sold list - the filters set leave no sale to show"
   },
@@ -3375,6 +3395,7 @@
   "Nobody": {
     "hint": "Feeder screen, \"Who eats\" row - no Yakkamon on the farm eats at this feeder"
   },
+  "Nobody has a score yet this week.": {},
   "Nobody has caught it yet": {},
   "Nobody has entered yet": {},
   "Nobody here right now": {
@@ -4724,6 +4745,12 @@
   "Sure catch": {
     "hint": "a button in the Safari Zone's Feed modal - pays a little more of the Yakkamon's feed to catch it at once, every time"
   },
+  "Survival": {
+    "hint": "Gym screen tab - the weekly endless battle challenge with a leaderboard"
+  },
+  "Survival - {name}": {
+    "hint": "title of a Survival battle - {name} is the Yakkamon the whole enemy queue is made of"
+  },
   "Swamp Water": {},
   "Swap": {
     "hint": "button - choose which equipped skill a new one replaces"
@@ -4920,6 +4947,7 @@
   "The game reloads in the language you pick.": {},
   "The game updated during your fight, so it was called off. Your team is as it was.": {},
   "The gates are open. Explore the farm, put your squad to work and expand your land. This is where we will post what is new.": {},
+  "The leaderboard could not be loaded.": {},
   "The market is paused": {
     "hint": "market - the team has paused trading; taking down and collecting still work"
   },
@@ -5008,6 +5036,7 @@
   },
   "Thorny fields beyond the meadow, with a brook running through.": {},
   "Three arok trading stuns - survive the headbutts.": {},
+  "Three at a time. Each one is stronger than the last.": {},
   "Three bags each of Chargrass and Firefruit Feed for a title fight.": {},
   "Three berries for a market stall. Both bushes will need picking.": {},
   "Three berries to fill a pantry before the cold sets in.": {},
@@ -5578,6 +5607,9 @@
   },
   "Web Whip": {},
   "Weed Eater": {},
+  "Week ends in {time}": {
+    "hint": "how long until this week's Survival challenge ends - {time} is like \"3d 4h\""
+  },
   "Weekly Rewards Rotate": {},
   "Welcome": {},
   "Welcome Back": {},
@@ -5877,6 +5909,7 @@
   },
   "Your FLOWER stays safe in your account. Withdrawals will open once early access ends and our systems are finalised and secured.": {},
   "Your Hunter's work": {},
+  "Your Survival run isn't finished. Resume it from Battles, then you can level up.": {},
   "Your battle against {name}'s gym isn't finished. Resume it from Battles, then you can level up.": {},
   "Your battle at {gym} isn't finished. Resume it from Battles, then you can level up.": {},
   "Your best growth tier: {tier} {name}": {
@@ -6153,6 +6186,9 @@
   },
   "{count} action from more than an hour offline couldn't be saved.": {},
   "{count} actions from more than an hour offline couldn't be saved.": {},
+  "{count} beaten": {
+    "hint": "a Survival score - how many enemy Yakkamon the run knocked out"
+  },
   "{count} change made": {
     "hint": "Squad screen - how many Best team changes were just made, beside the Undo button"
   },
@@ -6252,7 +6288,12 @@
   "{crop} is at {pct}%. Switching resets it to 0%.": {
     "hint": "hold-to-confirm body - {crop} is the crop growing now, {pct} its progress"
   },
-  "{damage} damage dealt": {},
+  "{damage} damage": {
+    "hint": "a Survival leaderboard row - the damage that run dealt, which separates equal scores"
+  },
+  "{damage} damage dealt": {
+    "hint": "Survival verdict - the total damage the player's team dealt in the run"
+  },
   "{effect} - until its next sleep": {
     "hint": "a food buff's effect line - what it does, then how long it lasts"
   },
