@@ -1914,7 +1914,7 @@
   "Needs {types} types": "Necesita tipos {types}",
   "Nester": "Anidador",
   "Never": "Nunca",
-  "Never uses stamina. Aura: other Yakkamon have a 50% chance to not use stamina.": "Nunca usa energía. Aura: los demás Yakkamon tienen un 50% de probabilidad de no usar energía.",
+  "Never uses stamina. Aura: other Yakkamon have a 75% chance to not use stamina. Yakkamon doing the same job never use stamina.": "Nunca usa energía. Aura: los demás Yakkamon tienen un 75% de probabilidad de no usar energía. Los Yakkamon que hacen el mismo trabajo nunca usan energía.",
   "New": "Nuevo",
   "New Password": "Nueva contraseña",
   "New Wild Yakkamon": "Nuevos Yakkamon salvajes",

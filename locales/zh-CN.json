@@ -1914,7 +1914,7 @@
   "Needs {types} types": "需要{types}属性",
   "Nester": "筑巢能手",
   "Never": "永不",
-  "Never uses stamina. Aura: other Yakkamon have a 50% chance to not use stamina.": "从不消耗体力。光环：其他 Yakkamon 有 50% 的概率不消耗体力。",
+  "Never uses stamina. Aura: other Yakkamon have a 75% chance to not use stamina. Yakkamon doing the same job never use stamina.": "从不消耗体力。光环：其他Yakkamon有75%的概率不消耗体力。执行相同工作的Yakkamon从不消耗体力。",
   "New": "新",
   "New Password": "新密码",
   "New Wild Yakkamon": "全新野生 Yakkamon",

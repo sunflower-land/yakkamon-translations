@@ -1914,7 +1914,7 @@
   "Needs {types} types": "Нужны типы {types}",
   "Nester": "Гнездовик",
   "Never": "Никогда",
-  "Never uses stamina. Aura: other Yakkamon have a 50% chance to not use stamina.": "Никогда не расходует выносливость. Аура: другие Yakkamon с вероятностью 50% не расходуют выносливость.",
+  "Never uses stamina. Aura: other Yakkamon have a 75% chance to not use stamina. Yakkamon doing the same job never use stamina.": "Никогда не расходует выносливость. Аура: другие Yakkamon с вероятностью 75% не расходуют выносливость. Yakkamon на той же работе никогда не расходуют выносливость.",
   "New": "Новое",
   "New Password": "Новый пароль",
   "New Wild Yakkamon": "Новые дикие Yakkamon",

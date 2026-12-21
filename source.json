@@ -3232,7 +3232,7 @@
   "Never": {
     "hint": "stat value under 'Regrows' for a node that never regrows"
   },
-  "Never uses stamina. Aura: other Yakkamon have a 50% chance to not use stamina.": {},
+  "Never uses stamina. Aura: other Yakkamon have a 75% chance to not use stamina. Yakkamon doing the same job never use stamina.": {},
   "New": {
     "hint": "the red chip on a gym's name plate - a gym never entered yet"
   },

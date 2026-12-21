@@ -1914,7 +1914,7 @@
   "Needs {types} types": "Butuh tipe {types}",
   "Nester": "Pembuat Sarang",
   "Never": "Tidak pernah",
-  "Never uses stamina. Aura: other Yakkamon have a 50% chance to not use stamina.": "Tidak pernah menggunakan stamina. Aura: Yakkamon lain berpeluang 50% untuk tidak menggunakan stamina.",
+  "Never uses stamina. Aura: other Yakkamon have a 75% chance to not use stamina. Yakkamon doing the same job never use stamina.": "Tidak pernah menggunakan stamina. Aura: Yakkamon lain memiliki peluang 75% untuk tidak menggunakan stamina. Yakkamon yang melakukan pekerjaan yang sama tidak pernah menggunakan stamina.",
   "New": "Baru",
   "New Password": "Kata Sandi Baru",
   "New Wild Yakkamon": "Yakkamon Liar Baru",
