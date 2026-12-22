@@ -255,6 +255,9 @@
   "A sly fox with a smoulder in its tail.": {},
   "A sly prowler that finds your thoughts funny.": {},
   "A spare hot spring. Place it anywhere on your land and it joins the rotation.": {},
+  "A spare {species}!": {
+    "hint": "tutorial note on a catch card - the player already owns one of this species, so this one is a spare"
+  },
   "A special Arok is roaming these lands": {
     "hint": "Christmas welcome - an Arok is a Yakkamon species"
   },
@@ -953,6 +956,7 @@
   "Charms": {
     "hint": "Inventory tab - the charms held, one row per type and rarity"
   },
+  "Charms level up the Yakkamon you keep.": {},
   "Chase Me": {},
   "Chats with an idle Yakkamon to get stamina back.": {
     "hint": "bubble on the post-catch card - what the Socialise job does"
@@ -1039,8 +1043,8 @@
   "Clay Thirty": {},
   "Clay Twenty": {},
   "Clay and water fired hard at the workshop. Building material for the island's later works.": {},
-  "Clean catch! +1": {
-    "hint": "under \"Caught!\" in the Safari Zone's Feed modal - it was barely frightened, which pays an extra charm"
+  "Clean catch!": {
+    "hint": "under \"Caught!\" in the Safari Zone's Feed modal - it was barely frightened. Praise only: it pays nothing (the \"+1\" it wore was the clean-catch charm, gone since 26 Nov 2026)"
   },
   "Cleansed": {},
   "Clear": {
@@ -4030,10 +4034,8 @@
   "Release +{n}": {
     "hint": "a Yakkamon card's button - let it go for charms; {n} is how many charms the release pays"
   },
-  "Release a Yakkamon and it leaves you its charm.": {},
-  "Release for a charm": {
-    "hint": "Codex Guide, levels page - the loop's second step: releasing a Yakkamon pays a charm"
-  },
+  "Release a Yakkamon and it leaves you charms.": {},
+  "Release a spare and it leaves you charms.": {},
   "Release for charms": {
     "hint": "step 2 of the level-up guide on a Yakkamon's card, under a picture of the charm - letting a Yakkamon go pays charms"
   },
@@ -4049,7 +4051,7 @@
   "Release {n}?": {
     "hint": "the bulk release confirm's title, {n} is how many"
   },
-  "Releasing a Yakkamon gives a charm of its type and rarity. Charms buy levels on a Yakkamon's Levels tab.": {
+  "Releasing a Yakkamon gives charms of its type and rarity. A better Yakkamon gives more. Charms buy levels on a Yakkamon's Levels tab.": {
     "hint": "Codex Guide, levels page - where charms come from and what they buy"
   },
   "Releasing one you have levelled also hands back a quarter of the charms spent on it.": {
@@ -6368,6 +6370,9 @@
     "hint": "a cup run's losses so far against the number that ends it"
   },
   "{minutes} min": {},
+  "{monster} can level up": {
+    "hint": "a farm log line - the player now holds enough charms to raise this Yakkamon a level; {monster} is its name"
+  },
   "{monster} can now learn {skill}": {},
   "{monster} is still waiting there. Heal up and try again.": {},
   "{monster} is too tired": {},
