@@ -4621,6 +4621,9 @@
   "Speedy": {
     "hint": "a Farmer's work pace, the fastest of three - it gains the most work speed a level"
   },
+  "Speedy only": {
+    "hint": "market pace filter, Farmers only - the fastest work pace alone"
+  },
   "Speed|a Farmer's work speed": {
     "hint": "row label on a Farmer's post-catch card - beside the work speed each level adds, e.g. \"+2% per level\""
   },
@@ -4707,6 +4710,9 @@
   "Stays up": {},
   "Steady": {
     "hint": "a Farmer's work pace, the middle of three"
+  },
+  "Steady or faster": {
+    "hint": "market pace filter, Farmers only - the middle work pace or the fastest"
   },
   "Steal 20 DEF from target enemy. Then deal low damage.": {},
   "Steal 30 ATK from target enemy for 12s.": {},
