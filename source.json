@@ -67,6 +67,9 @@
   "+{n}% Work speed": {
     "hint": "on a Farmer's level row - the work speed the level adds, as a percentage"
   },
+  "+{n}% per level": {
+    "hint": "a Farmer's post-catch card - the work speed every level-up adds, as a percentage"
+  },
   "+{n}|charms from a release": {
     "hint": "on the catch card as it is released, beside a charm icon - {n} is the charms the release pays"
   },
@@ -263,6 +266,9 @@
   },
   "A special one!": {
     "hint": "the post-catch card's first title when the Yakkamon caught wears rare (5%) colours"
+  },
+  "A speedy {name}!": {
+    "hint": "the post-catch card's title once a Farmer's Speedy work pace (the top one) has had its moment - {name} is the species"
   },
   "A splashy pup that shakes dry right beside you.": {},
   "A squishy squid that inks when startled. Sorry!": {},
@@ -2590,6 +2596,9 @@
   "How many, sold as one": {
     "hint": "sell sheet - the amount field; the whole amount sells to one buyer"
   },
+  "How much faster each level makes it work. Speedy is the top.": {
+    "hint": "bubble on a Farmer's post-catch card - what its work pace (Lazy, Steady, Speedy) means"
+  },
   "How much it can take before it faints. For a Farmer, it is stamina.": {
     "hint": "Codex Guide, what Health does"
   },
@@ -2870,6 +2879,9 @@
   "Later": {},
   "Later|put off a hatch": {
     "hint": "button - put the egg's hatch away after it failed"
+  },
+  "Lazy": {
+    "hint": "a Farmer's work pace, the slowest of three - it gains the least work speed a level"
   },
   "Lazy Cat": {},
   "Leaderboard": {
@@ -3701,6 +3713,9 @@
   },
   "PLACEHOLDER": {
     "hint": "dev stand-in until species descriptions are written - leave as is"
+  },
+  "Pace|a Farmer's work pace": {
+    "hint": "Squad table column - a Farmer's work pace (Lazy, Steady, Speedy): how much work speed each level adds"
   },
   "Paralyze": {},
   "Partner": {
@@ -4597,6 +4612,12 @@
   "Speed up": {
     "hint": "title of the sheet that buys out a standing expansion's build time with gems"
   },
+  "Speedy": {
+    "hint": "a Farmer's work pace, the fastest of three - it gains the most work speed a level"
+  },
+  "Speed|a Farmer's work speed": {
+    "hint": "row label on a Farmer's post-catch card - beside the work speed each level adds, e.g. \"+2% per level\""
+  },
   "Speed|a Farmer's work speed now": {
     "hint": "Squad table column - how much faster (or slower) a Farmer works right now, as a percentage"
   },
@@ -4678,6 +4699,9 @@
     "hint": "button that keeps the player watching a fight their own Yakkamon have all fallen in"
   },
   "Stays up": {},
+  "Steady": {
+    "hint": "a Farmer's work pace, the middle of three"
+  },
   "Steal 20 DEF from target enemy. Then deal low damage.": {},
   "Steal 30 ATK from target enemy for 12s.": {},
   "Steal target enemy's potion. Fails if you already carry one.": {},
@@ -5762,6 +5786,9 @@
   "Wood refined at the lumber yard, squared up and ready for real building.": {},
   "Woody Snack": {},
   "Woogett": {},
+  "Work pace": {
+    "hint": "heading on a Farmer's post-catch card, over its work pace (Lazy, Steady or Speedy)"
+  },
   "Work speed at Lv {level}": {
     "hint": "a Farmer's card - how much faster its level makes it work, e.g. \"Work speed at Lv 10\""
   },
@@ -5968,7 +5995,13 @@
     "hint": "column heading on the defence sheet - the three who defend the player"
   },
   "Your farm is open in another tab or window. You can play in one at a time.": {},
+  "Your fastest {species}": {
+    "hint": "catch card chip - this Farmer has a faster work pace than every other of its species the player holds"
+  },
   "Your fight with a wild Yakkamon isn't finished. Resume it from Battles, then you can level up.": {},
+  "Your first {type} Farmer": {
+    "hint": "catch card chip - the player had no Farmer of this type until now; {type} is a Yakkamon type (Rock, Grass...)"
+  },
   "Your hardest hitter is {name}": {
     "hint": "Codex Guide, the line about the player's own Fighter with the most Attack - {name} is that Yakkamon"
   },
@@ -5991,6 +6024,9 @@
   "Your snacks": {
     "hint": "label over the snacks this player fed the sleeping Yakkamon"
   },
+  "Your speediest {type} Farmer": {
+    "hint": "catch card chip - each level speeds this Farmer up more than any other Farmer of its type the player holds; {type} is a Yakkamon type (Rock, Grass...)"
+  },
   "Your team": {},
   "Your top Attack once levelled": {
     "hint": "catch card chip - once levelled, this Fighter will have more Attack than any of the player's other Fighters"
@@ -6003,9 +6039,6 @@
   },
   "Your top health once levelled": {
     "hint": "catch card chip - once levelled, this Fighter will have more health than any of the player's other Fighters"
-  },
-  "Your top stamina once levelled": {
-    "hint": "catch card chip - once levelled, this Farmer will have more stamina than any of the player's other Farmers"
   },
   "Your trainer rewards have been sent to your inventory.": {},
   "Your unfinished VIP contracts are saved. Reactivate VIP to continue them.": {},
