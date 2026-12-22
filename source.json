@@ -14,6 +14,7 @@
   "+{amount}": {
     "hint": "the FLOWER amount a deposit added to the balance - {amount} is a number"
   },
+  "+{amount} FLOWER": {},
   "+{amount}|resources gained": {
     "hint": "market card - the amount a purchase just added, rising off the reader's count"
   },
@@ -771,7 +772,6 @@
   "Buy VIP": {
     "hint": "button - opens the VIP membership's offer"
   },
-  "Buy VIP for {percent}% off the gems you bought - {flower} FLOWER back": {},
   "Buy for {flower}": {
     "hint": "button - buys the VIP membership for this much FLOWER, whose icon follows"
   },
@@ -2258,6 +2258,7 @@
   "Generate a random potion for target ally until battle end.": {},
   "Geologist": {},
   "Get VIP": {},
+  "Get a further {percent}% off with VIP": {},
   "Get the App": {},
   "Get the Yakkamon app": {},
   "Gets repetitive": {},
@@ -3981,6 +3982,9 @@
   },
   "Reform": {},
   "Refresh": {},
+  "Refund on recent purchase": {
+    "hint": "heading - buying VIP refunds its discount on the gems listed below"
+  },
   "Regain 1 stamina chunk after every 5 work cycles.": {},
   "Regains 5% of max HP each turn": {},
   "Regal": {},
@@ -5483,11 +5487,9 @@
   "VIP brings a bonus contract a day for each VIP slot, with rarer asks that pay better. One VIP slot opens with VIP, more with your Trainer level.": {},
   "VIP contract slots with rarer, better-paying asks": {},
   "VIP gets {percent}% off every pack": {},
-  "VIP saves ${amount} on this pack": {},
   "VIP x{times}": {
     "hint": "badge on a VIP member's snack count, meaning each counts this many times, e.g. \"VIP x2\""
   },
-  "VIP's {percent}% off covers the gems you bought - {flower} FLOWER back": {},
   "Venomous Bite": {},
   "Venomous Jaws": {},
   "Verdant Touch": {},
@@ -6333,6 +6335,7 @@
   "{from} made an offer on your {name}": {
     "hint": "farm log - the trainer {from} made an offer to buy the reader's Yakkamon {name}"
   },
+  "{gems} gems": {},
   "{health} HP": {
     "hint": "the raid boss's health left, e.g. \"40,994,812 HP\""
   },
@@ -6494,6 +6497,9 @@
   },
   "{percent}% health remaining": {
     "hint": "on the health bar of the legendary Yakkamon everyone fights, e.g. \"64% health remaining\""
+  },
+  "{percent}% off": {
+    "hint": "the VIP discount refunded on the gems listed above, beside its amount"
   },
   "{percent}% off every gem pack": {},
   "{percent}% off the coin cost of every expansion": {},
