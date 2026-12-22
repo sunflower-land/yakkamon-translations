@@ -1381,7 +1381,6 @@
   "Deal low Wind damage. Shift to the back slot.": {},
   "Deal low Wind damage. Target shifts to a random slot every 3s for 12s.": {},
   "Deal low damage 3 times to random enemies. Consecutive hits gain +10 Power.": {},
-  "Deal low damage to 2 random targets. Swap their slots.": {},
   "Deal low damage to all enemies. Poison them.": {},
   "Deal low damage to target enemy 3 times.": {},
   "Deal low damage to target enemy. Poison it.": {},
@@ -1420,6 +1419,8 @@
   "Deal medium Electric damage to target enemy. KO: Also damage the next enemy.": {},
   "Deal medium Electric damage. Stun it for 3s.": {},
   "Deal medium Fire damage to target enemy. KO: Deal the same damage to all enemies.": {},
+  "Deal medium Psychic damage to 2 random targets. Swap their slots.": {},
+  "Deal medium Psychic damage to target enemy. Stun it for 2s for each buff it has.": {},
   "Deal medium Rock damage to all enemies.": {},
   "Deal medium Rock damage to target enemy. Shift forward 2.": {},
   "Deal medium Rock damage to the front enemy. Taunt it for 12s.": {},
@@ -2069,6 +2070,7 @@
   "For 12s, your autoattacks Steal 5 ATK per hit.": {},
   "For 12s, your autoattacks hit all enemies.": {},
   "For 15s, target enemy takes 1% of its current HP as Spirit damage every second.": {},
+  "For 24s, Yakkamon lose 5 ATK and 5 DEF each time they attack you.": {},
   "For 6s, damage taken grants equal ATK. Remove this ATK after your next skill.": {},
   "For 6s, damaging attacks apply Poison.": {},
   "For 6s, gain +20% Skill Gauge whenever target Bug ally uses a skill.": {},
@@ -4764,7 +4766,6 @@
   "Stump": {},
   "Stun": {},
   "Stun all enemies for 2s.": {},
-  "Stun target enemy for 2s for each buff it has.": {},
   "Stunned": {
     "hint": "battle float - the Yakkamon is stunned for a moment"
   },
@@ -4803,7 +4804,7 @@
     "hint": "button - choose which equipped skill a new one replaces"
   },
   "Swap with target ally. Both gain +20 ATK.": {},
-  "Swap with target ally. Both gain +20% Skill Gauge.": {},
+  "Swap with target ally. Both gain +40% Skill Gauge.": {},
   "Swap with target ally. That ally gains +100 DEF for 12s.": {},
   "Swap|battle keyword": {},
   "Swarm": {},
@@ -5844,7 +5845,6 @@
   "Yakkamon home": {},
   "Yakkamon inside rest and recover stamina.": {},
   "Yakkamon is in closed alpha while we build it. Only accounts with alpha access can play right now.": {},
-  "Yakkamon lose 5 ATK for this battle each time they attack you.": {},
   "Yakkamon name": {
     "hint": "the name field's label for screen readers"
   },
