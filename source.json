@@ -1299,6 +1299,9 @@
   "Daily XP earned": {
     "hint": "Gym Challenge preview - no XP because today's Gym Challenge XP is all earned"
   },
+  "Daily challenge": {
+    "hint": "the name plate of a Safari zone's gym tower once every floor is beaten, while today's daily challenge can still be fought there"
+  },
   "Daily limit reached - opens again in {time}": {
     "hint": "bubble over a greyed Fight button - the player has already won as many gym challenges as one day allows, on other gyms; {time} is a countdown like 2:00:10 until the day turns"
   },
@@ -5282,7 +5285,7 @@
     "hint": "market table column - the tick that adds a listing to the purchase"
   },
   "Tower cleared": {
-    "hint": "the name plate of a Safari zone's gym tower once every floor is beaten"
+    "hint": "the name plate of a Safari zone's gym tower once every floor is beaten and nothing is left to fight there today"
   },
   "Toxic Blood": {},
   "Tracker: finds wild Yakkamon more often": {},
