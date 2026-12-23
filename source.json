@@ -1514,13 +1514,10 @@
     "hint": "a job at a mined-out clay pit - a Yakkamon that digs it out"
   },
   "Digging": {
-    "hint": "a sleeping monster's queued job - a bug or rock type digging a spent clay pit's seam"
+    "hint": "a monster's job line, working or queued - a bug or rock type digging a spent clay pit's seam; the clay rides beside it as an icon"
   },
   "Digging - its job stops if delivered": {
     "hint": "a delivery candidate's status - a bug or rock type digging a spent clay pit's seam"
-  },
-  "Digging the seam": {
-    "hint": "a monster's status line - a bug or rock type digging a spent clay pit's seam so it refills"
   },
   "Dig|battle keyword": {
     "hint": "battle keyword on a skill card - going underground, out of reach of Wind and Electric attacks"
