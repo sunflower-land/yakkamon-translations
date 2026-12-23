@@ -536,9 +536,6 @@
   "BACK": {
     "hint": "the Safari welcome's second page button - back to the first page"
   },
-  "BUILD": {
-    "hint": "button - pay a Calling Bell's recipe and make one, kept in My items until it is put down on the farm"
-  },
   "Back": {
     "hint": "button - leave a picker back to the card"
   },
@@ -610,9 +607,6 @@
     "hint": "modal title - a Calling Bell has been built and picked up"
   },
   "Bellows and Blaze": {},
-  "Bells that ring in {zone}": {
-    "hint": "under the title of the Safari's bell tray - it lists only the bells that call something in the zone named in {zone}"
-  },
   "Belly Flop": {},
   "Below 50% HP, heals 100": {},
   "Bench": {
@@ -821,7 +815,10 @@
   "Calling Bell": {},
   "Calling Bells": {},
   "Calls": {
-    "hint": "heading over the Yakkamon a Calling Bell calls, and where each lives"
+    "hint": "heading over the one Yakkamon a Calling Bell brings"
+  },
+  "Calls one of": {
+    "hint": "heading over a list of two or more Yakkamon - a Calling Bell brings ONE of them, the one the player picks when ringing it"
   },
   "Calming Snack": {
     "hint": "a button in the Safari Zone's Feed modal - a snack that calms the Yakkamon, clearing its alerts"
@@ -3088,6 +3085,9 @@
   "Lv {n}|its level": {
     "hint": "bulk release confirm, under a Yakkamon's name on its row - its own level, abbreviated; {n} is the number"
   },
+  "MAKE FOR LATER": {
+    "hint": "button - pay a Calling Bell's recipe now and keep the bell in My items, to be put down on the farm and built another time"
+  },
   "MILESTONE": {
     "hint": "small uppercase badge on a reward day"
   },
@@ -3457,6 +3457,9 @@
     "hint": "market resource list - nobody is selling this resource right now"
   },
   "None left": {},
+  "None of your bells ring in {zone}": {
+    "hint": "under the title of the Safari's bell tray when the player holds Calling Bells but none of them calls anything in the zone named in {zone}"
+  },
   "None|no special job": {
     "hint": "a Farmer's card - its type opens no special job"
   },
@@ -3730,7 +3733,7 @@
     "hint": "button - take a finished Calling Bell off the farm into the bag"
   },
   "PLACE": {
-    "hint": "button - leave the Calling Bells for Design Mode with a bell made here in hand, to put it down on the farm"
+    "hint": "button - leave the Calling Bells for Design Mode with this bell in hand, to put it down on the farm where Farmers build it; it is paid for at this press unless one is already made"
   },
   "PLACEHOLDER": {
     "hint": "dev stand-in until species descriptions are written - leave as is"
@@ -4222,6 +4225,9 @@
   "Ring this gym's bell in the Safari first": {
     "hint": "bubble over a greyed Fight button - the gym was won and its bell, out in the Safari, has not been rung yet"
   },
+  "Ring|ring a Calling Bell": {
+    "hint": "button on a Calling Bell's place row, shown while the player stands in that zone - take the bell in hand to ring it for that Yakkamon"
+  },
   "Ripe One": {},
   "Ripening House": {},
   "Risk it": {
@@ -4370,6 +4376,9 @@
     "hint": "sends the feedback survey"
   },
   "Send Code": {},
+  "Send a Farmer to build it": {
+    "hint": "a Calling Bell put down on the farm that no Yakkamon has been sent to build yet - it stays unbuilt until the player selects a Farmer and taps the bell"
+  },
   "Send a tired one home to rest.": {
     "hint": "Farm House card, nobody in the house - a Yakkamon sent into the house rests there"
   },
@@ -4450,9 +4459,6 @@
   "Show every type": {},
   "Show more": {
     "hint": "market list - try the next page of rows again after it failed"
-  },
-  "Show on map": {
-    "hint": "button - open the Safari map with the zones a Calling Bell rings in marked"
   },
   "Show skills": {},
   "Show {count}": {
@@ -4908,6 +4914,9 @@
   },
   "Tap to find it": {
     "hint": "small line under \"Arok is disguised on the map\" - a tap goes to the part of the map to search"
+  },
+  "Tap who to call": {
+    "hint": "under the title of the Safari's bell tray - each row below is a Yakkamon a held Calling Bell can call in this zone, and a tap picks it"
   },
   "Tap {dots} at the bottom right, then {share}": {},
   "Tap {install} or {add}": {},
@@ -5523,6 +5532,9 @@
   },
   "Use current team": {
     "hint": "button on the defence sheet - copy the Gym Challenge attack team into the defence"
+  },
+  "Use later": {
+    "hint": "button - close the card for a Calling Bell just picked up and keep the bell in the bag to ring another time"
   },
   "Use my squad": {},
   "Use target enemy's last used skill, excluding autoattacks.": {},
