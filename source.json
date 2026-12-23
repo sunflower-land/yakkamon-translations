@@ -411,7 +411,6 @@
   },
   "Already being worked": {},
   "Already fully rested": {},
-  "Already has this upgrade": {},
   "Already have an account? Log in": {},
   "Already out - back when new Yakkamon arrive": {
     "hint": "Safari HUD banner - this Yakkamon has already appeared this spawn period, so it will not appear again until new Yakkamon arrive"
@@ -2691,6 +2690,9 @@
   "In your house": {
     "hint": "market Yakkamon page, after buying - the farm was full, so the Yakkamon is in the reader's farmhouse"
   },
+  "In your items": {
+    "hint": "under a Storage Upgrade's name on a bin's upgrade sheet - the player already holds one, so it costs nothing more"
+  },
   "In your squad": {
     "hint": "Codex page - what the number beside the paw counts: how many of this species the player has in their squad"
   },
@@ -3254,12 +3256,6 @@
   "Need {types}": {
     "hint": "crop picker tile - the partner type the squad lacks for this crop; {types} is a monster type, 'Need Fire'"
   },
-  "Needs Storage Upgrade {n} first": {
-    "hint": "refusal over a bin - the tiers go on in order; {n} is the tier it still needs"
-  },
-  "Needs Upgrade {n} first": {
-    "hint": "bubble over a dimmed Craft button on a storage upgrade - {n} is the tier a bin must take first"
-  },
   "Needs a {type} type": {},
   "Needs {types} type": {
     "hint": "on-plot warning - the seats a crop still needs; {types} is \"Rock + Fire\""
@@ -3360,7 +3356,6 @@
   "No Fighters yet": {
     "hint": "title of the modal a gym opens while the squad has no Fighter"
   },
-  "No Storage Upgrades": {},
   "No Yakkamon here yet": {
     "hint": "market - the Yakkamon tab when no Yakkamon is alive on any farm"
   },
@@ -3407,7 +3402,6 @@
   },
   "No skills and the Skill Gauge stops. It still attacks.": {},
   "No special catches yet": {},
-  "No such bin": {},
   "No such food": {},
   "No trades yet": {
     "hint": "My trades - the reader has never finished a trade"
@@ -4763,16 +4757,12 @@
     "hint": "button on the Jobs tab - take the Yakkamon off its current job"
   },
   "Storage Pouch": {},
-  "Storage Upgrade": {},
   "Storage Upgrade 1": {},
   "Storage Upgrade 2": {},
   "Storage Upgrade 3": {},
   "Storage Upgrade 4": {},
   "Storage Upgrade 5": {},
   "Storage Upgrade 6": {},
-  "Storage|crafting shelf heading": {
-    "hint": "heading over the workshop's storage bin upgrades"
-  },
   "Storm Blast": {},
   "Storm Charged": {},
   "Storm Conduit": {},
@@ -5187,9 +5177,6 @@
   "Tier S": {
     "hint": "species offer condition - only the best growth tier, S"
   },
-  "Tier {n}": {
-    "hint": "a storage upgrade's tier number on its shelf row"
-  },
   "Tier {tier}": {
     "hint": "release sheet reason to keep it - {tier} is its growth tier letter, A or S"
   },
@@ -5523,6 +5510,12 @@
     "hint": "tag on the Trainer Centre while a legendary raid is booked and not open yet"
   },
   "Updates": {},
+  "Upgrade": {
+    "hint": "button - pay the price and grow what this storage bin holds"
+  },
+  "Upgrade storage": {
+    "hint": "title of the sheet that buys a storage bin more room"
+  },
   "Uplift": {},
   "Uproot": {},
   "Use another account": {
@@ -5532,9 +5525,6 @@
     "hint": "button on the defence sheet - copy the Gym Challenge attack team into the defence"
   },
   "Use my squad": {},
-  "Use on a bin": {
-    "hint": "button - hold the Storage Upgrade ready, then tap a storage bin to grow what it holds"
-  },
   "Use target enemy's last used skill, excluding autoattacks.": {},
   "Username must be 3-12 characters, letters, numbers or underscore": {},
   "Usual": {
