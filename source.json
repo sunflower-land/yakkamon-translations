@@ -124,8 +124,11 @@
   "5,000 mints - the wave ends early if the 10,000 supply is fully minted.": {},
   "50% chance to regain 1 stamina chunk after gathering.": {},
   "50% chance to regain 1 stamina chunk.": {},
-  "6 Fighters, Lv {cap} or under": {
-    "hint": "a cup's level cap - every Yakkamon entered is this level or lower"
+  "6 Fighters, any level": {
+    "hint": "a cup's rule - a team of six, with no level limit"
+  },
+  "6 Fighters, scaled to Lv {cap}": {
+    "hint": "a cup's rule - a team of six; one above level {cap} fights as if it were level {cap}"
   },
   "7d": {
     "hint": "market card - price change over the last 7 days"
@@ -1093,9 +1096,6 @@
   "Clover Meadow Gym": {},
   "Code sent!": {},
   "Codex": {},
-  "Coin Cup": {
-    "hint": "tab - the weekday cup entered with coins"
-  },
   "Coins": {},
   "Collect": {},
   "Collect the bins to bring it all in.": {},
@@ -1116,6 +1116,9 @@
   },
   "Common": {
     "hint": "skill rarity tier"
+  },
+  "Common only": {
+    "hint": "a cup's rule - which rarities of Yakkamon may enter"
   },
   "Common {type} charm": {
     "hint": "a charm's name - {type} is a Yakkamon type, e.g. \"Common Grass charm\""
@@ -1793,6 +1796,9 @@
   },
   "Exotic {type} charms": {
     "hint": "several charms of one kind - {type} is a Yakkamon type, e.g. \"Exotic Grass charms\""
+  },
+  "Exotic, Uncommon or Common": {
+    "hint": "a cup's rule - which rarities of Yakkamon may enter"
   },
   "Exotic|Yakkamon rarity": {
     "hint": "tag on an Exotic Yakkamon - the tier under Rare"
@@ -3053,14 +3059,20 @@
   "Lv": {
     "hint": "market sold column - the Yakkamon's level when it sold, abbreviated"
   },
-  "Lv {cap}": {
-    "hint": "tab over a cup's road - the level cap its Yakkamon enter under"
-  },
   "Lv {cap} Coin Cup": {
     "hint": "a cup's name - {cap} is the highest level a Yakkamon may be to enter; it is entered with coins and pays coins"
   },
+  "Lv {cap} Common Cup": {
+    "hint": "a cup's name - only Common Yakkamon enter, fighting at level {cap} at most"
+  },
+  "Lv {cap} Exotic Cup": {
+    "hint": "a cup's name - Exotic, Uncommon and Common Yakkamon enter, fighting at level {cap} at most"
+  },
   "Lv {cap} FLOWER Cup": {
     "hint": "a cup's name - {cap} is the highest level a Yakkamon may be to enter; it pays FLOWER, the game's token"
+  },
+  "Lv {cap} Uncommon Cup": {
+    "hint": "a cup's name - Uncommon and Common Yakkamon enter, fighting at level {cap} at most"
   },
   "Lv {level}": {
     "hint": "the level a skill unlocks at, on a Skills list row - {level} is a number"
@@ -3343,7 +3355,7 @@
   "No Fighter has health left": {
     "hint": "bubble over a greyed Fight button - every Fighter in the squad is at zero health"
   },
-  "No Fighters at level {cap} or under.": {},
+  "No Fighters can enter this cup.": {},
   "No Fighters match your filters.": {},
   "No Fighters yet": {
     "hint": "title of the modal a gym opens while the squad has no Fighter"
@@ -3630,13 +3642,22 @@
   "Open": {
     "hint": "button opening the Feeder screen from a feeder's card"
   },
+  "Open Coin Cup": {
+    "hint": "a cup's name - any Yakkamon of any level enters; it is entered with coins and pays coins"
+  },
   "Open Cooking": {
     "hint": "button opening a cooking building's order screen"
   },
   "Open Crafting": {
     "hint": "button opening a cooking building's order screen"
   },
+  "Open Cup": {
+    "hint": "tab - the daily cup any Yakkamon of any level enters"
+  },
   "Open Discord": {},
+  "Open FLOWER Cup": {
+    "hint": "a cup's name - any Yakkamon of any level enters; it pays FLOWER, the game's token"
+  },
   "Open another": {
     "hint": "button - open the next reward box of the same kind"
   },
@@ -3950,6 +3971,9 @@
   },
   "Rarity": {
     "hint": "sort-by option - the species rarity, Legendary first and Common last"
+  },
+  "Rarity Cup": {
+    "hint": "tab - the daily cup with a rarity ceiling and a level limit"
   },
   "Raw iron ore, dug and stockpiled for the expansions still to come.": {},
   "Reach": {
@@ -5418,6 +5442,9 @@
   },
   "Uncommon": {
     "hint": "skill rarity tier"
+  },
+  "Uncommon or Common": {
+    "hint": "a cup's rule - which rarities of Yakkamon may enter"
   },
   "Uncommon {type} charm": {
     "hint": "a charm's name - {type} is a Yakkamon type, e.g. \"Uncommon Grass charm\""
