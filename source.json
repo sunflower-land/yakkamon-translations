@@ -631,6 +631,9 @@
   "Berry Preserves": {},
   "Berry Sixty": {},
   "Berry Snack": {},
+  "Berry Storage": {
+    "hint": "the name of the storage bin that holds berries - a card's title"
+  },
   "Berry Two Hundred": {},
   "Best": {
     "hint": "tag on the squad picker's first Yakkamon - the best one for the slot"
@@ -1048,6 +1051,9 @@
   "Clay Forty": {},
   "Clay Pit": {},
   "Clay Sixty": {},
+  "Clay Storage": {
+    "hint": "the name of the storage bin that holds clay - a card's title"
+  },
   "Clay Thirty": {},
   "Clay Twenty": {},
   "Clay and water fired hard at the workshop. Building material for the island's later works.": {},
@@ -1267,6 +1273,9 @@
   },
   "Critter Union": {},
   "Crop": {},
+  "Crop Storage": {
+    "hint": "the name of the storage bin that holds harvested crops - a card's title"
+  },
   "Crown Charge": {},
   "Crystal Contract": {},
   "Crystal Crops": {},
@@ -2186,6 +2195,9 @@
   },
   "Fully restore stamina at 0 if not fed since that rest.": {},
   "Fully restore stamina.": {},
+  "Fully upgraded": {
+    "hint": "a storage bin's card - it has taken every upgrade there is"
+  },
   "Fumafox": {},
   "Furry Swipes": {},
   "G'day trainers\n\n**4 new yakkamon** have been spotted in the *Grasslands* area. Prepare your bait and monsters to go hunting.\n- Bring berries\n- Rest your squad first\n> Field notes at https://docs.yakkamon.com": {
@@ -3076,6 +3088,9 @@
   "Lv {level}": {
     "hint": "the level a skill unlocks at, on a Skills list row - {level} is a number"
   },
+  "Lv {level}|storage bin level": {
+    "hint": "a storage bin's level on its card - 1 with no upgrades, one more per Storage Upgrade used"
+  },
   "Lv {level}|trainer level": {
     "hint": "a trainer's level, abbreviated - \"Lv 12\""
   },
@@ -3214,7 +3229,7 @@
   },
   "Motivational Leader": {},
   "Move": {
-    "hint": "button - pick the bed or feeder up to place it somewhere else"
+    "hint": "button - pick the cooking pot up to place it somewhere else"
   },
   "Moves along the line. The others slide to make room.": {},
   "Moves an enemy toward their back.": {},
@@ -4754,6 +4769,9 @@
   "Stone": {},
   "Stone Order": {},
   "Stone Sacks": {},
+  "Stone Storage": {
+    "hint": "the name of the storage bin that holds stone - a card's title"
+  },
   "Stone Ten": {},
   "Stone Thirty": {},
   "Stone Twenty": {},
@@ -4769,6 +4787,24 @@
   "Storage Upgrade 4": {},
   "Storage Upgrade 5": {},
   "Storage Upgrade 6": {},
+  "Stores the berries your Yakkamon pick.": {
+    "hint": "under the berry storage bin's name on its card"
+  },
+  "Stores the clay your Yakkamon dig.": {
+    "hint": "under the clay storage bin's name on its card"
+  },
+  "Stores the crops your Yakkamon grow.": {
+    "hint": "under the crop storage bin's name on its card"
+  },
+  "Stores the stone your Yakkamon mine.": {
+    "hint": "under the stone storage bin's name on its card"
+  },
+  "Stores the water your Yakkamon draw.": {
+    "hint": "under the water storage bin's name on its card"
+  },
+  "Stores the wood your Yakkamon gather.": {
+    "hint": "under the wood storage bin's name on its card"
+  },
   "Storm Blast": {},
   "Storm Charged": {},
   "Storm Conduit": {},
@@ -5665,6 +5701,9 @@
   "Water Fifty": {},
   "Water Hundred": {},
   "Water Spring": {},
+  "Water Storage": {
+    "hint": "the name of the storage bin that holds water - a card's title"
+  },
   "Water Thirty": {},
   "Water type": {},
   "Waterbearer": {
@@ -5826,6 +5865,9 @@
   "Wood Eighty": {},
   "Wood Forty": {},
   "Wood Reserve": {},
+  "Wood Storage": {
+    "hint": "the name of the storage bin that holds wood - a card's title"
+  },
   "Wood Wagon": {},
   "Wood can now be refined into planks at the lumber yard. Send a rested monster with a full load and collect the planks from the bin beside it.": {},
   "Wood refined at the lumber yard, squared up and ready for real building.": {},
