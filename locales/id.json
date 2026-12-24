@@ -1144,6 +1144,7 @@
   "Feed": "Beri Makan",
   "Feed it {amount} berries a snack, up to {cap} snacks a day": "Beri ia {amount} beri per camilan, hingga {cap} camilan sehari",
   "Feed the tree": "Beri makan pohon",
+  "Feed x{n}": "Beri makan x{n}",
   "Feed {name}": "Beri makan {name}",
   "Feeder": "Tempat Makan",
   "Feeder is full": "Tempat Makan penuh",

@@ -1144,6 +1144,7 @@
   "Feed": "Накормить",
   "Feed it {amount} berries a snack, up to {cap} snacks a day": "Давай ему по {amount} ягод, не больше {cap} лакомств в день",
   "Feed the tree": "Накормить дерево",
+  "Feed x{n}": "Кормить x{n}",
   "Feed {name}": "Накормить {name}",
   "Feeder": "Кормушка",
   "Feeder is full": "Кормушка заполнена",

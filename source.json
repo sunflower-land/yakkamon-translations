@@ -1904,6 +1904,9 @@
   "Feed the tree": {
     "hint": "title of the Safari Zone's mystery tree modal - the player feeds charms to a tree"
   },
+  "Feed x{n}": {
+    "hint": "small button beside Feed - feed {n} units at once, enough to fill the health bar or all that is held"
+  },
   "Feed {name}": {
     "hint": "feed sheet title - {name} is the Yakkamon being fed"
   },
@@ -6244,9 +6247,7 @@
   "x{count}": {
     "hint": "beside a stamina bar drawn in blocks - each block holds {count} slots"
   },
-  "x{n}": {
-    "hint": "small button beside Feed - feed {n} units at once, enough to fill the health bar or all that is held"
-  },
+  "x{n}": {},
   "yakkamon.com": {},
   "your land": {},
   "{ability} from {monster}": {

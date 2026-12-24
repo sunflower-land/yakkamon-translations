@@ -1144,6 +1144,7 @@
   "Feed": "Alimentar",
   "Feed it {amount} berries a snack, up to {cap} snacks a day": "Dale {amount} bayas por bocadillo, hasta {cap} bocadillos al día",
   "Feed the tree": "Alimenta el árbol",
+  "Feed x{n}": "Alimentar x{n}",
   "Feed {name}": "Alimentar a {name}",
   "Feeder": "Comedero",
   "Feeder is full": "El comedero está lleno",

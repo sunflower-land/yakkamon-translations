@@ -1144,6 +1144,7 @@
   "Feed": "喂食",
   "Feed it {amount} berries a snack, up to {cap} snacks a day": "每次喂它 {amount} 颗浆果，每天最多喂 {cap} 次",
   "Feed the tree": "喂养树木",
+  "Feed x{n}": "喂食 x{n}",
   "Feed {name}": "喂食 {name}",
   "Feeder": "喂食器",
   "Feeder is full": "喂食器已满",
